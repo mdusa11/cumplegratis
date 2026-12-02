@@ -9,7 +9,7 @@ import { postJson } from "./SuggestForm";
 type State = "idle" | "sending" | "ok" | "error";
 
 /** Alta de recordatorios con doble opt-in: el consentimiento es obligatorio y el correo solo se activa al confirmarlo. */
-export function ReminderSignup({ birthday, city }: { birthday: { m: number; d: number }; city?: string | null }) {
+export function ReminderSignup({ birthday, city, className = "my-16" }: { birthday: { m: number; d: number }; city?: string | null; className?: string }) {
   const [email, setEmail] = useState("");
   const [consent, setConsent] = useState(false);
   const [state, setState] = useState<State>("idle");
@@ -27,7 +27,7 @@ export function ReminderSignup({ birthday, city }: { birthday: { m: number; d: n
   };
 
   return (
-    <section className="card my-16 bg-lilac p-7 sm:p-10">
+    <section className={`card bg-lilac p-7 sm:p-10 ${className}`}>
       <p className="mono-tag">Recordatorios</p>
       <h2 className="display mt-2 text-5xl sm:text-7xl">Te avisamos a tiempo</h2>
       <p className="mt-3 max-w-xl text-lg font-medium">Un correo cuando toque registrarte y otro cuando se acerque tu cumple. Nada de spam.</p>

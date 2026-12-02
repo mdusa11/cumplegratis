@@ -58,7 +58,7 @@ export function PlanView() {
   if (!hydrated) return <PlanPlaceholder />;
   if (!birthday || editing) {
     return (
-      <section className="flex min-h-[80svh] flex-col justify-center">
+      <section className="flex min-h-[80svh] flex-col sm:justify-center">
         <BlokkuWelcome />
         <p className="mono-tag">Tu plan de cumpleaños</p>
         <h1 className="display mt-3 text-[clamp(4rem,14vw,12rem)]">
@@ -248,6 +248,8 @@ function Plan({ birthday, onEdit }: { birthday: Birthday; onEdit: () => void }) 
         )}
       </section>
 
+      {/* Arriba: al final del plan (cientos de promos) casi nadie llegaba. Apagados no se muestran: AdSense rechaza secciones "muy pronto". */}
+      {REMINDERS_ON && <ReminderSignup birthday={birthday} city={location?.city} className="mb-8" />}
       <p className="card mb-4 bg-paper-2 p-4 text-base font-medium">
         <Icon name="bulb" className="mr-1" /> Las fechas son <b>hasta cuándo registrarte</b> en cada programa (no cuándo cobrar). El regalo lo cobras en tu cumpleaños: el {birthday.d} de {MONTHS[birthday.m - 1]}.
       </p>
@@ -278,8 +280,7 @@ function Plan({ birthday, onEdit }: { birthday: Birthday; onEdit: () => void }) 
       <Group id="sin-registro" icon="id" title="Sin registro" hint="Solo llega en tu fecha con identificación oficial." items={walkIn} done={done} />
 
       <InstallCard />
-      {/* Apagados no se muestran: una sección "muy pronto" la rechaza AdSense como sitio en construcción. */}
-      {REMINDERS_ON ? <ReminderSignup birthday={birthday} city={location?.city} /> : API_ENABLED && <ReminderForm birthday={birthday} />}
+      {!REMINDERS_ON && API_ENABLED && <ReminderForm birthday={birthday} />}
     </>
   );
 }
