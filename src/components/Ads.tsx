@@ -38,20 +38,19 @@ export function CookieBanner() {
           transition={{ type: "spring", stiffness: 380, damping: 32, delay: 1.2 }}
           role="dialog"
           aria-label="Aviso de cookies"
-          className="card fixed inset-x-3 bottom-3 z-[60] mx-auto max-w-xl bg-paper p-4 shadow-hard-lg sm:p-5"
+          className="card fixed inset-x-3 bottom-3 z-[60] mx-auto flex max-w-xl flex-wrap items-center gap-x-3 gap-y-2 bg-paper px-4 py-3 shadow-hard-lg"
         >
-          <p className="font-semibold">Cumplegratis es gratis gracias a anuncios.</p>
-          <p className="mt-1 text-sm font-medium">
-            Google usa cookies para mostrarlos. Si aceptas, pueden ser personalizados; si no, verás anuncios genéricos.{" "}
+          <p className="min-w-0 flex-1 basis-52 text-sm leading-snug font-medium">
+            <b>Gratis gracias a anuncios.</b> Google usa cookies; si no aceptas, verás anuncios genéricos.{" "}
             <Link href="/privacidad#publicidad" className="underline underline-offset-2">
               Más info
             </Link>
           </p>
-          <div className="mt-3 flex flex-wrap gap-2">
-            <button type="button" onClick={() => saveConsent("all")} className="btn btn-ink !px-5 !py-2 !text-base">
+          <div className="flex shrink-0 gap-2">
+            <button type="button" onClick={() => saveConsent("all")} className="btn btn-ink !px-4 !py-1.5 !text-sm">
               Aceptar
             </button>
-            <button type="button" onClick={() => saveConsent("essential")} className="btn btn-paper !px-5 !py-2 !text-base">
+            <button type="button" onClick={() => saveConsent("essential")} className="btn btn-paper !px-4 !py-1.5 !text-sm">
               Solo esenciales
             </button>
           </div>

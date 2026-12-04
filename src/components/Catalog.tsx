@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { memo, useDeferredValue, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { ChannelFilter } from "./ChannelFilter";
 import { countChannels, type ChannelPick } from "@/lib/channels";
 import { track } from "@/lib/track";
@@ -18,8 +18,7 @@ import { loadPromos, useLazy } from "@/lib/use-lazy";
 
 type GroupFilter = GroupId | "todos";
 
-const LAYOUT_LIMIT = 36;
-const ANIMATED_ITEMS = 24;
+const ANIMATED_ITEMS = 8;
 
 type Sort = "populares" | "az" | "facil";
 const SORTS: { id: Sort; label: string }[] = [
@@ -80,19 +79,30 @@ export function Catalog({ total, channels, children }: { total: number; channels
   };
   const pickCat = setCat;
 
+  // La lista se recalcula con valores diferidos: el chip cambia al instante y las tarjetas llegan en el siguiente cuadro sin trabar el toque.
+  const dGroup = useDeferredValue(group);
+  const dCat = useDeferredValue(cat);
+  const dType = useDeferredValue(type);
+  const dNoSignup = useDeferredValue(noSignup);
+  const dOnlyConfirmed = useDeferredValue(onlyConfirmed);
+  const dQuery = useDeferredValue(query);
+  const dEverywhere = useDeferredValue(everywhere);
+  const dChan = useDeferredValue(chan);
+  const dSort = useDeferredValue(sort);
+
   // Todo menos el tipo: sirve para contar cuántas promos hay de cada tipo con los demás filtros puestos.
   const base = useMemo(() => {
-    const q = normalize(query.trim());
+    const q = normalize(dQuery.trim());
     return promos.filter(
       (p) =>
-        (group === "todos" || groupOf(p) === group) &&
-        (type === "todos" || p.benefitType === type) &&
-        (!noSignup || !p.program) &&
-        (!onlyConfirmed || p.confidence !== "baja") &&
-        (!location || everywhere || isAvailable(availability(p, location))) &&
+        (dGroup === "todos" || groupOf(p) === dGroup) &&
+        (dType === "todos" || p.benefitType === dType) &&
+        (!dNoSignup || !p.program) &&
+        (!dOnlyConfirmed || p.confidence !== "baja") &&
+        (!location || dEverywhere || isAvailable(availability(p, location))) &&
         (!q || normalize(`${p.brand} ${p.benefit} ${CATEGORIES[p.category].label}`).includes(q)),
     );
-  }, [promos, group, type, noSignup, onlyConfirmed, query, location, everywhere]);
+  }, [promos, dGroup, dType, dNoSignup, dOnlyConfirmed, dQuery, location, dEverywhere]);
 
   const catCounts = useMemo(() => {
     const counts = new Map<CategoryId, number>();
@@ -100,11 +110,11 @@ export function Catalog({ total, channels, children }: { total: number; channels
     return counts;
   }, [base]);
 
-  const inCat = useMemo(() => base.filter((p) => !cat || p.category === cat), [base, cat]);
+  const inCat = useMemo(() => base.filter((p) => !dCat || p.category === dCat), [base, dCat]);
   const chanCounts = useMemo(() => countChannels(inCat, (p) => channel(p, location)), [inCat, location]);
 
   const results = useMemo(() => {
-    const list = chan === "todas" ? inCat : inCat.filter((p) => channel(p, location) === chan);
+    const list = dChan === "todas" ? inCat : inCat.filter((p) => channel(p, location) === dChan);
     // Famosas verificadas arriba, luego locales verificadas, luego lo sin confirmar; lo de otras zonas siempre al final.
     const away = (p: (typeof list)[number]) => (location && !isAvailable(availability(p, location)) ? 1 : 0);
     const order: Record<Sort, (a: Promo, b: Promo) => number> = {
@@ -113,15 +123,15 @@ export function Catalog({ total, channels, children }: { total: number; channels
       // Sin registro primero y luego los que piden menos anticipación (si la marca no lo dice, se asumen 30 días).
       facil: (a, b) => Number(!!a.program) - Number(!!b.program) || (a.registerDaysBefore ?? SAFE_DAYS) - (b.registerDaysBefore ?? SAFE_DAYS) || byProminence(a, b),
     };
-    return [...list].sort((a, b) => away(a) - away(b) || order[sort](a, b));
-  }, [inCat, chan, location, sort]);
+    return [...list].sort((a, b) => away(a) - away(b) || order[dSort](a, b));
+  }, [inCat, dChan, location, dSort]);
   const count = all ? results.length : total;
 
   // Cada cambio de filtro u orden vuelve a las primeras 24.
-  const sig = `${group}|${cat}|${type}|${noSignup}|${onlyConfirmed}|${everywhere}|${chan}|${sort}|${query}`;
+  const sig = `${dGroup}|${dCat}|${dType}|${dNoSignup}|${dOnlyConfirmed}|${dEverywhere}|${dChan}|${dSort}|${dQuery}`;
   const [paging, setPaging] = useState({ sig, n: PAGE_SIZE });
   const shown = paging.sig === sig ? paging.n : PAGE_SIZE;
-  const visible = results.slice(0, shown);
+  const visible = useMemo(() => results.slice(0, shown), [results, shown]);
 
   // Qué filtros usa la gente (solo cuando cambian, no al cargar).
   const prevFilters = useRef<Record<string, string> | null>(null);
@@ -334,33 +344,7 @@ export function Catalog({ total, channels, children }: { total: number; channels
           )}
         </>
       )}
-      {/* Reacomodo animado solo con listas cortas; con cientos de tarjetas mediría todas en cada filtro. */}
-      {all && (
-      <motion.ul layout={visible.length <= LAYOUT_LIMIT} className="mt-4 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        <AnimatePresence mode="popLayout" initial={false}>
-          {visible.flatMap((p, i) => [
-            <motion.li
-              key={p.slug}
-              layout={visible.length <= LAYOUT_LIMIT}
-              initial={i < ANIMATED_ITEMS ? { opacity: 0, scale: 0.85, y: 20 } : false}
-              animate={{ opacity: 1, scale: 1, y: 0 }}
-              exit={i < ANIMATED_ITEMS ? { opacity: 0, scale: 0.85 } : { opacity: 0, transition: { duration: 0 } }}
-              transition={{ type: "spring", stiffness: 380, damping: 32 }}
-              className={i >= ANIMATED_ITEMS ? "lazy-paint" : undefined}
-            >
-              <PromoCard promo={p} />
-            </motion.li>,
-            ...(hasAd(i)
-              ? [
-                  <li key={`ad-${i}`} className="col-span-full">
-                    <AdSlot />
-                  </li>,
-                ]
-              : []),
-          ])}
-        </AnimatePresence>
-      </motion.ul>
-      )}
+      {all && <Results visible={visible} />}
 
       {all && results.length > shown && (
         <div className="mt-10 flex justify-center">
@@ -384,6 +368,32 @@ export function Catalog({ total, channels, children }: { total: number; channels
     </div>
   );
 }
+
+// Memo: un toque en un filtro no vuelve a pintar las tarjetas hasta que cambia la lista (diferida). Sin reacomodo animado ni salida: medir y animar decenas de tarjetas trababa cada toque en celular.
+const Results = memo(function Results({ visible }: { visible: Promo[] }) {
+  return (
+    <ul className="mt-4 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      {visible.flatMap((p, i) => [
+        <motion.li
+          key={p.slug}
+          initial={i < ANIMATED_ITEMS ? { opacity: 0, y: 16 } : false}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
+          className={i >= ANIMATED_ITEMS ? "lazy-paint" : undefined}
+        >
+          <PromoCard promo={p} />
+        </motion.li>,
+        ...(hasAd(i)
+          ? [
+              <li key={`ad-${i}`} className="col-span-full">
+                <AdSlot />
+              </li>,
+            ]
+          : []),
+      ])}
+    </ul>
+  );
+});
 
 function Pill({
   active,
