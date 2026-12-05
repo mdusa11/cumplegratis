@@ -8,6 +8,7 @@ import { AdSlot } from "./Ads";
 import { Icon } from "./Icon";
 import { useSearchParams } from "next/navigation";
 import { AnimatePresence, LayoutGroup, motion } from "motion/react";
+import { PlanCta } from "./PlanCta";
 import { PromoCard } from "./PromoCard";
 import { locationName, useAutoAskLocation, useLocation } from "./LocationProvider";
 import { availability, channel, isAvailable } from "@/lib/availability";
@@ -383,6 +384,7 @@ const Results = memo(function Results({ visible }: { visible: Promo[] }) {
         >
           <PromoCard promo={p} />
         </motion.li>,
+        ...(i === 5 ? [<li key="plan" className="col-span-full"><PlanCta /></li>] : []),
         ...(hasAd(i)
           ? [
               <li key={`ad-${i}`} className="col-span-full">

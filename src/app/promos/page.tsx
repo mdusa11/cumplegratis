@@ -5,6 +5,7 @@ import { Suspense } from "react";
 import { Catalog } from "@/components/Catalog";
 import { SuggestForm } from "@/components/SuggestForm";
 import { SplitText } from "@/components/Reveal";
+import { PlanCta } from "@/components/PlanCta";
 import { PromoCard } from "@/components/PromoCard";
 import { countChannels } from "@/lib/channels";
 import { channel } from "@/lib/availability";
@@ -27,6 +28,7 @@ function FirstCards() {
         <li key={p.slug} className="lazy-paint">
           <PromoCard promo={p} />
         </li>,
+        ...(i === 5 ? [<li key="plan" className="col-span-full"><PlanCta /></li>] : []),
         ...((i + 1) % AD_EVERY === 0 && (i + 1) / AD_EVERY <= 3
           ? [
               <li key="ad" className="col-span-full">

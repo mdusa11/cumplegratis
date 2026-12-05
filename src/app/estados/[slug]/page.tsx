@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { AdSlot } from "@/components/Ads";
 import { BusinessCta } from "@/components/BusinessCta";
 import { FaqList } from "@/components/FaqList";
+import { PlanCta } from "@/components/PlanCta";
 import { PromoCard } from "@/components/PromoCard";
 import { SplitText } from "@/components/Reveal";
 import { CountUp, TitleReveal } from "@/components/fx";
@@ -110,15 +111,17 @@ export default async function StatePage({ params }: PageProps<"/estados/[slug]">
           <TitleReveal text={`Solo en *${name}`} className="text-5xl sm:text-7xl" />
           <p className="mt-3 text-lg font-medium">Negocios locales y cadenas regionales del estado.</p>
           <ul className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {local.map((p) => (
+            {local.flatMap((p, i) => [
               <li key={p.slug} className="lazy-paint">
                 <PromoCard promo={p} />
-              </li>
-            ))}
+              </li>,
+              ...(i === 5 && local.length > 6 ? [<li key="plan" className="col-span-full"><PlanCta /></li>] : []),
+            ])}
           </ul>
         </section>
       )}
 
+      {local.length <= 6 && <PlanCta className="mt-16" />}
       <AdSlot className="mt-16" />
 
       <section className="mt-16">

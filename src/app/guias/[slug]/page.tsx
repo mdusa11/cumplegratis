@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { AdSlot } from "@/components/Ads";
 import { GuideNav } from "@/components/GuideNav";
+import { PlanCta } from "@/components/PlanCta";
 import { Icon } from "@/components/Icon";
 import { Fragment } from "react";
 import Link from "next/link";
@@ -26,6 +27,7 @@ export default async function GuidePage({ params }: PageProps<"/guias/[slug]">) 
   const g = getGuide((await params).slug);
   if (!g) notFound();
   const ids = g.sections.map((s) => slugify(s.title));
+  const firstList = g.sections.findIndex((s) => (s.promos?.length ?? 0) > 6);
   let adsLeft = 3;
   const tips = g.sections.find((s) => s.tips)?.tips?.slice(0, 3);
   const others = GUIDES.filter((o) => o.slug !== g.slug);
@@ -62,8 +64,8 @@ export default async function GuidePage({ params }: PageProps<"/guias/[slug]">) 
         </aside>
       )}
 
-      {g.sections.map((s, i) => (
-        <section key={s.title} id={ids[i]} className="mt-14 scroll-mt-28">
+      {g.sections.map((s, si) => (
+        <section key={s.title} id={ids[si]} className="mt-14 scroll-mt-28">
           <div className="flex items-center gap-3">
             {s.icon && <Icon name={s.icon} shadow className="!size-10 sm:!size-12" />}
             <TitleReveal text={s.title} as="h2" className="text-4xl sm:text-5xl" />
@@ -78,12 +80,9 @@ export default async function GuidePage({ params }: PageProps<"/guias/[slug]">) 
                     <AdSlot />
                   </li>
                 )}
-                {s.promos!.length > 20 && i === 15 && (
-                  <li className="card flex flex-wrap items-center justify-between gap-4 bg-acid p-5">
-                    <p className="display text-3xl">Arma tu plan de cumpleaños</p>
-                    <Link href="/mi-cumple" className="btn btn-ink">
-                      Armar mi plan <Icon name="party" />
-                    </Link>
+                {si === firstList && i === 5 && (
+                  <li className="list-none">
+                    <PlanCta />
                   </li>
                 )}
                 <li className="lazy-paint card flex gap-4 bg-paper p-4 sm:p-5">

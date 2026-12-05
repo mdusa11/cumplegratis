@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { AdSlot } from "@/components/Ads";
 import { BusinessCta } from "@/components/BusinessCta";
 import { FaqList } from "@/components/FaqList";
+import { PlanCta } from "@/components/PlanCta";
 import { PromoCard } from "@/components/PromoCard";
 import { SplitText } from "@/components/Reveal";
 import { CountUp } from "@/components/fx";
@@ -115,12 +116,14 @@ export default async function CityGroupPage({ params }: PageProps<"/ciudades/[sl
       )}
 
       <ul className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        {all.map((p, i) => (
+        {all.flatMap((p, i) => [
           <li key={p.slug} className={i > 8 ? "lazy-paint" : undefined}>
             <PromoCard promo={p} />
-          </li>
-        ))}
+          </li>,
+          ...(i === 5 && all.length > 9 ? [<li key="plan" className="col-span-full"><PlanCta /></li>] : []),
+        ])}
       </ul>
+      {all.length <= 9 && <PlanCta className="mt-12" />}
 
       <AdSlot className="mt-16" />
       <FaqList items={faq} className="mt-16" />
