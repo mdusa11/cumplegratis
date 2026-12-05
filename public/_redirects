@@ -5,3 +5,9 @@
 /wa /?utm_source=whatsapp 302
 /yt /?utm_source=youtube 302
 /x /?utm_source=x 302
+
+# Promos duplicadas que se juntaron en una sola (dic-2026)
+/promos/todomoda-mexico /promos/todomoda-mexico-friends-club/ 301
+/promos/todomoda-mexico/ /promos/todomoda-mexico-friends-club/ 301
+/promos/tgi-fridays-tampico /promos/tgi-fridays/ 301
+/promos/tgi-fridays-tampico/ /promos/tgi-fridays/ 301

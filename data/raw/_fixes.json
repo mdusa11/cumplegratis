@@ -422,5 +422,34 @@
       ]
     },
     "reason": "tienda.k1speed.mx ya no existe y el sitio oficial no menciona el beneficio de cumpleaños (23-nov-2026)"
+  },
+  {
+    "slug": "todomoda-mexico",
+    "remove": true,
+    "reason": "Duplicada: la misma promo de Friends Club ya está en todomoda-mexico-friends-club (más completa)"
+  },
+  {
+    "slug": "todomoda-mexico-friends-club",
+    "patch": {
+      "brand": "Todomoda"
+    },
+    "reason": "Nombre de marca limpio; el programa (Friends Club) ya va en su campo"
+  },
+  {
+    "slug": "tgi-fridays-tampico",
+    "remove": true,
+    "reason": "Duplicada: tgi-fridays ya incluye Tampico con la misma promo"
+  },
+  {
+    "slug": "tgi-fridays",
+    "patch": {
+      "sources": [
+        "https://fridayscun.com.mx/promociones/",
+        "https://fridaystijuana.com/club-de-cumpleanos/",
+        "https://fridaystam.com/promociones/",
+        "https://fridays.mx/"
+      ]
+    },
+    "reason": "Suma la fuente de Tampico al quitar su duplicado"
   }
 ]
