@@ -1,0 +1,604 @@
+[
+ {
+  "slug": "los-uruguayos",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuente oficial; solo medios."
+ },
+ {
+  "slug": "piazolla",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "carls-jr",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Búsquedas sin términos oficiales de cumpleaños; solo blog Pluxee."
+ },
+ {
+  "slug": "applebees",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio y app sin mención de beneficio de cumpleaños."
+ },
+ {
+  "slug": "dennys",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial de sucursales sin promo de cumpleaños; solo comentarios de terceros."
+ },
+ {
+  "slug": "moyo",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Ficha oficial de la app menciona \"beneficios de cumpleaños\" sin detalle del beneficio."
+ },
+ {
+  "slug": "grupo-xcaret-quintanarroenses",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial de quintanarroenses (TyC y FAQ) no menciona cumpleaños."
+ },
+ {
+  "slug": "viva-aerobus",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin cupón de cumpleaños oficial; programa es Doters, sin beneficio de cumpleaños hallado."
+ },
+ {
+  "slug": "six-flags-mexico",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial solo ofrece fiestas de cumpleaños (paquetes), no descuento de boleto; solo Picodi lo menciona."
+ },
+ {
+  "slug": "la-churrasqueria-maneiro-guadalajara",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial solo muestra precios de rodizio, sin promo de cumpleaños."
+ },
+ {
+  "slug": "chololo-patria-guadalajara",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "mariscos-zapopan-restaurante",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "tres-generaciones-guadalajara",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial no abrió (error SSL); no se evade."
+ },
+ {
+  "slug": "casa-maro-guadalajara",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "punto-mazatlan-gdl",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "isabella-club-guadalajara",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "korean-bbq-guadalajara-zapopan",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial sin mención de cumpleaños."
+ },
+ {
+  "slug": "la-perla-de-jalisco-guadalajara",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "la-perla-del-pacifico-tonala",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "han-kang-sushi-buffet-guadalajara",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "fogon-de-cirilo-tonala",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "the-urban-live-guadalajara",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial solo tiene reserva por WhatsApp, sin promo visible."
+ },
+ {
+  "slug": "acuario-michin-guadalajara",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial sin entrada gratis de cumpleaños; solo boletos de pago y membresías."
+ },
+ {
+  "slug": "la-santa-dance-night-club-guadalajara",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "lola-lolita-bar-guadalajara",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "mac-cosmetics-mexico",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial bloqueó la consulta (403); sin fuente oficial."
+ },
+ {
+  "slug": "the-body-shop-mexico",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Página legal oficial dio 404 y FAQ 404; solo Picodi menciona regalo de cumpleaños."
+ },
+ {
+  "slug": "spin-premia-oxxo",
+  "verdict": "confirmada-media",
+  "confidence": "media",
+  "newSources": [
+   "https://spinpremia.com/preguntas-frecuentes/"
+  ],
+  "correction": null,
+  "note": "FAQ oficial menciona 'puntos de regalo por cumpleaños' pero sin monto ni condiciones."
+ },
+ {
+  "slug": "mr-pampas",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [
+   "https://www.mrpampas.com/promociones.php"
+  ],
+  "correction": null,
+  "note": "Página oficial menciona promo de cumpleaños (desde enero 2019) sin detalle; beneficio distinto al registrado. (Revisión: la página oficial solo dice «sorpresas» desde 2019; no basta para confirmar.)"
+ },
+ {
+  "slug": "the-food-box",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "el-gran-pastor",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio y página de promociones oficiales sin mención de cumpleaños (promos son imágenes)."
+ },
+ {
+  "slug": "la-cipolla-saltillo",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial solo tiene un testimonio de cliente sobre martes de cumpleaños; no es oferta oficial."
+ },
+ {
+  "slug": "wings-army-chihuahua-juarez",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial de promociones sin mención de cumpleaños en texto (promos en imágenes)."
+ },
+ {
+  "slug": "260-grados-baja-california",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio tiene botón \"Festeja tu cumple\" sin detalle de beneficio ni buffet gratis."
+ },
+ {
+  "slug": "moira-mazatlan",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "31-sushi-bar-mazatlan",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "cafe-sabina-guadalajara",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "pozole-la-morenita-leon",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "buffet-sabor-a-mexico-leon",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "mexican-tacos-bar-leon",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "restaurante-el-cielo-leon",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "la-esquina-del-waffle-leon",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "lucky-wings-queretaro-slp",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial sin mención de cumpleaños."
+ },
+ {
+  "slug": "cabo-grill-queretaro",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial sin mención de cumpleaños."
+ },
+ {
+  "slug": "don-carbon-queretaro",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial sin mención de cumpleaños."
+ },
+ {
+  "slug": "mama-fish-queretaro",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "restaurante-hakuna-queretaro",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "selva-taurina-queretaro",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Dominio oficial expirado; sin fuente oficial."
+ },
+ {
+  "slug": "taquinos-queretaro",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "artemisia-san-luis-potosi",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "chuy-yen-tampico",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "el-huachinango-reynosa",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "rafitas-restaurant-bar-matamoros",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "la-botanita-reynosa",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "tipioka-tampico",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial sin mención de promo de cumpleaños."
+ },
+ {
+  "slug": "nikkori-sushi-saltillo",
+  "verdict": "confirmada-alta",
+  "confidence": "alta",
+  "newSources": [
+   "https://www.nikkori.mx/promociones-2/"
+  ],
+  "correction": {
+   "benefit": "Tempura helado gratis para el cumpleañero",
+   "details": "Gratis un Tempura Helado al cumpleañero mostrando identificación, yendo acompañado de 4 personas con consumo mínimo de $500.",
+   "requirements": "Identificación oficial; 4 acompañantes; consumo mínimo $500; solo consumo en salón (no para llevar); válido en Nuevo León, Saltillo y Ramos Arizpe; hasta agotar existencias."
+  },
+  "note": "Página oficial de promociones de Nikkori lo confirma, sin fecha de vigencia."
+ },
+ {
+  "slug": "paneamore-saltillo",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "meson-de-la-acequia-saltillo",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "kimchee-saltillo",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "picanha-y-carvao-saltillo",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "stars-and-cream-tampico",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial casi vacío, sin promo."
+ },
+ {
+  "slug": "el-costenito-saltillo",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "don-arturo-mariscos-matamoros",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "reginas-reynosa",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "la-makarena-reynosa",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "las-shulas-cevicheria-reynosa",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "songui-mariscos-torreon",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "jardin-jhorros-lerdo",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Menú en línea oficial sin mención de cumpleaños."
+ },
+ {
+  "slug": "don-triton-tlaxcala",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "buffa-wings-apizaco",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "el-payo-cocina-de-mar-apizaco",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "la-carika-restaurante-pachuca",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "supremos-tacos-drinks-pachuca",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ },
+ {
+  "slug": "doblecero-horno-y-parrilla-celaya",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial que confirme la promo."
+ }
+]

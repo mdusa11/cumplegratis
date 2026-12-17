@@ -1,0 +1,594 @@
+[
+ {
+  "slug": "picanteria-mariscos-pachuca",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Búsqueda web (1 consulta): sin fuente oficial indexada de 2025-2026; solo listados genéricos de terceros. Redes sociales no accesibles."
+ },
+ {
+  "slug": "el-timon-mariscos-apizaco",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Búsqueda web (1 consulta): sin fuente oficial indexada de 2025-2026; solo listados genéricos de terceros. Redes sociales no accesibles."
+ },
+ {
+  "slug": "mariscos-el-oceano-celaya",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Búsqueda web (1 consulta): sin fuente oficial indexada de 2025-2026; solo listados genéricos de terceros. Redes sociales no accesibles."
+ },
+ {
+  "slug": "agridulce-restaurante-san-miguel-de-allende",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Búsqueda web (1 consulta): sin fuente oficial indexada de 2025-2026; solo listados genéricos de terceros. Redes sociales no accesibles."
+ },
+ {
+  "slug": "altamar-restaurante-cuautla",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Búsqueda web (1 consulta): sin fuente oficial indexada de 2025-2026; solo listados genéricos de terceros. Redes sociales no accesibles."
+ },
+ {
+  "slug": "dos-mil-uno-restaurante-cuautla",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "helados-azteca-tehuacan",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Búsqueda web (1 consulta): sin fuente oficial indexada de 2025-2026; solo listados genéricos de terceros. Redes sociales no accesibles."
+ },
+ {
+  "slug": "buffet-del-barrio-cuernavaca",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Búsqueda web (1 consulta): sin fuente oficial indexada de 2025-2026; solo listados genéricos de terceros. Redes sociales no accesibles."
+ },
+ {
+  "slug": "jule-do-brasil-acapulco",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Búsqueda web (1 consulta): sin fuente oficial indexada de 2025-2026; solo listados genéricos de terceros. Redes sociales no accesibles."
+ },
+ {
+  "slug": "kuro-casa-de-sushi-cholula",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "villa-camaron-puebla-cholula",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "bugambilias-buffet-chilpancingo",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "tacos-de-la-1-tehuacan",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "flamingos-tropical-sushi-acapulco",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "clandestino-acapulco",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "fogon-do-brasil-puebla",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "varadero-xalapa",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "la-chata-xalapa",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "feng-sheng-xalapa",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "santa-lupita-xalapa",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "las-delicias-marinas-la-antigua",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "pizzando-orizaba",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "tango-y-pasta-orizaba",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "holiday-inn-coatzacoalcos-las-ventanas",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Búsqueda web (1 consulta): sin fuente oficial indexada de 2025-2026; solo listados genéricos de terceros. Redes sociales no accesibles."
+ },
+ {
+  "slug": "la-taberna-del-bohemio-coatzacoalcos",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "tino-lee-villahermosa",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "sampa-grill-villahermosa",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Búsqueda web (1 consulta): sin fuente oficial indexada de 2025-2026; solo listados genéricos de terceros. Redes sociales no accesibles."
+ },
+ {
+  "slug": "la-calabaza-tuxtla-gutierrez",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "caffeiro-tuxtla-gutierrez",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "catedral-oaxaca",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "la-chicatana-oaxaca",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "rakun-caffe-tijuana",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Búsqueda web (1 consulta): sin fuente oficial indexada de 2025-2026; solo listados genéricos de terceros. Redes sociales no accesibles."
+ },
+ {
+  "slug": "bribon-hermosillo",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "arbol-de-vida-hermosillo",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "mariscos-la-jaibita-hermosillo",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "las-herraduras-hermosillo",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "cinnabon-hermosillo",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Búsqueda web (1 consulta): sin fuente oficial indexada de 2025-2026; solo listados genéricos de terceros. Redes sociales no accesibles."
+ },
+ {
+  "slug": "mariscos-la-baja-culiacan",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "bonara-culiacan",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "chinalin-roll-culiacan",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "lazy-tea-boba-shop-noroeste",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Búsqueda web (1 consulta): sin fuente oficial indexada de 2025-2026; solo listados genéricos de terceros. Redes sociales no accesibles."
+ },
+ {
+  "slug": "el-tenampa-campestre-mazatlan",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "la-tostaderia-del-mar-mazatlan",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "roys-mazatlan",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Búsqueda web (1 consulta): sin fuente oficial indexada de 2025-2026; solo listados genéricos de terceros. Redes sociales no accesibles."
+ },
+ {
+  "slug": "la-macha-tijuana",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "mi-tierra-culichi-baja-california",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "china-king-buffet-tijuana",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Búsqueda web (1 consulta): sin fuente oficial indexada de 2025-2026; solo listados genéricos de terceros. Redes sociales no accesibles."
+ },
+ {
+  "slug": "teasty-tijuana",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "quiriego-mexicali",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "pez-gallo-mexicali",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "mariscos-el-sonorense-mexicali",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "restaurante-lucia-ensenada",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "la-paz-foodtruck-la-paz",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "hecho-en-brazza-san-luis-potosi",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "carnitas-la-huerta-san-luis-potosi",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "carranza-1573-san-luis-potosi",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "hilton-san-luis-potosi-restaurante",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Hilton.com tiene página genérica de celebraciones (no específica de esta sede ni confirma cortesía de cumpleaños en el restaurante); sin fuente oficial de la promo."
+ },
+ {
+  "slug": "winepark-san-luis-potosi",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Búsqueda web (1 consulta): sin fuente oficial indexada de 2025-2026; solo listados genéricos de terceros. Redes sociales no accesibles."
+ },
+ {
+  "slug": "la-chalupa-guadalupe-zacatecas",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "la-casa-de-los-abuelos-zacatecas",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "el-refugio-guadalupe-zacatecas",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "roza-cafe-zacatecas",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "mestizzo-cocina-tragos-zacatecas",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "dalecio-cantina-aguascalientes",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "amor-de-mis-sabores-aguascalientes",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "la-casa-del-centro-aguascalientes",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "casa-matria-ciudad-juarez",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "el-muchacho-alegre-ciudad-juarez-chihuahua",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "buffet-on-chihuahua",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Búsqueda web (1 consulta): sin fuente oficial indexada de 2025-2026; solo listados genéricos de terceros. Redes sociales no accesibles."
+ },
+ {
+  "slug": "santa-cuchara-chihuahua",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "nectar-restaurante-chihuahua",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "la-boneleria-chihuahua",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "cotidiano-desayunos-y-cafe-chihuahua",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ },
+ {
+  "slug": "taqueria-arandas-san-luis-potosi",
+  "verdict": "sigue-sin-confirmar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló fuente oficial verificable; no se hizo búsqueda adicional en esta pasada (las redes oficiales no son indexables por la herramienta)."
+ }
+]

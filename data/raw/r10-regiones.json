@@ -1,0 +1,39 @@
+[
+ {
+  "slug": "calisto-rooftop-merida",
+  "brand": "Calisto Rooftop (Mérida)",
+  "category": "restaurantes",
+  "benefit": "Descuento igual a tu edad (máx. 50%) en tu platillo",
+  "benefitType": "descuento",
+  "details": "El día de tu cumpleaños, de martes a domingo, tu platillo (uno por persona, solo productos marcados con estrella en la carta, no bebidas) tiene un descuento en porcentaje igual a tu edad, con tope de 50%. No se acumula con otros descuentos. Vigencia permanente hasta nuevo aviso.",
+  "program": null,
+  "signupUrl": null,
+  "requirements": [
+   "Identificación oficial vigente con fecha de nacimiento",
+   "Ir con al menos 4 personas que consuman en la misma mesa",
+   "Reservar en línea eligiendo la ocasión Cumpleaños (cupo limitado)",
+   "Solo el día del cumpleaños, de martes a domingo"
+  ],
+  "registerDaysBefore": null,
+  "window": "dia",
+  "windowNote": "Solo el día de tu cumpleaños, de martes a domingo",
+  "minPurchase": null,
+  "howToClaim": "Reserva en calistoroof.com/reservar con la ocasión Cumpleaños y presenta tu identificación al pedir.",
+  "sources": [
+   "https://calistoroof.com/",
+   "https://calistoroof.com/terminos-promociones"
+  ],
+  "confidence": "alta",
+  "coverage": "ciudades",
+  "states": [
+   "YUC"
+  ],
+  "cities": [
+   "merida"
+  ],
+  "locationNote": "Azotea del Hotel Mesón de la Luna, Calle 26 #216 entre 7 y 15, Altabrisa, Mérida",
+  "needsId": true,
+  "companions": 4,
+  "validUntil": null
+ }
+]

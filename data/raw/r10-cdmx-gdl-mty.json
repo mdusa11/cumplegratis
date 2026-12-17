@@ -1,0 +1,74 @@
+[
+ {
+  "slug": "won-korean-bbq-monterrey",
+  "brand": "WON Korean BBQ & Grill",
+  "category": "restaurantes",
+  "benefit": "Buffet del festejado gratis en grupo de 7",
+  "benefitType": "gratis",
+  "details": "En grupos de 7 personas de 1.41 m o más (incluido el festejado), 6 pagan el buffet y el cumpleañero come gratis. Buffet Premium a $399 por adulto; el Plus ($499) solo está disponible en Monterrey. Las bebidas se cobran aparte. Grupos de 4 o más reciben además canción, nombre en pantallas, postre con bengala, torre de globos y vaso de cumpleaños; grupos de 1 a 3 reciben canción, nombre en pantallas y postre.",
+  "program": null,
+  "signupUrl": null,
+  "requirements": [
+   "Identificación oficial con fecha de nacimiento",
+   "Reservación obligatoria (anticipo de $200 que se descuenta de la cuenta)",
+   "Grupo de 7 personas de 1.41 m o más; los sábados en Monterrey solo grupos de 7 o más y los domingos mínimo 4",
+   "No acumulable con otras promociones; no incluye el buffet Clásico"
+  ],
+  "registerDaysBefore": null,
+  "window": "otro",
+  "windowNote": "Desde 15 días antes hasta 15 días después de tu cumpleaños",
+  "minPurchase": null,
+  "howToClaim": "Reserva con anticipo de $200 (en diciembre, grupos de 10 o más pagan $500) y presenta tu identificación oficial al llegar; el buffet del festejado se descuenta en la cuenta.",
+  "sources": [
+   "https://www.wonkoreanbbqgrill.com/cumpleanos/"
+  ],
+  "confidence": "alta",
+  "coverage": "ciudades",
+  "states": [
+   "NLE"
+  ],
+  "cities": [
+   "monterrey"
+  ],
+  "locationNote": "Micrópolis (Av. Garza Sada 3820, 3er piso, Monterrey) y Av. Miguel Alemán 1000, Apodaca. El buffet Plus solo en Monterrey.",
+  "needsId": true,
+  "companions": 6,
+  "validUntil": null
+ },
+ {
+  "slug": "50-friends-cdmx",
+  "brand": "50 Friends",
+  "category": "restaurantes",
+  "benefit": "Pizza de Nutella gratis con consumo de $700",
+  "benefitType": "regalo-con-compra",
+  "details": "Pizza de Nutella gratis con un consumo de $700 o más durante el mes de cumpleaños del cliente. El dato aparece en las fichas de reservación de las sucursales Reforma y Condesa; no encontramos una publicación oficial de la marca, y una reseña indica que no todo el personal conoce la promoción, por lo que conviene confirmarla al reservar.",
+  "program": null,
+  "signupUrl": null,
+  "requirements": [
+   "Consumo mínimo de $700",
+   "Visitar durante el mes de tu cumpleaños",
+   "Llevar identificación oficial con fecha de nacimiento (recomendado, no confirmado por la fuente)"
+  ],
+  "registerDaysBefore": null,
+  "window": "mes",
+  "windowNote": "Durante el mes de tu cumpleaños",
+  "minPurchase": 700,
+  "howToClaim": "Avisa al mesero que es tu mes de cumpleaños al pedir; la pizza de Nutella se agrega a la cuenta sin costo al llegar al consumo mínimo.",
+  "sources": [
+   "https://www.reservandonos.com/en/place/restaurante-50-friends-reforma/",
+   "https://reservandonos.com/en/place/restaurante-50-friends-condesa"
+  ],
+  "confidence": "baja",
+  "coverage": "ciudades",
+  "states": [
+   "CMX"
+  ],
+  "cities": [
+   "cdmx"
+  ],
+  "locationNote": "Confirmada en las fichas de Reforma (Paseo de la Reforma 342) y Condesa; la marca tiene más sucursales en la ciudad.",
+  "needsId": true,
+  "companions": null,
+  "validUntil": null
+ }
+]

@@ -1,0 +1,768 @@
+[
+ {
+  "slug": "asador-city-wok",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial la sigue mostrando (5.º buffet gratis al comprar 4, 3 días antes/después)."
+ },
+ {
+  "slug": "carvao-do-brasil",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente; ahí dice 3 buffets de adulto (no 4) y Galerías Monterrey pide bebidas."
+ },
+ {
+  "slug": "la-vicenta",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente; días varían por sucursal (jueves o martes y jueves)."
+ },
+ {
+  "slug": "texas-ribs",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente: $50 menos por invitado, con pago con tarjeta y consumo en restaurante."
+ },
+ {
+  "slug": "sumo-all-you-can-eat",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente; requiere 4 acompañantes mínimo."
+ },
+ {
+  "slug": "gong-cha-mexico",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial de recompensas lista bebida de cumpleaños gratis en todos los niveles."
+ },
+ {
+  "slug": "club-del-patio",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "FAQ oficial solo menciona promociones de cumpleaños en redes; sin detalle del beneficio."
+ },
+ {
+  "slug": "el-lugar-de-max",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Excélsior (nota reciente) la describe igual; sin fuente oficial nueva."
+ },
+ {
+  "slug": "el-diez-parrilla-argentina",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial muestra imagen \"Promo cumple\"; sin texto con el detalle."
+ },
+ {
+  "slug": "bombay-club-roma",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial muestra \"Paquetes de Cumpleaños DICIEMBRE 2026\", solo con reservación."
+ },
+ {
+  "slug": "gotchalandia",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente: Paquete Loco con 8 acompañantes e identificación."
+ },
+ {
+  "slug": "olive-garden-mexico",
+  "verdict": "sigue-vigente",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin acceso a la fuente (403) y sin nota oficial; no hay evidencia de cambio."
+ },
+ {
+  "slug": "rancho-magico",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente: cumpleañeros del mes entran gratis con acta o INE."
+ },
+ {
+  "slug": "perros-y-burros",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente; válida hasta el 31-dic-2026, requiere consumo de alimentos y mayor de 18."
+ },
+ {
+  "slug": "american-eagle-aerie",
+  "verdict": "sigue-vigente",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "T&C de Real Rewards MX (PDF, mod. sep-2026) cargó pero no se pudo leer el texto; sin evidencia de cambio."
+ },
+ {
+  "slug": "hacienda-de-los-morales",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente: 3 tiempos del festejado, mín. 3 invitados que paguen, reservación."
+ },
+ {
+  "slug": "nisha-club-roma",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente (promoción viernes, paquete de botella con espumoso y shots)."
+ },
+ {
+  "slug": "maison-kayser",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Blog oficial de Kayser Rewards sigue listando sorpresas de cumpleaños (sin detalle)."
+ },
+ {
+  "slug": "starbucks",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "T&C oficiales de Rewards vigentes: bebida de cumpleaños de cortesía en niveles Green y Gold."
+ },
+ {
+  "slug": "krispy-kreme",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "T&C oficiales vigentes: media docena Original Glaseadas, solo el día del cumpleaños con INE."
+ },
+ {
+  "slug": "nutrisa",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "T&C de la app vigentes: regalo en el mes de cumpleaños (helado suave con ticket mínimo $35 en 60 días)."
+ },
+ {
+  "slug": "toks",
+  "verdict": "sigue-vigente",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuente oficial nueva; listas 2026 de terceros aún lo mencionan vía A Comer Club."
+ },
+ {
+  "slug": "panda-express",
+  "verdict": "sigue-vigente",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuente oficial nueva; listas 2026 de terceros lo mencionan (A Comer Club)."
+ },
+ {
+  "slug": "dairy-queen",
+  "verdict": "sigue-vigente",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin confirmación oficial 2026; fuentes difieren si requiere pastel o Blizzard."
+ },
+ {
+  "slug": "el-globo",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial vigente \"10% Pastel Cumpleaños\"; programa de lealtad da además 40 puntos en el mes."
+ },
+ {
+  "slug": "vips",
+  "verdict": "sigue-vigente",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuente oficial; listas 2026 de terceros (abril/mayo) aún lo mencionan."
+ },
+ {
+  "slug": "italiannis",
+  "verdict": "sigue-vigente",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuente oficial no cargó (403); listas 2026 de terceros mencionan $200 Wow."
+ },
+ {
+  "slug": "cielito-querido",
+  "verdict": "sigue-vigente",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "T&C de la app cargaron sin texto útil (sitio dinámico); sin evidencia de cambio."
+ },
+ {
+  "slug": "tgi-fridays",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente: toda la semana del cumpleaños, tu edad es tu descuento (máx. 50%), 10% a acompañantes."
+ },
+ {
+  "slug": "wingstop",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "T&C oficiales: 50 puntos nivel intermedio y 100 en Wing Expert el día del cumpleaños."
+ },
+ {
+  "slug": "sirloin-stockade",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial de cupón vigente al 31-dic-2026, solo el día exacto."
+ },
+ {
+  "slug": "la-vid-argentina",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial de promoción (publicada en 2018) sigue en línea; sin fecha de actualización."
+ },
+ {
+  "slug": "chilis",
+  "verdict": "sigue-vigente",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuente oficial; solo listas de terceros."
+ },
+ {
+  "slug": "la-mansion",
+  "verdict": "cambio",
+  "confidence": "media",
+  "newSources": [
+   "https://lamansion.com.mx/"
+  ],
+  "correction": {
+   "benefit": "Pastel especial de cumpleaños de cortesía"
+  },
+  "note": "El sitio oficial hoy promociona pastel de cumpleaños especial; ya no se ve botella de vino de cortesía (el descorche gratis es aparte)."
+ },
+ {
+  "slug": "falafelito",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial vigente: registro y recompensa en el mes de cumpleaños."
+ },
+ {
+  "slug": "la-btk",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "T&C oficiales vigentes: Come Todo gratis, válido todo el mes con INE."
+ },
+ {
+  "slug": "ihop",
+  "verdict": "sigue-vigente",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuente oficial nueva; solo guías de terceros."
+ },
+ {
+  "slug": "el-farolito",
+  "verdict": "sigue-vigente",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se encontró fuente oficial ni nueva; sin evidencia de cambio."
+ },
+ {
+  "slug": "las-alitas",
+  "verdict": "cambio",
+  "confidence": "alta",
+  "newSources": [
+   "https://lasalitas.com/promo_cdmx/"
+  ],
+  "correction": {
+   "windowNote": "Vigente hasta el 31 de mayo de 2027. Aplica el día del cumpleaños o dentro de la semana de cumpleaños; consumo gratis hasta $350."
+  },
+  "note": "Página oficial vigente, ahora hasta el 31-may-2027 (antes dic-2026); aplica el día o la semana del cumpleaños, tope $350."
+ },
+ {
+  "slug": "potzollcalli",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial vigente: cumpleañero no paga, tope $300, solo en restaurante."
+ },
+ {
+  "slug": "wingo",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial carga sin texto (contenido dinámico); sin evidencia de cambio."
+ },
+ {
+  "slug": "caffenio",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "T&C oficiales vigentes; plan anual PLUS $200 de regalo (la app básica da bebida chica gratis en el mes)."
+ },
+ {
+  "slug": "dominos",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin evidencia nueva; fuente de T&C no verificable."
+ },
+ {
+  "slug": "cinepolis",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Nota de El Informador (may-2026) confirma 2x1 en mes de cumpleaños (palomitas jumbo, refresco grande, entrada)."
+ },
+ {
+  "slug": "cinemex",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Nota del 17-dic-2026 de Dinero en Imagen la sigue describiendo."
+ },
+ {
+  "slug": "kidzania",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial no cargó contenido; sin evidencia de cambio."
+ },
+ {
+  "slug": "recorcholis",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "T&C oficiales vigentes: 2x1 en recargas martes del mes de cumpleaños (INE o acta)."
+ },
+ {
+  "slug": "sport-bowl-merida",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente: \"promoción especial en el mes de tu cumpleaños\" (sin detalle publicado)."
+ },
+ {
+  "slug": "strike-39",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuente oficial revisada; nota de 2025."
+ },
+ {
+  "slug": "aztlan-parque-urbano",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Notas de Chilango/Heraldo 2026 describen \"Paquete Festejes\" para cumpleañeros; sin fuente oficial."
+ },
+ {
+  "slug": "el-rollo",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial muestra \"Cumpleaños Gratis\" en promociones (pase 2027 vence 31-dic-2027)."
+ },
+ {
+  "slug": "hooters-mexico",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente: 100 puntos de cumpleaños en Fan Club."
+ },
+ {
+  "slug": "hsbc-mexico",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente: puntos dobles en el mes de cumpleaños."
+ },
+ {
+  "slug": "kataplum",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "T&C oficiales vigentes: viernes cumpleañero 2x1 en Kataporte."
+ },
+ {
+  "slug": "didi-club",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial vigente: 50% OFF Express/Moto y cupón 25% DiDi Food en el mes de cumpleaños."
+ },
+ {
+  "slug": "pricetravel",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial \"Feliz cumpleaños\" vigente."
+ },
+ {
+  "slug": "greenspa",
+  "verdict": "sigue-vigente",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Página de promociones carga sin mención del 15% de cumpleaños; solo eventos de cumpleaños."
+ },
+ {
+  "slug": "space-jump",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente: cumpleañero salta gratis el día, sujeto a condiciones por sucursal."
+ },
+ {
+  "slug": "alboa",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "T&C PDF no cargó; sin evidencia de cambio."
+ },
+ {
+  "slug": "laboratorios-lapi",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial Lapi Fan vigente: check up de $2,481 en tu cumpleaños."
+ },
+ {
+  "slug": "porfirios-guadalajara",
+  "verdict": "cerrada",
+  "confidence": "media",
+  "newSources": [
+   "https://porfirios.com.mx/locaciones/"
+  ],
+  "correction": null,
+  "note": "El sitio oficial ya no lista Guadalajara (solo Cancún, Playa, Mérida y CDMX) y las páginas de la sucursal GDL redirigen al inicio; la promo ya no aparece en /promociones. OpenTable aún la lista, confirmar por teléfono."
+ },
+ {
+  "slug": "terraza-angelo-guadalajara",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente: \"¿Es tu cumpleaños? ¡Desayunas gratis!\"."
+ },
+ {
+  "slug": "hyper-restaurante-guadalajara",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuente es TikTok; no verificable."
+ },
+ {
+  "slug": "los-reyes-del-cafe-zapopan",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial cargó sin mención de la promo; sin evidencia de cambio."
+ },
+ {
+  "slug": "mariscos-don-gau-tesistan",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuente es Facebook; no verificable."
+ },
+ {
+  "slug": "casa-bariachi-guadalajara",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Página de promociones carga sin texto; sin evidencia de cambio."
+ },
+ {
+  "slug": "el-gorderon-tlaquepaque",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente: promociones \"Cumpleañero Gratis\" y postre de cortesía."
+ },
+ {
+  "slug": "la-trrincheraa-guadalajara",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "FAQ oficial vigente: 1 buffet gratis comprando 2, todo el mes con INE."
+ },
+ {
+  "slug": "zoologico-guadalajara",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Informador (jun-2026 y ene-2026) confirma entrada gratis en mes de cumpleaños."
+ },
+ {
+  "slug": "mr-e-cuartos-de-escape-guadalajara",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente: cumpleañero juega gratis desde 4 jugadores."
+ },
+ {
+  "slug": "canon-de-las-flores-zapopan",
+  "verdict": "cambio",
+  "confidence": "alta",
+  "newSources": [
+   "https://canondelasflores.com/promociones.php"
+  ],
+  "correction": {
+   "windowNote": "Cupón 2027 válido hasta el 31 de diciembre de 2027; aplican restricciones y no es acumulable."
+  },
+  "note": "Sitio oficial vigente; cupón cumpleañero gratis ahora válido al 31-dic-2027."
+ },
+ {
+  "slug": "julio-boutique-guadalajara",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "T&C oficiales vigentes: 150 puntos nivel base, 200 Premium en el mes de cumpleaños."
+ },
+ {
+  "slug": "joyerias-bizzarro",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente: 10% adicional en el mes de cumpleaños (Círculo Bizzarro)."
+ },
+ {
+  "slug": "holiday-inn-guadalajara-select",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente: cumpleañera no paga desayuno buffet con 3 acompañantes e INE."
+ },
+ {
+  "slug": "holiday-inn-guadalajara-expo",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente: \"Cumpleañera no paga\" desayuno buffet."
+ },
+ {
+  "slug": "farmacias-del-ahorro",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente: 10% en el mes en productos Me Quiero Bien."
+ },
+ {
+  "slug": "sushi-factory",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente: con 3 acompañantes, rollo de 12 piezas y copa de nieve; solo el día."
+ },
+ {
+  "slug": "justo",
+  "verdict": "sigue-vigente",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Solo nota de Milenio; sin fuente oficial nueva."
+ },
+ {
+  "slug": "pf-changs",
+  "verdict": "sigue-vigente",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuente oficial; listas 2026 de terceros mencionan $200 con Wow."
+ },
+ {
+  "slug": "the-cheesecake-factory",
+  "verdict": "sigue-vigente",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuente oficial; listas 2026 de terceros mencionan $200 con Wow."
+ },
+ {
+  "slug": "chedraui",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "T&C oficiales vigentes: $200 en bocina Alexa en el mes de cumpleaños."
+ },
+ {
+  "slug": "fiesta-americana-acapulco-villas",
+  "verdict": "sigue-vigente",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "La página oficial ya no muestra el detalle de la oferta; su vigencia termina el 18-dic-2026."
+ },
+ {
+  "slug": "fiesta-americana-cancun-villas",
+  "verdict": "sigue-vigente",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial lista ofertas de cumpleaños en general; vigencia termina el 18-dic-2026."
+ },
+ {
+  "slug": "cuadra",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "T&C oficiales vigentes: cupón 10% enviado a suscriptores a inicio de mes."
+ },
+ {
+  "slug": "calvin-klein-mexico",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente: 15% de descuento en tu cumpleaños al suscribirte."
+ },
+ {
+  "slug": "100-natural",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "T&C oficiales vigentes: cupón de cumpleaños de $100 (consumo $300) o $200."
+ },
+ {
+  "slug": "coppel-max-bancoppel",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Página de Coppel bloqueó el acceso (403); sin evidencia de cambio."
+ },
+ {
+  "slug": "kiko-milano-mexico",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial del programa lista regalo de cumpleaños (sin monto visible)."
+ },
+ {
+  "slug": "chuck-e-cheeses-mexico",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente: registro para regalo exclusivo en cumpleaños del peque."
+ },
+ {
+  "slug": "wok-garden-monterrey",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente, pero exige grupo mínimo de 6 adultos en la semana del cumpleaños (6x5)."
+ },
+ {
+  "slug": "oriental-wok",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente: válido el día y hasta 6 días después, con mín. 2 acompañantes."
+ },
+ {
+  "slug": "noreste-grill",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente: arrachera 300 g gratis la semana de tu cumpleaños con tarjeta VIP."
+ },
+ {
+  "slug": "elotes-eddys-roasted-corn",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuente es Instagram; no verificable."
+ },
+ {
+  "slug": "papalote-museo-del-nino-monterrey",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial vigente: semana del cumpleaños con acta/CURP y compra de Súper Paquete."
+ }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "slug": "divya-club-divya",
+    "brand": "divya (Club divya)",
+    "category": "belleza",
+    "benefit": "Diseño y depilación de cejas sin costo",
+    "benefitType": "gratis",
+    "details": "Los miembros de Club divya reciben por correo un cupón de cumpleaños con código único para un diseño y depilación de cejas sin costo. Se genera automáticamente solo si hubo al menos una compra registrada en los 90 días previos al cumpleaños. Vigencia de 30 días naturales desde la emisión; es personal, intransferible, no se combina con otros descuentos y está sujeto a disponibilidad de agenda.",
+    "program": "Club divya",
+    "signupUrl": "https://divya.com.mx/pages/club-divya",
+    "requirements": [
+      "Tarjeta Club divya (pago único de $20 MXN) y registro con fecha de nacimiento",
+      "Al menos una compra registrada en los 90 días previos a tu cumpleaños",
+      "Presentar el correo del cupón",
+      "Identificación oficial vigente que coincida con nombre y fecha de nacimiento"
+    ],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "Cupón válido 30 días naturales a partir de su emisión",
+    "minPurchase": null,
+    "howToClaim": "Agenda tu cita en una sucursal participante y presenta el correo con el cupón y tu identificación oficial.",
+    "sources": [
+      "https://divya.com.mx/pages/terminos-y-condiciones",
+      "https://divya.com.mx/pages/club-divya",
+      "https://divya.com.mx"
+    ],
+    "confidence": "alta",
+    "coverage": "nacional",
+    "states": [],
+    "cities": [],
+    "locationNote": "Su sitio indica más de 40 sucursales en la república; no aplica en sucursales dentro de tiendas Liverpool. Confirma la sucursal más cercana en el localizador del sitio.",
+    "needsId": true,
+    "companions": null,
+    "validUntil": null
+  }
+]

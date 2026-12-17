@@ -1,0 +1,768 @@
+[
+ {
+  "slug": "la-santa-kitchen-bar",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales; no verificables."
+ },
+ {
+  "slug": "mr-pampas-baja-california",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "sonora-grill",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "grupo-rosanegra-los-cabos",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "kitsilano-mazatlan",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "la-vaka-bajio",
+  "verdict": "sigue-vigente",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Vigencia declarada al 2026-12-31; búsqueda no halló fuente oficial nueva ni cambios."
+ },
+ {
+  "slug": "domun-hotel-queretaro",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "los-muchachos-zapopan",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "sirloin-aguascalientes",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "fishers-queretaro-morelia",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "mendocinos-tampico",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "tampiquissimo-fish-grill-tampico",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "sensacao-churrascaria-saltillo",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "mariscos-de-la-rosa-matamoros",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "cimaco-cumpleanos",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "rustic-buffet-durango",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "pampas-do-brasil-torreon",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "baldoria-torreon",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "parque-de-aventura-san-miguel-san-miguel-de-allende",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "diego-restaurante-celaya",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "coffee-park-pachuca",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "termas-del-rey-tequisquiapan",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "maria-palapa-buffet-pachuca",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "tacos-el-chato-sanchez-celaya",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "madero-restaurante-bajio-hidalgo",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "La página de lealtad solo menciona puntos dobles en cumpleaños, sin el pastelito; revisar T&C en PDF."
+ },
+ {
+  "slug": "parque-acuatico-tlaco-chilcuautla",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "motril-cafe-restaurante-irapuato",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "hs-hotsson-irapuato-los-vitrales-lady-gourmet-club",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "temixco-parque-acuatico-cuernavaca",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "ojo-de-agua-temixco-cuernavaca",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "los-manantiales-morelos",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "finca-ensamble-cholula",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "casa-reyna-spa-puebla",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "contender-go-karts-puebla-cuernavaca",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "jump-in-cuernavaca",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "ozumo-buffet-fusion-bar-puebla",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "la-casa-vieja-zihuatanejo",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "africam-safari-explorer-passport-puebla",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "healthy-vibes-bistro-cuernavaca",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "tres-cumbres-cuernavaca",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "buffet-w-acapulco",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "los-tulipanes-villahermosa",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "madison-grill-veracruz-tabasco",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "mariscos-boca-del-rio-xalapa",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "gema-spa-huatulco",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "barrio-mexicano-tuxtla-gutierrez",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "estrela-do-brasil-xalapa",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "black-55-tuxtla-gutierrez",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "fogon-do-brasil-xalapa",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "los-pocitos-emiliano-zapata",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "flyers-jump-and-fun-baja-california",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "fridays-tijuana-club-cumpleanos",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [
+   "https://fridaystijuana.com/club-de-cumpleanos/"
+  ],
+  "correction": null,
+  "note": "Sitio oficial vigente: edad = % de descuento; invitados 10%; registrar cumpleaños en app FRIDAYSTJ REWARDS y escanear ticket; válido el día y hasta 7 días después; mayores de 18, con INE."
+ },
+ {
+  "slug": "citicinemas-culiacan",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [
+   "https://www.citicinemas.com/beneficios-citipremia"
+  ],
+  "correction": null,
+  "note": "Sitio oficial vigente: Combo Cumpleañero (entrada + palomitas saladas grandes + refresco grande) en el mes de cumpleaños, en los tres niveles Citipremia."
+ },
+ {
+  "slug": "ki-ooki-sushi-mexicali",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "mona-cafe-hermosillo",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "churrascaria-do-brasil-noroeste",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "las-espadas-chihuahua-juarez-aguascalientes",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "brazza-y-fogo-do-brasil-san-luis-potosi",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "los-canarios-fiesta-americana-san-luis-potosi",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "el-rincon-del-sabor-aguascalientes",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "tepetongo-parque-acuatico-contepec",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "asador-rustico-buffet-uruapan",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "el-quelite-tepic",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "artepil-spa-vallarta-tepic",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "kantun-chi-playa-del-carmen",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "tomatillos-nuevo-laredo",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "mvngata-gourmet-club-playa-del-carmen",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [
+   "https://mvngatahotel.com/thegourmetclub/"
+  ],
+  "correction": null,
+  "note": "Sitio oficial: bono de 15% en puntos solo si la compra es el día exacto del cumpleaños y acompañan al menos 3 personas (base 10%). Revisar si nuestro texto menciona esas condiciones."
+ },
+ {
+  "slug": "la-parrilla-playa-del-carmen",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "grupo-rosanegra-tulum",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "grupo-rosanegra-cancun",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "la-bodeguita-de-parceros-merida",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "dr-galletas-merida",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "yves-rocher-mexico",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Búsqueda no halló información de regalo de cumpleaños de Yves Rocher México."
+ },
+ {
+  "slug": "opticas-lux",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "La página del cupón solo muestra $800 para primera compra de armazón graduado; no menciona cumpleaños."
+ },
+ {
+  "slug": "lancome-mexico",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "kiehls-mexico",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "ulta-beauty-mexico",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [
+   "https://www.ulta.com.mx/ulta-beauty-benefits"
+  ],
+  "correction": null,
+  "note": "Sitio oficial: regalo de cumpleaños en tiendas físicas, requiere suscripción por correo y cumpleaños registrado; se elige en el mes y se usa el cupón enviado; sujeto a disponibilidad. No se confirmó si requiere compra."
+ },
+ {
+  "slug": "desertika-spa",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "only-nails",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "elemental-beauty-center",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "la-mer-mexico",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "pasteleria-lety",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Página de login no menciona el cupón de $50."
+ },
+ {
+  "slug": "outback-steakhouse-jalisco",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "La página oficial no menciona cupón de cumpleaños (solo Club Outbacker); términos en PDF/app no revisados."
+ },
+ {
+  "slug": "fogo-de-chao-mexico",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Búsqueda no halló promo de cumpleaños de Fogo de Chão en México (solo Fogo Rewards en EE. UU.)."
+ },
+ {
+  "slug": "fiesta-rewards-fine-dining-club",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [
+   "https://www.fiestarewards.com/finedining/"
+  ],
+  "correction": null,
+  "note": "Sitio oficial: 40% en la cuenta la semana posterior al cumpleaños, tope $12,000 (Casual/Invitta) o $15,000 (Fine Dining), reservar 24 h antes por Concierge; programa vigente del 6-may-2026 al 7-may-2027; no aplica a nivel Clásico."
+ },
+ {
+  "slug": "joeys-planet",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [
+   "https://www.joeysplanet.com.mx/promociones"
+  ],
+  "correction": null,
+  "note": "Sitio oficial vigente: niño cumpleañero del mes no paga entrada; viernes en Oceanía y Satélite, miércoles en Pabellón Bosques/Paseo Interlomas; presentar CURP y reservar mesa."
+ },
+ {
+  "slug": "bolerama",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Página de promociones no muestra la malteada de cumpleaños en el texto cargado."
+ },
+ {
+  "slug": "camino-real-huatulco-acapulco-cumpleanos",
+  "verdict": "vencida",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Vigencia registrada al 2026-12-15 ya pasó; el sitio oficial devolvió 404 en la página de ofertas y la búsqueda no halló una renovación de la oferta de cumpleaños."
+ },
+ {
+  "slug": "pista-de-hielo-la-noria-puebla",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Certificado del sitio no coincide con el host con www; no se pudo cargar."
+ },
+ {
+  "slug": "michael-kors-mexico",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "El sitio devolvió 403; no se pudo verificar."
+ },
+ {
+  "slug": "amelie-joyas",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Página no cargó la sección de rewards."
+ },
+ {
+  "slug": "gamer-score-cdmx",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Página de reservación no detalla beneficio de cumpleaños."
+ },
+ {
+  "slug": "c-and-a-mexico",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Fuentes en redes sociales o páginas que no cargaron; límite de verificación de herramientas; sin hallazgos nuevos."
+ },
+ {
+  "slug": "dportenis-club-dp-rewards",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [
+   "https://www.clubdp.mx/"
+  ],
+  "correction": null,
+  "note": "T&C oficiales: 10% de puntos sobre el total de compras en la semana de cumpleaños (4 días antes/después), tarjeta activa y perfil completo; dpcard ya no acumula puntos desde 1-oct-2025."
+ }
+]

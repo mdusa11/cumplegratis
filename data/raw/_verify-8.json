@@ -1,0 +1,748 @@
+[
+ {
+  "slug": "bimba-y-lola-mexico",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "FAQ oficial sigue describiendo código de 10% por newsletter, vigencia 1 mes; excluye Outlet y campañas especiales."
+ },
+ {
+  "slug": "singular-collective-springfield-womensecret",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Página de ventajas sigue con regalo de cumpleaños de $250; menciona compra mínima de $500 MXN (revisar si ya lo indicamos)."
+ },
+ {
+  "slug": "guess-mexico",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Suscripción sigue listando \"Descuento adicional en tu cumpleaños\"; sin monto."
+ },
+ {
+  "slug": "tommy-hilfiger-mexico",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio responde 403; sin nueva información."
+ },
+ {
+  "slug": "carters-oshkosh-my-rewarding-moments",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial sigue con 25% adicional por cumpleaños de hijos; requiere registrar hijos en perfil."
+ },
+ {
+  "slug": "new-era-mexico-rewards",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "T&C oficiales: 100 puntos de regalo por cumpleaños en todos los niveles."
+ },
+ {
+  "slug": "coach-mexico",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "T&C: código personal por newsletter, válido solo en el mes de cumpleaños, solo en mx.coach.com."
+ },
+ {
+  "slug": "rapsodia-mexico",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Loyalty: 20% Member y 25% VIP en mes de cumpleaños, una compra, precio regular."
+ },
+ {
+  "slug": "arella-mexico",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "T&C: cupón en mes de cumpleaños, solo en línea, se recibe al registrarse en Mi Cuenta."
+ },
+ {
+  "slug": "studio-f-mexico-ten-card",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Página Ten Card sigue mostrando 25% OFF de cumpleaños."
+ },
+ {
+  "slug": "scappino-mexico-bonus-card",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Loyalty sigue con bonificación de cumpleaños en una compra, con identificación oficial."
+ },
+ {
+  "slug": "etam-mexico-connect",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio 403; sin nueva información."
+ },
+ {
+  "slug": "todomoda-mexico-friends-club",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio confirma 900 / 1,350 / 2,250 puntos según nivel (Friend/Bestie/BFF)."
+ },
+ {
+  "slug": "ikea-family-mexico",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio sigue con \"Triple de puntos en tu cumple\"; no precisa \"primera compra del mes\"."
+ },
+ {
+  "slug": "city-club-premia",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Membresía Premia sigue con obsequio especial de cumpleaños en el mes."
+ },
+ {
+  "slug": "libreria-porrua-puntos",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio 403; sin nueva información."
+ },
+ {
+  "slug": "waldos-recompensas",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio sigue con puntos dobles en la semana de cumpleaños; T&C no lo mencionan."
+ },
+ {
+  "slug": "camino-real-polanco-buffet-cumpleanos",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Oferta oficial La Huerta vigente hasta 20-dic-2026 (vence en 3 días): buffet gratis con 5 comensales, L-S."
+ },
+ {
+  "slug": "camino-real-guadalajara-cumpleanos",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Oferta oficial vigente hasta diciembre 2026; 3 comensales, María Bonita o La Huerta."
+ },
+ {
+  "slug": "camino-real-pedregal-bistro-cumpleanos",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Oferta oficial vigente hasta diciembre 2026; 5 acompañantes."
+ },
+ {
+  "slug": "camino-real-monterrey-brunch-cumpleanos",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Oferta oficial vigente hasta 31-dic-2026; 4 comensales, domingos, $630 p/p."
+ },
+ {
+  "slug": "camino-real-monterrey-desayuno-chicas-cumpleanos",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Oferta oficial vigente hasta 31-dic-2026; 4 comensales, solo mujeres, L-S."
+ },
+ {
+  "slug": "quinta-real-aguascalientes-cumpleanos",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Oferta oficial vigente hasta 31-dic-2026; 3 invitados extra, brunch dominical, pastel y mimosa."
+ },
+ {
+  "slug": "quinta-real-zacatecas-cumpleanos",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Oferta oficial vigente hasta 31-dic-2026; 4 adultos, brunch sábado y domingo."
+ },
+ {
+  "slug": "quinta-real-huatulco-cumpleanos",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Oferta oficial vigente hasta 31-dic-2026; 3 invitados extra, desayuno y pastel."
+ },
+ {
+  "slug": "hs-hotsson-leon-los-vitrales-lady-gourmet-club",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial sigue con botella de vino de cortesía en cena de cumpleaños (Lady Gourmet Club)."
+ },
+ {
+  "slug": "hs-hotsson-silao-los-vitrales-lady-gourmet-club",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Mismo programa Lady Gourmet Club confirmado en página de León; página de Silao no revisada."
+ },
+ {
+  "slug": "hs-hotsson-queretaro-los-vitrales-lady-gourmet-club",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Mismo programa Lady Gourmet Club confirmado en página de León; página de Querétaro no revisada."
+ },
+ {
+  "slug": "riu-class-cumpleanos",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial RIU Class sigue con regalo especial el día de cumpleaños."
+ },
+ {
+  "slug": "amigo-milenium-cumpleanos",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se revisó (sin fuente consultada)."
+ },
+ {
+  "slug": "brisas-rewards-galeria-plaza-cumpleanos",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Página de registro no muestra beneficios; sin nueva información."
+ },
+ {
+  "slug": "zibu-allende-live-aqua-san-miguel-de-allende",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuentes oficiales revisadas."
+ },
+ {
+  "slug": "plaza-camelinas-queretaro-buffet-cumpleanero",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial: cumpleañero gratis con 3 acompañantes en Acuarelas, una semana antes o después con identificación."
+ },
+ {
+  "slug": "real-inn-tijuana-brunch",
+  "verdict": "vencida",
+  "confidence": "alta",
+  "newSources": [
+   "https://www.grupocaminoreal.com/en/real-inn-tijuana/special-offers"
+  ],
+  "correction": null,
+  "note": "Página oficial indica oferta de pastel en brunch dominical vigente hasta 7-dic-2026; ya pasó la fecha y no hay renovación visible."
+ },
+ {
+  "slug": "carolina-herrera-mexico",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial sigue con vela exclusiva en la fecha de cumpleaños, requiere newsletter."
+ },
+ {
+  "slug": "diesel-house-of-diesel-mexico",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio 403; sin nueva información."
+ },
+ {
+  "slug": "intimissimi-mexico",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial: Gold 20% y Platinum 25% en cumpleaños; Silver puntos dobles."
+ },
+ {
+  "slug": "calzedonia-mexico",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial: cupón de 20% por cumpleaños (Calzedonia Lover)."
+ },
+ {
+  "slug": "desigual-club-mexico",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial sigue mencionando descuento de cumpleaños; solo compras en línea."
+ },
+ {
+  "slug": "brooks-brothers-mexico",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Suscripción sigue con \"Descuento adicional en tu cumpleaños\"; sin porcentaje."
+ },
+ {
+  "slug": "columbia-club-mexico",
+  "verdict": "sigue-vigente",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Página del programa menciona el beneficio sin detalle."
+ },
+ {
+  "slug": "autodromo-de-leon",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Búsqueda sin confirmación de la promo; sin fuente oficial."
+ },
+ {
+  "slug": "raft-mexico-morelos",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuentes revisadas."
+ },
+ {
+  "slug": "cinedot-connect-pink",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se halló combo de cumpleaños Connect Pink; fuentes de terceros mencionan 2x1 en el mes de cumpleaños con Connect. Sin confirmación oficial."
+ },
+ {
+  "slug": "desafio-escape-rooms-satelite",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuentes oficiales; no se pudo verificar."
+ },
+ {
+  "slug": "jumpster-paquete-neon",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuentes oficiales; no se pudo verificar."
+ },
+ {
+  "slug": "upa-trampolines-antea-queretaro",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuentes oficiales; no se pudo verificar."
+ },
+ {
+  "slug": "la-chula-parque-deportes-extremos-merida",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio municipal sigue con fiestas infantiles gratis; parque cierra 24, 25, 31 dic y 1 ene, abre jueves a domingo."
+ },
+ {
+  "slug": "coryland-mty-monterrey",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuentes oficiales; no se pudo verificar."
+ },
+ {
+  "slug": "sky-balloons-vuelo-cumpleanos-teotihuacan",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuentes oficiales; no se pudo verificar."
+ },
+ {
+  "slug": "avex-tirolesas-cumpleanero-gratis",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuentes oficiales; no se pudo verificar."
+ },
+ {
+  "slug": "balneario-vito-atotonilco-de-tula",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio con certificado inválido; no se evadió."
+ },
+ {
+  "slug": "parque-acuatico-santa-rita-ayotlan",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial sigue con promo de cumpleaños 7 días antes o después; no precisa que sea entrada gratis; no válida en Semana Santa."
+ },
+ {
+  "slug": "mundo-granjero-tepetongo",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial: entrada gratis todo el mes de cumpleaños con INE o acta; no aplica en grupos."
+ },
+ {
+  "slug": "mexico-verde-jalcomulco",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuentes oficiales; no se pudo verificar."
+ },
+ {
+  "slug": "la-cerveceria-de-barrio",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuentes oficiales; no se pudo verificar."
+ },
+ {
+  "slug": "la-autentica-barberia",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio sigue con paquete premium de cumpleaños para socios."
+ },
+ {
+  "slug": "raices-mexico-glamping-cumpleanos-2x1",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "No se revisó."
+ },
+ {
+  "slug": "bp-bpme-rewards",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio devolvió 404."
+ },
+ {
+  "slug": "sears-tarjeta-magica-ninos",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial: cupón 10% por cumpleaños del niño, solo tienda física y con tarjeta vigente."
+ },
+ {
+  "slug": "buffet-xinhao-merida",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuentes oficiales; no se pudo verificar."
+ },
+ {
+  "slug": "galo-sushi-merida",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuentes oficiales; no se pudo verificar."
+ },
+ {
+  "slug": "fuego-real-merida",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuentes oficiales; no se pudo verificar."
+ },
+ {
+  "slug": "mansion-merida-desayuno",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuentes oficiales; no se pudo verificar."
+ },
+ {
+  "slug": "occidental-costa-cancun-daypass",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial vigente al 31-dic-2026; cumpleañero con al menos 2 adultos pagando; day pass no disponible 22-dic a 2-ene."
+ },
+ {
+  "slug": "el-paradero-durango",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuentes oficiales; no se pudo verificar."
+ },
+ {
+  "slug": "parque-girasoles-purisima",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Ficha oficial: cumpleañero gratis comprando 2 accesos; vigencia 01/01 al 31/12 de 2026; no aplica martes."
+ },
+ {
+  "slug": "porfirios-merida",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuentes oficiales; no se pudo verificar."
+ },
+ {
+  "slug": "habaneros-merida",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuentes oficiales; no se pudo verificar."
+ },
+ {
+  "slug": "las-estacas-morelos",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuentes oficiales; no se pudo verificar."
+ },
+ {
+  "slug": "bubba-gump-cancun",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Búsqueda sin confirmación de la promo."
+ },
+ {
+  "slug": "va-q-va-cancun",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuentes oficiales; no se pudo verificar."
+ },
+ {
+  "slug": "grilia-puebla",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sin fuentes oficiales; no se pudo verificar."
+ },
+ {
+  "slug": "sephora",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio 403; sin nueva información."
+ },
+ {
+  "slug": "xiaomi",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio 403; sin nueva información."
+ },
+ {
+  "slug": "victorias-secret",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial muestra beneficio de cumpleaños con código VSBDAY20."
+ },
+ {
+  "slug": "bath-and-body-works",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Home no menciona cupón de cumpleaños (contenido truncado); sin evidencia de cierre."
+ },
+ {
+  "slug": "palacio-de-hierro",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Página sigue con regalo, comida y vino/champagne para Tarjeta Socio y Total; Llave Palacio no aparece en esa página."
+ },
+ {
+  "slug": "liverpool",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial de Liverpool: 50% en restaurante, válido 1-ene a 31-dic 2026, consumo individual con credencial."
+ },
+ {
+  "slug": "tous",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial MYTOUS: regalo de cumpleaños en tienda en el mes, sin mínimo de compra; además 120 GEMS."
+ },
+ {
+  "slug": "nike",
+  "verdict": "sigue-vigente",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Página de registro sigue con \"Beneficio cumpleaños Nike Member\" sin detalle."
+ },
+ {
+  "slug": "adidas",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio 403; sin nueva información."
+ },
+ {
+  "slug": "h-and-m",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio 403; sin nueva información."
+ },
+ {
+  "slug": "innovasport",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio 403; sin nueva información."
+ },
+ {
+  "slug": "petco",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Home no menciona la galleta de cumpleaños; sin evidencia de cierre."
+ },
+ {
+  "slug": "sanborns",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio sigue con 15% extra o 20% en pastel de cumpleaños."
+ },
+ {
+  "slug": "pandora",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio 403; sin nueva información."
+ },
+ {
+  "slug": "benavides",
+  "verdict": "sigue-vigente",
+  "confidence": "alta",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio oficial: 1,000 puntos de cumpleaños adicionales a 1,000 de bienvenida."
+ },
+ {
+  "slug": "miniso",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio sigue con 20% de cumpleaños en la app."
+ },
+ {
+  "slug": "clinique",
+  "verdict": "sin-revisar",
+  "confidence": "baja",
+  "newSources": [],
+  "correction": null,
+  "note": "Sitio 403; sin nueva información."
+ },
+ {
+  "slug": "levis",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Página Red Tab sigue con \"Sorpresas por tu cumpleaños\" (descuento en el mes)."
+ },
+ {
+  "slug": "sally-beauty",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Home menciona descuento de cumpleaños para miembros."
+ },
+ {
+  "slug": "crocs",
+  "verdict": "sigue-vigente",
+  "confidence": "media",
+  "newSources": [],
+  "correction": null,
+  "note": "Página oficial sigue con descuento de cumpleaños Crocs Club; sin porcentaje."
+ }
+]
