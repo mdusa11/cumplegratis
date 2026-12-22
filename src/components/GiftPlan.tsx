@@ -16,12 +16,12 @@ export function GiftPlan({ total }: { total: number }) {
 
   if (!open)
     return (
-      <button type="button" onClick={() => setOpen(true)} className="btn btn-paper gap-2 !text-lg">
-        <Icon name="party" /> Regálale su plan a un amigo
+      <button type="button" onClick={() => setOpen(true)} className="btn btn-paper gap-2">
+        <Icon name="party" /> Para un amigo
       </button>
     );
   return (
-    <div className="card flex w-full flex-col gap-3 bg-paper p-4 sm:flex-row sm:items-center">
+    <div className="card col-span-2 flex w-full flex-col gap-3 bg-paper p-4 sm:flex-row sm:items-center">
       <p className="font-semibold sm:mr-2">¿Cuándo cumple tu amigo?</p>
       <div className="flex gap-2">
         <select aria-label="Día" value={d} onChange={(e) => setD(Number(e.target.value))} className="field w-24 cursor-pointer !py-2 !text-base">

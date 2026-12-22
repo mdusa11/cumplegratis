@@ -139,6 +139,12 @@ body::after {
   .btn-ink { @apply bg-ink text-paper; }
   .btn-paper { @apply bg-paper text-ink; }
 
+  /* Acciones del plan: 2×2 en el celular para no empujar la lista de regalos. */
+  .plan-actions > .btn, .plan-actions > .relative > .btn { width: 100%; padding-inline: 0.75rem; font-size: 1.05rem; }
+  @media (min-width: 40rem) {
+    .plan-actions > .btn, .plan-actions > .relative > .btn { width: auto; padding-inline: 1.5rem; font-size: 1.125rem; }
+  }
+
   .chip {
     @apply inline-flex items-center gap-1.5 rounded-full border-2 border-ink px-3 py-1 text-sm font-semibold leading-none whitespace-nowrap;
   }
@@ -193,6 +199,11 @@ body::after {
 .lazy-paint {
   content-visibility: auto;
   contain-intrinsic-size: auto 440px;
+}
+/* content-visibility recorta lo que sale de la caja: sin este margen interno se cortaba la sombra de las tarjetas. */
+.lazy-paint:not(.card) {
+  padding: 0 8px 8px 0;
+  margin: 0 -8px -8px 0;
 }
 
 @keyframes curtain {

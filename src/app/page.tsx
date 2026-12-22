@@ -80,7 +80,7 @@ export default function Home() {
       </Suspense>
       <Hero featured={stickers} total={stats.total} row={featured.slice(0, 12)} />
 
-      <div className="mx-auto max-w-7xl px-5 pt-8 sm:px-8">
+      <div className="mx-auto max-w-7xl px-5 pt-8 pb-8 sm:px-8 sm:pb-14">
         <NextMonthBanner {...nextMonth} />
       </div>
 

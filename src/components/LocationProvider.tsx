@@ -222,7 +222,7 @@ function LocationSheet({ initial, onClose }: { initial: UserLocation | null; onC
           ✕
         </button>
         <p className="mono-tag">Tu zona</p>
-        <h2 className="display mt-2 pr-12 text-6xl sm:text-7xl">¿Dónde estás?</h2>
+        <h2 className="display mt-2 pr-12 text-6xl !leading-none sm:text-7xl">¿Dónde estás?</h2>
         <p className="mt-3 text-lg font-medium">No todas las promos están en todos los estados. Te mostramos solo las que te quedan cerca.</p>
 
         <AnimatePresence mode="wait">

@@ -21,7 +21,7 @@ import { postJson } from "./SuggestForm";
 import { SplitText } from "./Reveal";
 import { buildIcs } from "@/lib/ics";
 import { track } from "@/lib/track";
-import { SAFE_DAYS, buildPlan, formatDate, type Birthday, type PlanItem } from "@/lib/plan";
+import { LAST_CALL_DAYS, SAFE_DAYS, buildPlan, formatDate, type Birthday, type PlanItem } from "@/lib/plan";
 import { AdSlot } from "./Ads";
 import { API_ENABLED, MONTHS, REMINDERS_ON, SITE, cn } from "@/lib/site";
 import { ReminderSignup } from "./ReminderSignup";
@@ -83,20 +83,25 @@ function Plan({ birthday, onEdit }: { birthday: Birthday; onEdit: () => void }) 
     [birthday, nearby, pick, location],
   );
   const done = useDone();
-  // Gratis primero y luego por fecha límite.
+  // Gratis primero y luego las marcas conocidas: por fecha límite salían en orden alfabético y Starbucks quedaba escondido.
   const free = (i: PlanItem) => (i.promo.benefitType === "gratis" ? 0 : 1);
-  const order = (a: PlanItem, b: PlanItem) => free(a) - free(b) || (a.registerBy?.getTime() ?? 0) - (b.registerBy?.getTime() ?? 0);
+  const order = (a: PlanItem, b: PlanItem) => free(a) - free(b) || byProminence(a.promo, b.promo);
   const urgent = plan.now.filter((i) => i.status === "urgente").sort(order);
   const late = plan.now.filter((i) => i.status === "tarde").sort(order);
   const later = [...plan.later].sort(order);
   const walkIn = [...plan.walkIn].sort(order);
+  const stillNow = [...plan.still.walkIn].sort(order);
+  const stillMember = [...plan.still.member].sort(order);
+  const monthEnd = formatDate(new Date(new Date().getFullYear(), birthday.m, 0));
+  // Con el cumpleaños encima, lo que sí se cobra es lo que no pide registro: va primero.
+  const walkInFirst = plan.daysLeft < LAST_CALL_DAYS;
   const needSignup = [...plan.now, ...plan.later];
   const doneCount = needSignup.filter((i) => done.includes(i.promo.slug)).length;
   const isToday = plan.daysLeft === 0;
 
   const downloadIcs = () => {
     track("share", { target: "calendario" });
-    const blob = new Blob([buildIcs(needSignup, plan.birthday)], { type: "text/calendar" });
+    const blob = new Blob([buildIcs([...urgent, ...late, ...later], plan.birthday)], { type: "text/calendar" });
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
@@ -163,6 +168,8 @@ function Plan({ birthday, onEdit }: { birthday: Birthday; onEdit: () => void }) 
     if (isToday) burst({ x: 0.5, y: 0.3 });
   }, [isToday]);
 
+  const walkInGroup = <Group id="sin-registro" icon="id" title="Sin registro" hint="Solo llega en tu fecha con identificación oficial." items={walkIn} birthday={plan.birthday} done={done} />;
+
   return (
     <>
       <LocationBand />
@@ -207,18 +214,17 @@ function Plan({ birthday, onEdit }: { birthday: Birthday; onEdit: () => void }) 
           <Stat value={needSignup.length} label="por registrar" color="var(--color-hot)" />
           <Stat value={plan.walkIn.length} label="solo con tu INE" color="var(--color-sky)" />
         </div>
-        <div className="mt-4 flex flex-wrap gap-3">
+        <div className="plan-actions mt-4 grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:gap-3">
         <ShareButton
           path={`/mi-cumple/?m=${birthday.m}&d=${birthday.d}`}
           text={`En mi cumple me regalan ${plan.total} cosas: café, pastel, cine y más. Arma tu plan gratis en Cumplegratis:`}
-          label="Compartir mi plan"
-          className="!text-lg"
+          label="Compartir"
         />
-        <button type="button" onClick={downloadIcs} className="btn btn-paper gap-2 !text-lg">
-          <Icon name="calendar" /> Agregar a mi calendario
+        <button type="button" onClick={downloadIcs} aria-label="Agregar a mi calendario" className="btn btn-paper gap-2">
+          <Icon name="calendar" /> Calendario
         </button>
-        <button type="button" onClick={shareImage} disabled={busy} className="btn btn-paper gap-2 !text-lg disabled:opacity-50">
-          <Icon name="share" /> {busy ? "Generando…" : "Compartir como imagen"}
+        <button type="button" onClick={shareImage} disabled={busy} className="btn btn-paper gap-2 disabled:opacity-50">
+          <Icon name="share" /> {busy ? "Generando…" : "Como imagen"}
         </button>
         <GiftPlan total={promos.length} />
         </div>
@@ -255,9 +261,11 @@ function Plan({ birthday, onEdit }: { birthday: Birthday; onEdit: () => void }) 
       </p>
       <nav aria-label="Secciones del plan" className="sticky top-[5.25rem] z-30 -mx-5 flex gap-2 overflow-x-auto border-y-2 border-ink bg-paper px-5 py-2 transition-[top] duration-[450ms] ease-[var(--ease-out-expo)] in-data-[nav=hidden]:top-0 sm:-mx-8 sm:px-8">
         {[
+          { id: "este-mes", label: "Todavía este mes", n: stillNow.length + stillMember.length },
+          ...(walkInFirst ? [{ id: "sin-registro", label: "Sin registro", n: walkIn.length }] : []),
           { id: "ya", label: "Regístrate ya", n: urgent.length + late.length },
           { id: "despues", label: "Más adelante", n: later.length },
-          { id: "sin-registro", label: "Sin registro", n: walkIn.length },
+          ...(walkInFirst ? [] : [{ id: "sin-registro", label: "Sin registro", n: walkIn.length }]),
         ]
           .filter((a) => a.n > 0)
           .map((a) => (
@@ -267,18 +275,29 @@ function Plan({ birthday, onEdit }: { birthday: Birthday; onEdit: () => void }) 
           ))}
       </nav>
       <Group
+        id="este-mes"
+        icon="gift"
+        title="Todavía este mes"
+        hint={`Ya cumpliste, pero estas valen todo tu mes y no piden registro. Cóbralas a más tardar el ${monthEnd}.`}
+        items={stillNow}
+        birthday={new Date()}
+        done={done}
+        extra={{ title: "Si ya estabas registrado", hint: "También valen todo tu mes. Revisa tu app o tu correo.", items: stillMember }}
+      />
+      {walkInFirst && walkInGroup}
+      <Group
         id="ya"
         icon="fire"
         title="Regístrate ya"
-        hint="Su fecha límite ya está cerca."
+        hint="Empieza por aquí: su fecha límite está cerca o la marca no la publica."
         items={urgent}
         birthday={plan.birthday}
         done={done}
-        extra={{ title: "Quizá ya no alcanzas (intenta igual)", hint: "Su plazo ya pasó. Algunas marcas igual lo aceptan, o te sirve para el próximo año.", items: late }}
+        extra={{ title: "Quizá ya no alcanzas (intenta igual)", hint: "Su plazo ya pasó o falta muy poco. Algunas marcas igual lo aceptan, o te sirve para el próximo año.", items: late }}
       />
       <Group id="despues" icon="calendar" title="Más adelante" hint="Tienes tiempo, pero no lo dejes para el final." items={later} birthday={plan.birthday} done={done} />
       {later.length > 0 && walkIn.length > 0 && <AdSlot className="my-6" />}
-      <Group id="sin-registro" icon="id" title="Sin registro" hint="Solo llega en tu fecha con identificación oficial." items={walkIn} birthday={plan.birthday} done={done} />
+      {!walkInFirst && walkInGroup}
 
       <InstallCard />
       {!REMINDERS_ON && API_ENABLED && <ReminderForm birthday={birthday} />}
@@ -418,7 +437,7 @@ function Row({ item, birthday, checked }: { item: PlanItem; birthday: Date; chec
           </AnimatePresence>
         </button>
       )}
-      <div className="min-w-0 flex-1">
+      <div className={cn("min-w-0 flex-1", needsSignup && "basis-[60%] sm:basis-0")}>
         <div className="flex flex-wrap items-center gap-2">
           <Link
             href={`/promos/${promo.slug}`}
@@ -442,15 +461,17 @@ function Row({ item, birthday, checked }: { item: PlanItem; birthday: Date; chec
           </p>
         )}
       </div>
-      <div className="flex flex-wrap items-center gap-2">
+      <div className="flex w-full flex-wrap items-center gap-2 empty:hidden sm:w-auto sm:shrink-0">
         {registerBy && (
           <span className="flex flex-col gap-1">
             <span className={cn("chip self-start", status === "tarde" ? "bg-paper-2" : status === "urgente" ? "bg-sun" : "bg-paper")}>
-              <Icon name="register" /> {status === "tarde" ? "Quizá ya no alcanzas" : `Regístrate antes del ${formatDate(registerBy)}`}
+              <Icon name="register" /> {status === "tarde" ? "Quizá ya no alcanzas" : item.asap ? "Regístrate hoy mismo" : `Regístrate antes del ${formatDate(registerBy)}`}
             </span>
             {status !== "tarde" && (
               <span className="pl-1 text-xs font-medium opacity-70">
-                {estimated
+                {item.asap
+                  ? "La marca no dice con cuánta anticipación."
+                  : estimated
                   ? `Sugerido: ${SAFE_DAYS} días antes. La marca no dice cuántos.`
                   : `La marca pide ${days(promo.registerDaysBefore ?? 0)} de anticipación.`}
               </span>

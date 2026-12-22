@@ -29,6 +29,8 @@ export default async function GuidePage({ params }: PageProps<"/guias/[slug]">) 
   const ids = g.sections.map((s) => slugify(s.title));
   const firstList = g.sections.findIndex((s) => (s.promos?.length ?? 0) > 6);
   let adsLeft = 3;
+  // Las primeras van en tarjeta; el resto en renglones compactos (con todas en tarjeta la guía medía 55,000 px).
+  const CARDS = 10;
   const tips = g.sections.find((s) => s.tips)?.tips?.slice(0, 3);
   const others = GUIDES.filter((o) => o.slug !== g.slug);
 
@@ -73,13 +75,8 @@ export default async function GuidePage({ params }: PageProps<"/guias/[slug]">) 
           {s.text && <p className="mt-4 text-lg leading-relaxed">{s.text}</p>}
           {s.promos && s.promos.length > 0 && (
             <ol className="mt-6 space-y-3">
-              {s.promos.map((p, i) => (
+              {s.promos.slice(0, s.promos.length > CARDS + 3 ? CARDS : undefined).map((p, i) => (
                 <Fragment key={p.slug}>
-                {i > 0 && i % 10 === 0 && adsLeft-- > 0 && (
-                  <li className="list-none">
-                    <AdSlot />
-                  </li>
-                )}
                 {si === firstList && i === 5 && (
                   <li className="list-none">
                     <PlanCta />
@@ -103,6 +100,22 @@ export default async function GuidePage({ params }: PageProps<"/guias/[slug]">) 
                 </Fragment>
               ))}
             </ol>
+          )}
+          {s.promos && s.promos.length > CARDS + 3 && (
+            <>
+              {adsLeft-- > 0 && <AdSlot className="mt-6" />}
+              <ol start={CARDS + 1} className="card mt-6 grid grid-cols-1 gap-x-8 bg-paper px-5 py-2 sm:grid-cols-2">
+                {s.promos.slice(CARDS).map((p) => (
+                  <li key={p.slug} className="border-b-2 border-ink/10 py-3">
+                    <Link href={`/promos/${p.slug}`} className="block hover:text-hot">
+                      <b className="display block text-2xl">{p.brand}</b>
+                      <span className="text-base font-medium">{p.benefit}</span>
+                    </Link>
+                    <span className="block text-sm opacity-80">{promoLine(p)}</span>
+                  </li>
+                ))}
+              </ol>
+            </>
           )}
           {s.tips && (
             <ul className="mt-6 space-y-3">

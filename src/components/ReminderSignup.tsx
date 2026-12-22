@@ -27,9 +27,9 @@ export function ReminderSignup({ birthday, city, className = "my-16" }: { birthd
   };
 
   return (
-    <section className={`card bg-lilac p-7 sm:p-10 ${className}`}>
+    <section className={`card bg-lilac p-5 sm:p-10 ${className}`}>
       <p className="mono-tag">Recordatorios</p>
-      <h2 className="display mt-2 text-5xl sm:text-7xl">Te avisamos a tiempo</h2>
+      <h2 className="display mt-2 text-4xl sm:text-7xl">Te avisamos a tiempo</h2>
       <p className="mt-3 max-w-xl text-lg font-medium">Un correo cuando toque registrarte y otro cuando se acerque tu cumple. Nada de spam.</p>
       <AnimatePresence mode="wait">
         {state === "ok" ? (

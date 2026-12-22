@@ -45,9 +45,10 @@ export const isThinState = (state: StateCode) =>
 export const CITY_GROUP_MIN = 6;
 /** Además, negocios locales propios: sin ellos la página sería casi idéntica a la de cualquier otra ciudad. */
 export const CITY_GROUP_MIN_LOCAL = 3;
-export const GROUP_PAGE: Record<GroupId, { slug: string; title: (city: string) => string; question: (city: string) => string; h1: string; lead: string }> = {
+export const GROUP_PAGE: Record<GroupId, { slug: string; short: string; title: (city: string) => string; question: (city: string) => string; h1: string; lead: string }> = {
   comida: {
     slug: "comida-gratis",
+    short: "Comida gratis",
     title: (c) => `Comida gratis en tu cumpleaños en ${c}`,
     question: (c) => `¿Dónde te dan comida gratis en tu cumpleaños en ${c}?`,
     h1: "Comida gratis en tu cumple en",
@@ -55,6 +56,7 @@ export const GROUP_PAGE: Record<GroupId, { slug: string; title: (city: string) =
   },
   tiendas: {
     slug: "regalos-en-tiendas",
+    short: "Regalos en tiendas",
     title: (c) => `Regalos y descuentos de cumpleaños en tiendas de ${c}`,
     question: (c) => `¿Qué tiendas de ${c} te regalan algo en tu cumpleaños?`,
     h1: "Regalos de cumple en tiendas de",
@@ -62,6 +64,7 @@ export const GROUP_PAGE: Record<GroupId, { slug: string; title: (city: string) =
   },
   diversion: {
     slug: "diversion-gratis",
+    short: "Cine y parques",
     title: (c) => `Cine, parques y diversión gratis en tu cumpleaños en ${c}`,
     question: (c) => `¿Dónde celebrar gratis tu cumpleaños en ${c}?`,
     h1: "Cine y diversión gratis en",
@@ -69,6 +72,7 @@ export const GROUP_PAGE: Record<GroupId, { slug: string; title: (city: string) =
   },
   servicios: {
     slug: "servicios-y-viajes",
+    short: "Bancos, apps y viajes",
     title: (c) => `Bancos, apps y viajes con regalo de cumpleaños en ${c}`,
     question: (c) => `¿Qué bancos, apps o viajes dan regalo de cumpleaños en ${c}?`,
     h1: "Servicios con regalo de cumple en",

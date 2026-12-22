@@ -107,7 +107,7 @@ export default async function CityPage({ params }: PageProps<"/ciudades/[slug]">
           {cityGroups(slug).map((g) => (
             <li key={g}>
               <Link href={`/ciudades/${slug}/${GROUP_PAGE[g].slug}`} className="chip max-w-full !whitespace-normal bg-paper leading-tight transition-colors hover:bg-acid">
-                {GROUP_PAGE[g].title(slug === "cdmx" ? "CDMX" : name)}
+                {GROUP_PAGE[g].short} en {slug === "cdmx" ? "CDMX" : name}
               </Link>
             </li>
           ))}

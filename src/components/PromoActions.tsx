@@ -45,14 +45,23 @@ export function PersonalCard({ promo, className }: { promo: Promo; className?: s
       </p>
     );
   }
-  const item = buildPlan(birthday, [promo]).now[0] ?? buildPlan(birthday, [promo]).later[0];
+  const plan = buildPlan(birthday, [promo]);
+  if (plan.still.member.length > 0) {
+    return (
+      <p className={cn("card bg-acid p-4 text-base font-semibold", className)}>
+        <Icon name="gift" /> Ya cumpliste, pero esta vale todo tu mes: si ya estabas registrado, cóbrala a más tardar el <b>{formatDate(new Date(new Date().getFullYear(), birthday.m, 0))}</b>.
+      </p>
+    );
+  }
+  const item = plan.now[0] ?? plan.later[0];
   if (!item?.registerBy) return null;
+  const late = item.status === "tarde";
   return (
     <p className={cn("card bg-acid p-4 text-base font-semibold", className)}>
       <Icon name="calendar" /> Para tu cumple del {birthday.d} de {MONTHS[birthday.m - 1]}:{" "}
-      {item.status === "tarde" ? "debiste registrarte antes del" : "regístrate antes del"} <b>{formatDate(item.registerBy)}</b>
-      {item.status === "tarde" && ". Quizá ya no alcanzas; intenta igual"}
-      {item.estimated && <span className="mt-1 block text-sm font-medium">Estimado a {SAFE_DAYS} días: la marca no publica su anticipación.</span>}
+      {item.asap ? <b>regístrate hoy mismo</b> : late && item.estimated ? "quizá ya no alcanzas; intenta igual" : <>{late ? "debiste registrarte antes del" : "regístrate antes del"} <b>{formatDate(item.registerBy)}</b></>}
+      {late && !item.estimated && ". Quizá ya no alcanzas; intenta igual"}
+      {item.estimated && <span className="mt-1 block text-sm font-medium">{item.asap || late ? "La marca no publica con cuánta anticipación; entre antes, mejor." : `Estimado a ${SAFE_DAYS} días: la marca no publica su anticipación.`}</span>}
     </p>
   );
 }
