@@ -13,6 +13,7 @@ import { ReportChange } from "./ReportChange";
 import { AVAILABILITY_LABEL, availability, isAvailable, type Availability } from "@/lib/availability";
 import { CITIES, STATES } from "@/lib/places";
 import { CATEGORIES, CONFIDENCE, GROUPS, WINDOW_LABEL, CONFIDENCE_RANK, byProminence, coverageLabel, groupOf, quickRules, ruleIcon, readableSources, validityText, type Promo } from "@/lib/promo-meta";
+import { usePromoText } from "@/lib/promo-text";
 import { cacheFichas } from "@/lib/offline";
 import { lockScroll } from "@/lib/scroll";
 import { cn } from "@/lib/site";
@@ -41,6 +42,14 @@ export function PromoSheetProvider({ children }: { children: ReactNode }) {
 const STAGGER = { hidden: {}, show: { transition: { staggerChildren: 0.05, delayChildren: 0.15 } } };
 const ITEM = { hidden: { opacity: 0, y: 14 }, show: { opacity: 1, y: 0, transition: { type: "spring" as const, stiffness: 320, damping: 28 } } };
 
+const Loading = () => (
+  <span role="status" className="block animate-pulse space-y-2">
+    <span className="sr-only">Cargando…</span>
+    <span className="block h-4 rounded-full bg-paper-2" />
+    <span className="block h-4 w-2/3 rounded-full bg-paper-2" />
+  </span>
+);
+
 const BANNER: Record<Availability, { bg: string; icon: IconName }> = {
   nacional: { bg: "bg-sky", icon: "mexico" },
   "tu-ciudad": { bg: "bg-acid", icon: "check" },
@@ -59,7 +68,8 @@ function Sheet({ promo, onClose }: { promo: Promo; onClose: () => void }) {
   const cat = CATEGORIES[promo.category];
   const rules = quickRules(promo);
   const avail = location ? availability(promo, location) : null;
-  const sources = readableSources(promo.sources);
+  const text = usePromoText(promo);
+  const sources = text ? readableSources(text.sources) : [];
 
   useEffect(() => {
     lockScroll(true);
@@ -190,7 +200,7 @@ function Sheet({ promo, onClose }: { promo: Promo; onClose: () => void }) {
 
             <Section title="Cuándo">
               <motion.p variants={ITEM} className="text-lg">
-                <Icon name="calendar" /> {promo.windowNote}
+                <Icon name="calendar" /> {text ? text.windowNote : WINDOW_LABEL[promo.window]}
               </motion.p>
               {validityText(promo) && (
                 <motion.p variants={ITEM} className="mt-1 text-base font-semibold">
@@ -201,7 +211,7 @@ function Sheet({ promo, onClose }: { promo: Promo; onClose: () => void }) {
 
             <Section title="Cómo cobrarlo">
               <motion.p variants={ITEM} className="text-lg">
-                {promo.howToClaim}
+                {text ? text.howToClaim : text === null ? <Loading /> : "No se pudo cargar el detalle. Revisa tu conexión y abre la página completa."}
               </motion.p>
             </Section>
 
@@ -209,9 +219,9 @@ function Sheet({ promo, onClose }: { promo: Promo; onClose: () => void }) {
               <motion.p variants={ITEM} className="text-lg font-semibold">
                 <Icon name="pin" /> {coverageLabel(promo)}
               </motion.p>
-              {promo.locationNote && (
+              {text && text.locationNote && (
                 <motion.p variants={ITEM} className="mt-1 text-base">
-                  {promo.locationNote}
+                  {text.locationNote}
                 </motion.p>
               )}
               {(promo.cities.length > 0 || promo.states.length > 0) && (
@@ -231,10 +241,10 @@ function Sheet({ promo, onClose }: { promo: Promo; onClose: () => void }) {
               )}
             </Section>
 
-            {promo.details && (
+            {text !== false && (!text || text.details) && (
               <Section title="Letra chiquita">
                 <motion.p variants={ITEM} className="text-base leading-relaxed">
-                  {promo.details}
+                  {text ? text.details : <Loading />}
                 </motion.p>
               </Section>
             )}

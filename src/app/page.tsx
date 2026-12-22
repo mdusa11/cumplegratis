@@ -17,11 +17,13 @@ import { CITIES, type CitySlug } from "@/lib/places";
 import { ClipReveal, CountUp, Magnetic, TitleReveal } from "@/components/fx";
 import { SwipeDeck } from "@/components/SwipeDeck";
 import { GUIDES } from "@/lib/guides";
-import { GROUPS, byProminence, groupOf, promos, stats, type GroupId } from "@/lib/promos";
+import { GROUPS, byProminence, groupOf, inDeck, promos, stats, type GroupId } from "@/lib/promos";
 
 const featured = promos.filter((p) => p.benefitType === "gratis" && p.confidence === "alta").sort(byProminence);
 const nextMonth = nextMonthReach();
-const stickers = featured.filter((p) => p.brand.length <= 11);
+// Solo lo que se pinta: cada promo que se pasa a un componente de cliente viaja completa en el HTML.
+const stickers = featured.filter((p) => p.brand.length <= 11).slice(0, 3);
+const deck = promos.filter(inDeck).sort(byProminence);
 
 const TOP_CITIES: CitySlug[] = [
   "cdmx",
@@ -201,7 +203,7 @@ export default function Home() {
             </Reveal>
           </div>
           <div data-no-fab>
-            <SwipeDeck promos={[...featured, ...promos.filter((p) => p.benefitType !== "gratis" && p.confidence !== "baja")]} />
+            <SwipeDeck first={deck.slice(0, 12)} total={deck.length} />
           </div>
         </div>
       </section>

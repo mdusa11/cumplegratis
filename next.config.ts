@@ -13,6 +13,8 @@ const nextConfig: NextConfig = {
   ...(pages && { basePath }),
   // Las rutas /api viven en route.dynamic.ts: en modo estático esa extensión no cuenta y se excluyen solas.
   pageExtensions: staticExport ? ["tsx", "ts"] : ["tsx", "ts", "dynamic.ts"],
+  // El navegador recibe el catálogo sin los textos largos (los baja aparte al abrir una promo); el build usa el completo.
+  turbopack: { resolveAlias: { "@/data/promos.json": { browser: "./src/data/promos-lite.json" } } },
   env: {
     NEXT_PUBLIC_BASE_PATH: basePath,
     NEXT_PUBLIC_STATIC: staticExport ? "1" : "",

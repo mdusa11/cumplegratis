@@ -1,4 +1,4 @@
-/** Cortina verde que se levanta en cada cambio de página. Es CSS puro para que nunca tape la página si el JS tarda. */
+/** Cortina que se levanta en cada cambio de página (no en la primera carga). Es CSS puro para que nunca tape la página si el JS tarda. */
 export default function Template({ children }: { children: React.ReactNode }) {
   return (
     <>

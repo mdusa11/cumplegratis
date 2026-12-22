@@ -10,7 +10,10 @@ export function useLazy<T>(loader: () => Promise<T>, eager = false) {
   const go = useCallback(() => {
     if (started.current) return;
     started.current = true;
-    load.current().then(setData);
+    // Sin conexión: se queda como estaba y el siguiente intento vuelve a pedirlo.
+    load.current().then(setData, () => {
+      started.current = false;
+    });
   }, []);
   useEffect(() => {
     if (eager) {

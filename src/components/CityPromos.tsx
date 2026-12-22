@@ -13,6 +13,7 @@ import { CATEGORIES, GROUPS, type CategoryId, type Promo } from "@/lib/promo-met
 import type { CitySlug, StateCode } from "@/lib/places";
 import { cn } from "@/lib/site";
 import { useLazy } from "@/lib/use-lazy";
+import { usePreloadPromoText } from "@/lib/promo-text";
 import { saveLocation } from "@/lib/storage";
 
 const PAGE = 24;
@@ -28,6 +29,7 @@ export function CityPromos({ city, state, name, initial }: Props) {
   const [cat, setCat] = useState<CategoryId | null>(null);
   const [chan, setChan] = useState<ChannelPick>("todas");
   const loc = useMemo(() => ({ state, city }), [state, city]);
+  usePreloadPromoText();
   const [data, go] = useLazy(() => loadCity(city));
   const all = useMemo(() => (data ? [...data.local, ...data.national] : []), [data]);
 

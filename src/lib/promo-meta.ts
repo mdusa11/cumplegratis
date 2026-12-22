@@ -57,6 +57,7 @@ export const CONFIDENCE: Record<Confidence, { label: string; hint: string }> = {
   baja: { label: "Sin confirmar", hint: "No encontramos una fuente reciente. Pregunta antes de ir." },
 };
 
+// En el navegador, las promos de `promos` llegan sin details, howToClaim, windowNote, locationNote ni sources: ahí usar usePromoText.
 export type Promo = {
   slug: string;
   brand: string;
@@ -185,6 +186,9 @@ export function prominence(p: Promo) {
   const famous = FAMOUS_RANK.get(p.slug) ?? FAMOUS.length;
   return tier * 1000 + famous * 10 + CONFIDENCE_RANK[p.confidence];
 }
+
+/** Las que salen en el mazo de «Modo descubrir»: gratis verificadas y el resto de beneficios con alguna fuente reciente. */
+export const inDeck = (p: Promo) => (p.benefitType === "gratis" ? p.confidence === "alta" : p.confidence !== "baja");
 
 export const byProminence = (a: Promo, b: Promo) => prominence(a) - prominence(b) || a.brand.localeCompare(b.brand, "es");
 

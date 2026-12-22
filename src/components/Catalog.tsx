@@ -16,6 +16,7 @@ import { SAFE_DAYS } from "@/lib/plan";
 import { BENEFIT, CATEGORIES, GROUPS, byProminence, groupOf, normalize, type BenefitType, type CategoryId, type GroupId, type Promo } from "@/lib/promo-meta";
 import { AD_EVERY, PAGE_SIZE, cn } from "@/lib/site";
 import { loadPromos, useLazy } from "@/lib/use-lazy";
+import { usePreloadPromoText } from "@/lib/promo-text";
 
 type GroupFilter = GroupId | "todos";
 
@@ -51,6 +52,7 @@ export function Catalog({ total, channels, children }: { total: number; channels
   const [sort, setSort] = useState<Sort>(pick(params.get("orden"), ["az", "facil"], "populares"));
   const { location, openPicker } = useLocation();
   useAutoAskLocation();
+  usePreloadPromoText();
   const [all, go] = useLazy(loadPromos, params.toString() !== "");
   const promos = all ?? NONE;
   useEffect(() => {

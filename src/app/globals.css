@@ -176,6 +176,8 @@ body::after {
   color: var(--color-hot);
 }
 
+/* Solo al cambiar de página: en la primera carga tapaba 0.6 s un contenido que ya estaba pintado. Providers pone data-moved. */
+html:not([data-moved]) .curtain { display: none; }
 .curtain {
   position: fixed;
   inset: 0;
@@ -196,6 +198,8 @@ body::after {
 }
 
 /* Las listas largas solo se dibujan cuando están cerca de la pantalla. */
+html[data-bday] .when-no-bday, html:not([data-bday]) .when-bday { display: none; }
+
 .lazy-paint {
   content-visibility: auto;
   contain-intrinsic-size: auto 440px;

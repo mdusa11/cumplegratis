@@ -16,3 +16,11 @@ const cityStates = Object.fromEntries(Object.entries(CITIES).map(([k, c]) => [k,
 await mkdir("public/data", { recursive: true });
 await writeFile("public/data/promos-min.json", JSON.stringify({ cityStates, promos: min }));
 console.log(`promos-min.json: ${min.length} promos con programa`);
+
+// Para el navegador, el catálogo va en dos partes: lo que usan listas, filtros y plan (≈50 KB), y el texto largo que solo se lee
+// al abrir una promo (≈100 KB). next.config cambia promos.json por la ligera en el paquete del navegador.
+const TEXT = ["details", "howToClaim", "windowNote", "locationNote", "sources"];
+const pick = (p, keep) => Object.fromEntries(Object.entries(p).filter(([k]) => keep(k)));
+await writeFile("src/data/promos-lite.json", JSON.stringify(promos.map((p) => pick(p, (k) => !TEXT.includes(k)))));
+await writeFile("src/data/promos-text.json", JSON.stringify(Object.fromEntries(promos.map((p) => [p.slug, pick(p, (k) => TEXT.includes(k))]))));
+console.log(`promos-lite.json y promos-text.json: ${promos.length} promos`);

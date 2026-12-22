@@ -1,26 +1,39 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Icon } from "./Icon";
-import { AnimatePresence, motion, useMotionValue, useTransform, type PanInfo } from "motion/react";
+import { AnimatePresence, motion, useInView, useMotionValue, useTransform, type PanInfo } from "motion/react";
 import { useLocation } from "./LocationProvider";
 import { useOpenPromo } from "./PromoSheet";
 import { BenefitBadge } from "./BenefitBadge";
 import { availability, isAvailable } from "@/lib/availability";
-import { CATEGORIES, GROUPS, byProminence, coverageLabel, groupOf, quickRules, type Promo } from "@/lib/promo-meta";
+import { CATEGORIES, GROUPS, byProminence, coverageLabel, groupOf, inDeck, quickRules, type Promo } from "@/lib/promo-meta";
 
 const THRESHOLD = 110;
 export const buzz = () => navigator.vibrate?.(12);
 
 /** Mazo de tarjetas: desliza a la derecha para ver la promo, a la izquierda para pasar. */
-export function SwipeDeck({ promos }: { promos: Promo[] }) {
+export function SwipeDeck({ first, total }: { first: Promo[]; total: number }) {
   const { location } = useLocation();
   const openPromo = useOpenPromo();
-  const list = useMemo(
-    () => (location ? promos.filter((p) => isAvailable(availability(p, location))) : promos).toSorted(byProminence),
-    [promos, location],
-  );
   const [index, setIndex] = useState(0);
+  // El HTML trae las primeras; el mazo completo baja al deslizar, o al acercarse si hay que filtrar por ciudad.
+  const [all, setAll] = useState<Promo[] | null>(null);
+  const box = useRef<HTMLDivElement>(null);
+  const near = useInView(box, { once: true, margin: "600px" });
+  const wanted = index > 0 || (near && !!location);
+  useEffect(() => {
+    if (!wanted) return;
+    let alive = true;
+    import("@/lib/promos").then(({ promos }) => alive && setAll(promos.filter(inDeck).sort(byProminence)));
+    return () => {
+      alive = false;
+    };
+  }, [wanted]);
+  const list = useMemo(() => {
+    const deck = all ?? first;
+    return location ? deck.filter((p) => isAvailable(availability(p, location))) : deck;
+  }, [all, first, location]);
   const [dir, setDir] = useState(0);
 
   if (list.length === 0) return null;
@@ -34,7 +47,7 @@ export function SwipeDeck({ promos }: { promos: Promo[] }) {
   };
 
   return (
-    <div className="mx-auto flex max-w-md flex-col items-center">
+    <div ref={box} className="mx-auto flex max-w-md flex-col items-center">
       <div className="relative h-[27rem] w-full sm:h-[29rem]">
         <AnimatePresence custom={dir} initial={false}>
           {[2, 1, 0].map((depth) => {
@@ -54,7 +67,7 @@ export function SwipeDeck({ promos }: { promos: Promo[] }) {
           <Icon name="close" className="!size-7" />
         </motion.button>
         <p className="mono-tag w-20 text-center">
-          {(index % list.length) + 1} / {list.length}
+          {(index % list.length) + 1} / {all || location ? list.length : total}
         </p>
         <motion.button
           type="button"

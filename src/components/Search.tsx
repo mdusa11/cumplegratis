@@ -9,6 +9,7 @@ import { useLocation } from "./LocationProvider";
 import { useOpenPromo } from "./PromoSheet";
 import { AVAILABILITY_RANK, availability, type Availability } from "@/lib/availability";
 import { CITIES, STATES } from "@/lib/places";
+import { loadPromoText } from "@/lib/promo-text";
 import { CATEGORIES, GROUPS, byProminence, groupOf, normalize, type Promo } from "@/lib/promo-meta";
 import { lockScroll } from "@/lib/scroll";
 import { MONTHS, cn, whatsappUrl } from "@/lib/site";
@@ -46,7 +47,7 @@ type Entry = { p: Promo; brand: string; text: string };
 // Las ~500 promos se descargan hasta que alguien abre el buscador, no en cada página.
 let index: Promise<Entry[]> | null = null;
 const loadIndex = () =>
-  (index ??= import("@/lib/promos").then(({ promos }) =>
+  (index ??= Promise.all([import("@/lib/promos"), loadPromoText()]).then(([{ promos }, notes]) =>
     promos.map((p) => {
   const places = [...p.cities, ...(p.presence?.cities ?? [])].map((c) => CITIES[c].name);
   const states = [...p.states, ...(p.presence?.states ?? [])].map((s) => STATES[s].name);
@@ -55,7 +56,7 @@ const loadIndex = () =>
     p,
     brand: norm(p.brand),
     text: norm(
-      [p.brand, p.program, p.benefit, cat.label, GROUPS[cat.group].label, p.locationNote, p.program ? "" : "sin registro", ...places, ...states].join(" "),
+      [p.brand, p.program, p.benefit, cat.label, GROUPS[cat.group].label, notes[p.slug]?.locationNote, p.program ? "" : "sin registro", ...places, ...states].join(" "),
     ),
   };
     }),

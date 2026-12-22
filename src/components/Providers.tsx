@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, type ReactNode } from "react";
+import { useEffect, useLayoutEffect, useRef, type ReactNode } from "react";
+import { usePathname } from "next/navigation";
 import { Analytics } from "./Analytics";
 import { MotionConfig } from "motion/react";
 import Lenis from "lenis";
@@ -11,6 +12,12 @@ import { PromoSheetProvider } from "./PromoSheet";
 
 
 export function Providers({ children }: { children: ReactNode }) {
+  const pathname = usePathname();
+  const landed = useRef(pathname);
+  // Antes de pintar la página nueva, para que la cortina arranque completa.
+  useLayoutEffect(() => {
+    if (pathname !== landed.current) document.documentElement.dataset.moved = "1";
+  }, [pathname]);
   useEffect(() => {
     // Lenis solo suaviza la rueda del mouse: en táctil no hace nada, así que ahí ni se monta.
     if (matchMedia("(prefers-reduced-motion: reduce)").matches || !matchMedia("(hover: hover) and (pointer: fine)").matches) return;
