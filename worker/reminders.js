@@ -21,12 +21,6 @@ async function hash(s) {
   return [...new Uint8Array(buf).slice(0, 8)].map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 
-// Aparta el turno de envío en una sola sentencia: de varias peticiones a la vez, solo una recibe el token y manda correo.
-async function claimSend(env, email, now) {
-  const row = await env.DB.prepare(`UPDATE reminders SET change_sent_at = ?2 WHERE email = ?1 AND COALESCE(change_sent_at, created_at) < ?2 - 300000 RETURNING token`).bind(email, now).first();
-  return row?.token ?? null;
-}
-
 export async function signup(request, env) {
   const origin = request.headers.get("origin") ?? request.headers.get("referer") ?? "";
   if (!/^https:\/\/([a-z0-9-]+\.)?cumplegratis\.fun(\/|$)/.test(origin)) return new Response(null, { status: 403 });
@@ -53,43 +47,54 @@ export async function signup(request, env) {
   if (email.length > 254 || !EMAIL.test(email)) return json({ ok: false, error: "email" }, 400);
   if (!Number.isInteger(month) || month < 1 || month > 12 || !Number.isInteger(day) || day < 1 || day > DAYS_IN[month - 1]) return json({ ok: false, error: "fecha" }, 400);
 
+  // Cada rama escribe los datos y aparta el envío en una sola sentencia: sin turno no se guarda nada, así que ninguna
+  // fecha cambia sin que su correo salga. Máximo un correo cada 5 min, para que nadie use el formulario para acosar.
+  const TURN = `COALESCE(change_sent_at, created_at) < ${now - 5 * 60000}`;
   const row = await env.DB.prepare(`SELECT state FROM reminders WHERE email = ?1`).bind(email).first();
-  let mail = null;
+  let claim;
   if (!row) {
-    const token = newToken();
-    await env.DB.prepare(`INSERT INTO reminders (email, month, day, state, city, token, created_at) VALUES (?1, ?2, ?3, 'pending', ?4, ?5, ?6)`).bind(email, month, day, city, token, now).run();
-    mail = token;
+    claim = env.DB.prepare(`INSERT INTO reminders (email, month, day, state, city, token, created_at) VALUES (?1, ?2, ?3, 'pending', ?4, ?5, ?6) ON CONFLICT (email) DO NOTHING RETURNING token`).bind(email, month, day, city, newToken(), now);
   } else if (row.state === "active") {
     // Cualquiera puede escribir un correo ajeno en el formulario: el cambio queda en espera hasta que el dueño lo confirme.
-    await env.DB.prepare(`UPDATE reminders SET pending_month = ?2, pending_day = ?3, pending_city = ?4 WHERE email = ?1`).bind(email, month, day, city).run();
-    mail = await claimSend(env, email, now);
+    claim = env.DB.prepare(`UPDATE reminders SET pending_month = ?2, pending_day = ?3, pending_city = ?4, change_sent_at = ?5 WHERE email = ?1 AND state = 'active' AND ${TURN} RETURNING token`).bind(email, month, day, city, now);
   } else if (row.state === "pending") {
-    // Evita que reenviar el formulario use nuestro correo para acosar a alguien: máximo un reenvío cada 5 min.
-    await env.DB.prepare(`UPDATE reminders SET month = ?2, day = ?3, city = COALESCE(?4, city) WHERE email = ?1`).bind(email, month, day, city).run();
-    mail = await claimSend(env, email, now);
+    claim = env.DB.prepare(`UPDATE reminders SET month = ?2, day = ?3, city = COALESCE(?4, city), change_sent_at = ?5 WHERE email = ?1 AND state = 'pending' AND ${TURN} RETURNING token`).bind(email, month, day, city, now);
   } else {
     // Re-alta tras baja: token nuevo (el viejo ya no sirve) y otra vez doble opt-in.
-    const token = newToken();
-    await env.DB.prepare(`UPDATE reminders SET month = ?2, day = ?3, city = ?4, state = 'pending', token = ?5, created_at = ?6, confirmed_at = NULL, unsubscribed_at = NULL, last_sent = NULL, change_sent_at = NULL WHERE email = ?1`).bind(email, month, day, city, token, now).run();
-    mail = token;
+    claim = env.DB.prepare(`UPDATE reminders SET month = ?2, day = ?3, city = ?4, state = 'pending', token = ?5, created_at = ?6, confirmed_at = NULL, unsubscribed_at = NULL, last_sent = NULL, change_sent_at = NULL,
+      pending_month = NULL, pending_day = NULL, pending_city = NULL WHERE email = ?1 AND state = 'unsubscribed' RETURNING token`).bind(email, month, day, city, newToken(), now);
   }
-  if (mail) await send(env, message(email, mail, confirmMail(mail, month, day)));
+  const mail = (await claim.first())?.token;
+  if (!mail) {
+    // Doble clic: el correo con esa misma fecha ya salió. Con otra fecha, que lo intente en unos minutos.
+    const same = await env.DB.prepare(`SELECT 1 AS si FROM reminders WHERE email = ?1 AND COALESCE(pending_month, month) = ?2 AND COALESCE(pending_day, day) = ?3`).bind(email, month, day).first();
+    return same ? json({ ok: true }) : json({ ok: false, error: "espera" }, 429);
+  }
+  await send(env, message(email, mail, confirmMail(mail, month, day)));
   return json({ ok: true });
 }
 
 export async function confirm(request, env) {
   const t = new URL(request.url).searchParams.get("t") ?? "";
-  const res = TOKEN.test(t)
-    ? await env.DB.batch([
-        // Al confirmar el alta se libera el turno de envío: si corrige su fecha enseguida, el correo del cambio sí sale.
-        env.DB.prepare(`UPDATE reminders SET change_sent_at = CASE WHEN state = 'pending' THEN 0 ELSE change_sent_at END, state = 'active', confirmed_at = COALESCE(confirmed_at, ?2) WHERE token = ?1 AND state IN ('pending','active')`).bind(t, Date.now()),
-        // Si había un cambio de fecha en espera, se aplica ahora que el dueño del correo lo confirmó.
-        env.DB.prepare(
-          `UPDATE reminders SET month = pending_month, day = pending_day, city = COALESCE(pending_city, city), last_sent = NULL,
-           pending_month = NULL, pending_day = NULL, pending_city = NULL WHERE token = ?1 AND state = 'active' AND pending_month IS NOT NULL`,
-        ).bind(t),
-      ])
-    : null;
+  const [, mm, dd] = /^(\d\d)(\d\d)$/.exec(new URL(request.url).searchParams.get("f") ?? "") ?? [];
+  const month = Number(mm), day = Number(dd);
+  const dated = month >= 1 && month <= 12 && day >= 1 && day <= DAYS_IN[month - 1];
+  // Al confirmar el alta se libera el turno de envío: si corrige su fecha enseguida, el correo del cambio sí sale.
+  const activate = env.DB.prepare(
+    `UPDATE reminders SET change_sent_at = CASE WHEN state = 'pending' THEN 0 ELSE change_sent_at END, state = 'active', confirmed_at = COALESCE(confirmed_at, ?2) WHERE token = ?1 AND state IN ('pending','active')`,
+  ).bind(t, Date.now());
+  // Se aplica la fecha del enlace. Los correos anteriores al 22-dic-2026 no la traen: aplican el cambio en espera.
+  const apply = dated
+    ? env.DB.prepare(
+        `UPDATE reminders SET month = ?2, day = ?3, last_sent = CASE WHEN month = ?2 AND day = ?3 THEN last_sent END,
+         city = CASE WHEN pending_month = ?2 AND pending_day = ?3 THEN COALESCE(pending_city, city) ELSE city END,
+         pending_month = NULL, pending_day = NULL, pending_city = NULL WHERE token = ?1 AND state = 'active'`,
+      ).bind(t, month, day)
+    : env.DB.prepare(
+        `UPDATE reminders SET month = pending_month, day = pending_day, city = COALESCE(pending_city, city), last_sent = NULL,
+         pending_month = NULL, pending_day = NULL, pending_city = NULL WHERE token = ?1 AND state = 'active' AND pending_month IS NOT NULL`,
+      ).bind(t);
+  const res = TOKEN.test(t) ? await env.DB.batch([activate, apply]) : null;
   const ok = res?.[0]?.meta?.changes > 0;
   return new Response(null, { status: 302, headers: { Location: `/mi-cumple/?recordatorio=${ok ? "ok" : "error"}`, "Cache-Control": "no-store" } });
 }

@@ -5,7 +5,8 @@ const REPLY = "contacto@dusasolutions.com";
 const MONTHS = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
 
 export const unsubUrl = (token) => `${SITE}/api/reminders/unsubscribe?t=${token}`;
-export const confirmUrl = (token) => `${SITE}/api/reminders/confirm?t=${token}`;
+// La fecha va en el enlace: se confirma justo lo que dice el correo, aunque alguien pida otra fecha después.
+export const confirmUrl = (token, month, day) => `${SITE}/api/reminders/confirm?t=${token}&f=${String(month).padStart(2, "0")}${String(day).padStart(2, "0")}`;
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 
 /** Un mensaje listo para Resend. Las cabeceras de baja son obligatorias (Gmail/Yahoo las exigen para envíos masivos). */
@@ -87,7 +88,7 @@ const p = (html, extra = "") => `<p style="margin:0 0 ${extra || "0"} 0">${html}
 
 export function confirmMail(token, month, day) {
   const when = `${day} de ${MONTHS[month - 1]}`;
-  const url = confirmUrl(token);
+  const url = confirmUrl(token, month, day);
   const { html, text } = layout(token, {
     title: "Confirma tu correo",
     preheader: "Un toque en el botón y quedas listo. Si no fuiste tú, ignóralo.",
