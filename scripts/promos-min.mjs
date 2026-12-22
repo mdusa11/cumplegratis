@@ -5,9 +5,9 @@ import { CITIES } from "../src/lib/places.ts";
 
 const promos = JSON.parse(await readFile("src/data/promos.json", "utf8"));
 const min = promos
-  .filter((p) => p.program)
+  .filter((p) => p.program && !(p.validUntil && p.validUntil < new Date().toISOString().slice(0, 10)))
   .map((p) => ({
-    slug: p.slug, brand: p.brand, program: p.program, registerDaysBefore: p.registerDaysBefore, benefit: p.benefit,
+    slug: p.slug, brand: p.brand, program: p.program, registerDaysBefore: p.registerDaysBefore, benefit: p.benefit, validUntil: p.validUntil ?? null,
     confidence: p.confidence, coverage: p.coverage, states: p.states, cities: p.cities,
     presence: p.presence ? { states: p.presence.states, cities: p.presence.cities, online: !!p.presence.online } : null,
   }));

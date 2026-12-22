@@ -21,6 +21,8 @@ export function generateStaticParams() {
 }
 
 const year = new Date().getFullYear();
+// Las cadenas son casi las mismas en todos los estados: las primeras en tarjeta y el resto en renglones (la página medía 62 mil px).
+const NATIONAL_CARDS = 12;
 
 export async function generateMetadata({ params }: PageProps<"/estados/[slug]">): Promise<Metadata> {
   const code = stateBySlug((await params).slug);
@@ -128,12 +130,24 @@ export default async function StatePage({ params }: PageProps<"/estados/[slug]">
         <TitleReveal text="Las *cadenas de siempre" className="text-5xl sm:text-7xl" />
         <p className="mt-3 text-lg font-medium">Primero las que tienen sucursal en {name}; luego las que se cobran en línea o en todo el país.</p>
         <ul className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {national.map((p) => (
+          {national.slice(0, NATIONAL_CARDS).map((p) => (
             <li key={p.slug} className="lazy-paint">
               <PromoCard promo={p} />
             </li>
           ))}
         </ul>
+        {national.length > NATIONAL_CARDS && (
+          <ul className="card mt-8 grid grid-cols-1 gap-x-8 bg-paper px-5 py-2 sm:grid-cols-2 lg:grid-cols-3">
+            {national.slice(NATIONAL_CARDS).map((p) => (
+              <li key={p.slug} className="border-b-2 border-ink/10">
+                <Link href={`/promos/${p.slug}`} className="block py-3 hover:text-hot">
+                  <b className="display block text-2xl">{p.brand}</b>
+                  <span className="text-base font-medium">{p.benefit}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        )}
       </section>
 
       <FaqList items={faq} className="mt-20" />

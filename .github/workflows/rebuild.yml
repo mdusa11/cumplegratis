@@ -15,13 +15,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      # Compara contra el último commit (= la última publicación), no contra "ayer": si GitHub se salta o retrasa
+      # una corrida, la siguiente lo alcanza. También reconstruye al cambiar de mes (páginas por mes y año en títulos).
       - id: check
         run: |
-          n=$(node -e 'const y=new Date(Date.now()-864e5).toISOString().slice(0,10); console.log(require("./src/data/promos.json").filter(p=>p.validUntil===y).length)')
-          echo "expired=$n" >> "$GITHUB_OUTPUT"
-      - if: steps.check.outputs.expired != '0' || github.event_name == 'workflow_dispatch'
+          last=$(git log -1 --format=%cI)
+          LAST="$last" node -e '
+            const mx = (d) => new Date(new Date(d) - 6 * 36e5).toISOString().slice(0, 10);
+            const last = mx(process.env.LAST), today = mx(Date.now());
+            const n = require("./src/data/promos.json").filter((p) => p.validUntil && p.validUntil >= last && p.validUntil < today).length;
+            const month = last.slice(0, 7) !== today.slice(0, 7);
+            console.log(`expired=${n}\nrebuild=${n > 0 || month}`);
+          ' | tee -a "$GITHUB_OUTPUT"
+      - if: steps.check.outputs.rebuild == 'true' || github.event_name == 'workflow_dispatch'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit --allow-empty -m "Rebuild: ${{ steps.check.outputs.expired }} promo(s) vencieron ayer"
+          git commit --allow-empty -m "Rebuild: ${{ steps.check.outputs.expired }} promo(s) vencidas desde la última publicación"
           git push

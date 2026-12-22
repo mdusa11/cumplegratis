@@ -5,6 +5,8 @@ const modName = process.env.PW_MODULE || 'playwright';
 const { chromium } = await import(modName.startsWith('/') ? pathToFileURL(modName).href : modName);
 
 const IGNORED = ['googlesyndication', 'adsbygoogle', 'cloudflareinsights', 'doubleclick'];
+// El sitio local se sirve sin el Worker: /api/* da 404 ahí y no es una falla (en producción sí cuenta).
+if (/localhost|127\.0\.0\.1/.test(base)) IGNORED.push('/api/');
 const ignored = (s = '') => IGNORED.some((d) => s.includes(d));
 
 const routes = [

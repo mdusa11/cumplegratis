@@ -31,7 +31,7 @@ export async function generateMetadata({ params }: PageProps<"/ciudades/[slug]">
   const name = CITIES[slug].name;
   return {
     title: `Promociones de cumpleaños en ${slug === "cdmx" ? "CDMX" : name} ${year}: ${local.length + national.length} lugares`,
-    description: clip(`${local.length + national.length} lugares que te regalan algo en tu cumpleaños en ${name}, ${STATES[CITIES[slug].state].name}: ${local.length} locales y ${national.length} cadenas nacionales. Requisitos y cómo cobrarlos.`),
+    description: clip(`${local.length + national.length} lugares que te regalan algo en tu cumpleaños en ${name}${STATES[CITIES[slug].state].name === name ? "" : `, ${STATES[CITIES[slug].state].name}`}: ${local.length} locales y ${national.length} cadenas nacionales. Requisitos y cómo cobrarlos.`),
     alternates: { canonical: `/ciudades/${slug}` },
     ...(isThinCity(slug) && { robots: { index: false, follow: true } }),
   };
@@ -106,8 +106,8 @@ export default async function CityPage({ params }: PageProps<"/ciudades/[slug]">
         <ul className="mt-6 flex flex-wrap gap-2">
           {cityGroups(slug).map((g) => (
             <li key={g}>
-              <Link href={`/ciudades/${slug}/${GROUP_PAGE[g].slug}`} className="chip bg-paper transition-colors hover:bg-acid">
-                {GROUP_PAGE[g].title(name)}
+              <Link href={`/ciudades/${slug}/${GROUP_PAGE[g].slug}`} className="chip max-w-full !whitespace-normal bg-paper leading-tight transition-colors hover:bg-acid">
+                {GROUP_PAGE[g].title(slug === "cdmx" ? "CDMX" : name)}
               </Link>
             </li>
           ))}

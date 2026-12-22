@@ -49,10 +49,18 @@ button{margin-top:12px;width:100%;font-family:"Big Shoulders",sans-serif;text-tr
 const html = (body, status = 200, headers = {}) =>
   new Response(body, { status, headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store", ...headers } });
 
+const MAX_TRIES_HOUR = 10;
+
 async function login(request, env) {
+  // Tope de intentos fallidos por IP y hora (hash con hora, se purga en el cron): sin esto se podía adivinar la contraseña a la fuerza.
+  const hour = Math.floor(Date.now() / 3600000);
+  const h = await sign("login", `${request.headers.get("cf-connecting-ip") ?? "local"}|${hour}`);
+  const tries = await env.DB.prepare("SELECT n FROM reminder_rate WHERE h = ?1 AND hour = ?2").bind(h, hour).first();
+  if (tries?.n >= MAX_TRIES_HOUR) return html(loginPage("Demasiados intentos. Prueba en una hora."), 429);
   const form = await request.formData();
   const password = String(form.get("password") ?? "");
   if (!env.PANEL_PASSWORD || !same(password, env.PANEL_PASSWORD)) {
+    await env.DB.prepare("INSERT INTO reminder_rate (h, hour, n) VALUES (?1, ?2, 1) ON CONFLICT (h, hour) DO UPDATE SET n = n + 1").bind(h, hour).run();
     await new Promise((r) => setTimeout(r, 600));
     return html(loginPage("Contraseña incorrecta."), 401);
   }

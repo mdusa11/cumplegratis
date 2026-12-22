@@ -85,14 +85,17 @@ const VALIDITY = [
   new RegExp(String.raw`hasta\s+el\s+${DATE}`, "gi"),
   new RegExp(String.raw`vigencia\s+[^.;]{0,25}?[–-]\s*${DATE}`, "gi"),
 ];
-const BUILD_YEAR = new Date().getFullYear();
+// Año de las fechas escritas sin año. Fijo a propósito: con el año en curso, al regenerar en enero una promo de 2026 "revivía" un año más.
+const DEFAULT_YEAR = 2026;
+// Las vencidas hace poco se quedan en el JSON: el sitio no las lista, pero su ficha sigue viva con el aviso (ver src/lib/promos.ts).
+const GRACE_DAYS = 60;
 
 function validUntil(p) {
   const text = [p.details, p.windowNote, p.locationNote].filter(Boolean).join(" ");
   let best = null;
   for (const re of VALIDITY) {
     for (const m of text.matchAll(re)) {
-      const [day, mon, year] = [Number(m[1]), MONTHS[m[2].toLowerCase()], m[3] ? Number(m[3]) : BUILD_YEAR];
+      const [day, mon, year] = [Number(m[1]), MONTHS[m[2].toLowerCase()], m[3] ? Number(m[3]) : DEFAULT_YEAR];
       if (!(day >= 1 && day <= 31)) continue;
       const iso = new Date(Date.UTC(year, mon, day)).toISOString().slice(0, 10);
       if (!best || iso > best) best = iso;
@@ -260,13 +263,15 @@ for (const f of fixes) {
 }
 
 const today = new Date().toISOString().slice(0, 10);
+const graceStart = new Date(Date.now() - GRACE_DAYS * 864e5).toISOString().slice(0, 10);
 let expired = 0;
 for (const p of bySlug.values()) {
   p.validUntil = validUntil(p);
   if (p.validUntil && p.validUntil < today) {
+    const gone = p.validUntil < graceStart;
     expired++;
-    warnings.push(`${p.slug}: vencida el ${p.validUntil}, se quita`);
-    bySlug.delete(p.slug);
+    warnings.push(`${p.slug}: vencida el ${p.validUntil}, ${gone ? "se quita" : "solo queda su ficha con aviso"}`);
+    if (gone) bySlug.delete(p.slug);
   }
 }
 
@@ -278,7 +283,7 @@ console.log(
   `✓ ${promos.length} promos (alta ${count("confidence", "alta")}, media ${count("confidence", "media")}, baja ${count("confidence", "baja")}), ` +
     `${rejected} rechazadas, ${applied} con ubicación verificada aparte, ${located} cadenas con sucursales, ${verified.up} confirmadas y ${verified.gone} quitadas al re-verificar → ${OUT}`,
 );
-console.log(`  vigencia: ${promos.filter((p) => p.validUntil).length} con fecha de fin, ${expired} vencidas quitadas`);
+console.log(`  vigencia: ${promos.filter((p) => p.validUntil).length} con fecha de fin, ${expired} vencidas`);
 console.log(
   `  cobertura: nacional ${count("coverage", "nacional")}, estados ${count("coverage", "estados")}, ciudades ${count("coverage", "ciudades")}, sin dato ${count("coverage", null)}`,
 );

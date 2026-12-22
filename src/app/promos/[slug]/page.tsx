@@ -11,7 +11,7 @@ import { WhereCard } from "@/components/WhereCard";
 import { ParallaxIcon } from "@/components/ParallaxIcon";
 import { Reveal, SplitText } from "@/components/Reveal";
 import { TitleReveal } from "@/components/fx";
-import { CATEGORIES, CONFIDENCE, GROUPS, WINDOW_LABEL, coverageLabel, getPromo, groupOf, money, promos, relatedPromos, signupLabel, days, quickRules, validityText, readableSources, type Promo } from "@/lib/promos";
+import { CATEGORIES, CONFIDENCE, GROUPS, WINDOW_LABEL, coverageLabel, getPromo, groupOf, money, promos, recentlyExpired, relatedPromos, signupLabel, days, quickRules, validityText, readableSources, type Promo } from "@/lib/promos";
 import { ReportChange } from "@/components/ReportChange";
 import { breadcrumbs, clip, jsonLd } from "@/lib/site";
 import { DoneToggle, PersonalCard } from "@/components/PromoActions";
@@ -22,10 +22,12 @@ import { STATE_SLUG } from "@/lib/seo-pages";
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return promos.map((p) => ({ slug: p.slug }));
+  return [...promos, ...recentlyExpired].map((p) => ({ slug: p.slug }));
 }
 
 const year = new Date().getFullYear();
+const expiredPromo = (slug: string) => recentlyExpired.find((p) => p.slug === slug);
+const longDate = (iso: string) => new Date(`${iso}T12:00:00`).toLocaleDateString("es-MX", { day: "numeric", month: "long", year: "numeric" });
 
 // Como la gente lo busca: "<marca> cumpleaños", qué regala y el año. Si no cabe (~60), el regalo va en la descripción.
 const plainBrand = (b: string) => b.replace(/\s*\([^)]*\)/g, "").trim();
@@ -42,11 +44,13 @@ function promoTitle(p: Promo) {
 }
 
 export async function generateMetadata({ params }: PageProps<"/promos/[slug]">): Promise<Metadata> {
-  const promo = getPromo((await params).slug);
+  const { slug } = await params;
+  const expired = expiredPromo(slug);
+  const promo = getPromo(slug) ?? expired;
   if (!promo) return {};
   return {
-    title: promoTitle(promo),
-    description: clip(`${promo.details} Requisitos, cuándo registrarte y cómo cobrarlo paso a paso.`),
+    title: expired ? `${plainBrand(promo.brand)} cumpleaños: ¿sigue vigente en ${year}?` : promoTitle(promo),
+    description: clip(expired ? `La promo de cumpleaños de ${promo.brand} venció el ${longDate(promo.validUntil!)} y aún no confirmamos si se renovó. Qué regalaba y qué otras hay.` : `${promo.details} Requisitos, cuándo registrarte y cómo cobrarlo paso a paso.`),
     alternates: { canonical: `/promos/${promo.slug}` },
     // Sin confirmar: visible en el sitio, pero fuera del índice de Google hasta verificarla (calidad del dominio).
     ...(promo.confidence === "baja" && { robots: { index: false, follow: true } }),
@@ -89,7 +93,9 @@ function SourceList({ list, className = "mt-4" }: { list: string[]; className?: 
 }
 
 export default async function PromoPage({ params }: PageProps<"/promos/[slug]">) {
-  const promo = getPromo((await params).slug);
+  const { slug } = await params;
+  const expired = expiredPromo(slug);
+  const promo = getPromo(slug) ?? expired;
   if (!promo) notFound();
 
   const cat = CATEGORIES[promo.category];
@@ -103,6 +109,7 @@ export default async function PromoPage({ params }: PageProps<"/promos/[slug]">)
   ].filter(Boolean);
   const stepList = steps(promo);
   const faq = [
+    ...(expired ? [{ q: `¿Sigue vigente la promo de cumpleaños de ${promo.brand}?`, a: `No lo hemos confirmado. La última vigencia que publicó la marca terminó el ${longDate(promo.validUntil!)}. Pregunta en la marca antes de ir.` }] : []),
     { q: `¿Qué regala ${promo.brand} en tu cumpleaños?`, a: `${promo.benefit}. ${promo.details}` },
     {
       q: `¿Hay que registrarse para el regalo de cumpleaños de ${promo.brand}?`,
@@ -154,6 +161,11 @@ export default async function PromoPage({ params }: PageProps<"/promos/[slug]">)
               {/cumple/i.test(promo.benefit) ? "" : " en tu cumpleaños"}
             </span>
           </h1>
+          {expired && (
+            <p role="status" className="card mt-8 max-w-2xl bg-sun p-5 text-lg font-medium">
+              <b>Venció el {longDate(promo.validUntil!)}.</b> Todavía no confirmamos si {promo.brand} la renovó. Pregunta en la marca antes de ir; abajo está lo que ofrecía.
+            </p>
+          )}
           <div className="mt-8 flex flex-wrap gap-2">
             <BenefitBadge type={promo.benefitType} />
             <span className="chip bg-paper">{WINDOW_LABEL[promo.window]}</span>
@@ -172,7 +184,7 @@ export default async function PromoPage({ params }: PageProps<"/promos/[slug]">)
             </Link>
             <ShareButton path={`/promos/${promo.slug}/`} text={`${promo.brand}: ${promo.benefit} en tu cumpleaños. Así se cobra:`} />
           </div>
-          {promo.program && (
+          {promo.program && !expired && (
             <div className="mt-6 flex max-w-2xl flex-col items-start gap-3">
               <PersonalCard promo={promo} className="w-full" />
               <DoneToggle promo={promo} />
@@ -204,8 +216,8 @@ export default async function PromoPage({ params }: PageProps<"/promos/[slug]">)
           <TitleReveal text="Cómo cobrarlo" className="mt-16 text-6xl sm:text-7xl" />
           <ol className="mt-8 space-y-5">
             {stepList.map((s, i) => (
-              <Reveal key={s.title} delay={i * 0.08}>
-                <li className="card flex gap-5 bg-paper p-6">
+              <li key={s.title}>
+                <Reveal delay={i * 0.08} className="card flex gap-5 bg-paper p-6">
                   <span className="display flex size-14 shrink-0 items-center justify-center rounded-full border-[2.5px] border-ink bg-acid text-3xl">
                     {i + 1}
                   </span>
@@ -213,8 +225,8 @@ export default async function PromoPage({ params }: PageProps<"/promos/[slug]">)
                     <h3 className="display text-3xl">{s.title}</h3>
                     <p className="mt-1 text-lg">{s.body}</p>
                   </div>
-                </li>
-              </Reveal>
+                </Reveal>
+              </li>
             ))}
           </ol>
 
@@ -262,8 +274,8 @@ export default async function PromoPage({ params }: PageProps<"/promos/[slug]">)
           </Reveal>
           <Reveal className="card bg-paper-2 p-6">
             <p className="mono-tag">¿Qué tan segura es?</p>
-            <p className="display mt-2 text-4xl">{confidence.label}</p>
-            <p className="mt-2">{confidence.hint}</p>
+            <p className="display mt-2 text-4xl">{expired ? "Por confirmar" : confidence.label}</p>
+            <p className="mt-2">{expired ? "La vigencia que publicó la marca ya terminó. Pregunta antes de ir." : confidence.hint}</p>
             <Link href="/como-verificamos" className="mt-2 inline-block text-sm font-bold underline underline-offset-4 hover:text-hot">
               Cómo verificamos
             </Link>

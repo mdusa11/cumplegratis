@@ -9,7 +9,7 @@ import { cn } from "@/lib/site";
 /** Separa lo local de lo que es igual en todo México (cadenas y promos en línea). */
 export function ChannelFilter({ value, onChange, counts, id }: { value: ChannelPick; onChange: (c: ChannelPick) => void; counts: Record<ChannelPick, number>; id: string }) {
   return (
-    <div role="tablist" aria-label="Dónde se cobra" className="flex gap-2 overflow-x-auto pb-1">
+    <div role="group" aria-label="Dónde se cobra" className="flex gap-2 overflow-x-auto pb-1">
       <LayoutGroup id={id}>
         {(["todas", "local", "sucursal", "en-linea"] as ChannelPick[]).map((c) => {
           const active = value === c;
@@ -17,8 +17,7 @@ export function ChannelFilter({ value, onChange, counts, id }: { value: ChannelP
             <button
               key={c}
               type="button"
-              role="tab"
-              aria-selected={active}
+              aria-pressed={active}
               onClick={() => onChange(c)}
               disabled={!counts[c] && !active}
               className={cn(

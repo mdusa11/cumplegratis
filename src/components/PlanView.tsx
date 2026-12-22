@@ -16,7 +16,7 @@ import { useOpenPromo } from "./PromoSheet";
 import { availability, channel, isAvailable } from "@/lib/availability";
 import { ChannelFilter } from "./ChannelFilter";
 import { countChannels, type ChannelPick } from "@/lib/channels";
-import { byProminence, days, groupOf, promos, type Promo } from "@/lib/promos";
+import { byProminence, days, groupOf, promos, validityText, type Promo } from "@/lib/promos";
 import { postJson } from "./SuggestForm";
 import { SplitText } from "./Reveal";
 import { buildIcs } from "@/lib/ics";
@@ -169,7 +169,7 @@ function Plan({ birthday, onEdit }: { birthday: Birthday; onEdit: () => void }) 
       <BlokkuWelcome />
       {reminder && (
         <p role="status" className={cn("card mb-6 p-4 font-semibold", reminder === "ok" ? "bg-acid" : "bg-hot")}>
-          {reminder === "ok" ? "Listo: tus recordatorios están activos. Te escribimos 30 días antes de tu cumple." : "Ese enlace ya no es válido. Suscríbete otra vez desde aquí abajo."}
+          {reminder === "ok" ? `Listo: tus recordatorios están activos. ${plan.daysLeft > 30 ? "Te escribimos 30 días antes de tu cumple." : plan.daysLeft > 1 ? "Te escribimos antes de tu cumple; mientras, empieza por la lista de abajo." : "Te escribimos para tu próximo cumple."}` : "Ese enlace ya no es válido. Suscríbete otra vez desde aquí abajo."}
         </p>
       )}
       <section className="pb-12">
@@ -272,12 +272,13 @@ function Plan({ birthday, onEdit }: { birthday: Birthday; onEdit: () => void }) 
         title="Regístrate ya"
         hint="Su fecha límite ya está cerca."
         items={urgent}
+        birthday={plan.birthday}
         done={done}
         extra={{ title: "Quizá ya no alcanzas (intenta igual)", hint: "Su plazo ya pasó. Algunas marcas igual lo aceptan, o te sirve para el próximo año.", items: late }}
       />
-      <Group id="despues" icon="calendar" title="Más adelante" hint="Tienes tiempo, pero no lo dejes para el final." items={later} done={done} />
+      <Group id="despues" icon="calendar" title="Más adelante" hint="Tienes tiempo, pero no lo dejes para el final." items={later} birthday={plan.birthday} done={done} />
       {later.length > 0 && walkIn.length > 0 && <AdSlot className="my-6" />}
-      <Group id="sin-registro" icon="id" title="Sin registro" hint="Solo llega en tu fecha con identificación oficial." items={walkIn} done={done} />
+      <Group id="sin-registro" icon="id" title="Sin registro" hint="Solo llega en tu fecha con identificación oficial." items={walkIn} birthday={plan.birthday} done={done} />
 
       <InstallCard />
       {!REMINDERS_ON && API_ENABLED && <ReminderForm birthday={birthday} />}
@@ -287,7 +288,7 @@ function Plan({ birthday, onEdit }: { birthday: Birthday; onEdit: () => void }) 
 
 function Countdown({ value }: { value: number }) {
   return (
-    <span className="inline-flex overflow-hidden" aria-label={String(value)}>
+    <span role="img" className="inline-flex overflow-hidden" aria-label={String(value)}>
       {String(value)
         .split("")
         .map((digit, i) => (
@@ -325,7 +326,7 @@ function Stat({ value, label, color }: { value: number; label: string; color: st
 
 type Extra = { title: string; hint: string; items: PlanItem[] };
 
-function Group({ id, icon, title, hint, items, done, extra }: { id: string; icon: IconName; title: string; hint: string; items: PlanItem[]; done: string[]; extra?: Extra }) {
+function Group({ id, icon, title, hint, items, birthday, done, extra }: { id: string; icon: IconName; title: string; hint: string; items: PlanItem[]; birthday: Date; done: string[]; extra?: Extra }) {
   if (items.length === 0 && !extra?.items.length) return null;
   return (
     <section id={id} className="scroll-mt-36 py-10">
@@ -334,12 +335,12 @@ function Group({ id, icon, title, hint, items, done, extra }: { id: string; icon
         {title}
       </h2>
       {items.length > 0 && <p className="mt-2 text-lg font-medium">{hint}</p>}
-      <Rows items={items} done={done} />
+      <Rows items={items} birthday={birthday} done={done} />
       {extra && extra.items.length > 0 && (
         <div className={items.length ? "mt-10" : "mt-6"}>
           <h3 className="display text-3xl text-ink/70 sm:text-4xl">{extra.title}</h3>
           <p className="mt-1 text-base font-medium opacity-70">{extra.hint}</p>
-          <Rows items={extra.items} done={done} />
+          <Rows items={extra.items} birthday={birthday} done={done} />
         </div>
       )}
     </section>
@@ -348,7 +349,7 @@ function Group({ id, icon, title, hint, items, done, extra }: { id: string; icon
 
 const GROUP_LIMIT = 10;
 
-function Rows({ items, done }: { items: PlanItem[]; done: string[] }) {
+function Rows({ items, birthday, done }: { items: PlanItem[]; birthday: Date; done: string[] }) {
   const [all, setAll] = useState(false);
   if (items.length === 0) return null;
   // Las ya registradas bajan al final del grupo (el orden original se conserva dentro de cada mitad).
@@ -366,7 +367,7 @@ function Rows({ items, done }: { items: PlanItem[]; done: string[] }) {
           viewport={{ once: true, margin: "-40px" }}
           transition={{ delay: Math.min(i, 6) * 0.05, type: "spring", stiffness: 260, damping: 26 }}
         >
-          <Row item={item} checked={done.includes(item.promo.slug)} />
+          <Row item={item} birthday={birthday} checked={done.includes(item.promo.slug)} />
         </motion.li>
       ))}
     </ul>
@@ -379,8 +380,10 @@ function Rows({ items, done }: { items: PlanItem[]; done: string[] }) {
   );
 }
 
-function Row({ item, checked }: { item: PlanItem; checked: boolean }) {
+function Row({ item, birthday, checked }: { item: PlanItem; birthday: Date; checked: boolean }) {
   const { promo, registerBy, status, estimated } = item;
+  // La vigencia publicada termina antes de su cumple: no se la prometemos.
+  const endsBefore = promo.validUntil && new Date(`${promo.validUntil}T23:59:59`) < birthday;
   const openPromo = useOpenPromo();
   const needsSignup = status !== "sin-registro";
   const toggle = (e: React.MouseEvent) => {
@@ -431,6 +434,7 @@ function Row({ item, checked }: { item: PlanItem; checked: boolean }) {
           <BenefitBadge type={promo.benefitType} className="!text-sm" />
         </div>
         <p className="mt-1 font-medium">{promo.benefit}</p>
+        {endsBefore && <p className="mt-1 text-sm font-bold">{validityText(promo)}, antes de tu cumple. Confirma que siga.</p>}
         {promo.requirements.length > 0 && (
           <p className="mt-1 text-sm opacity-80">
             {promo.requirements.slice(0, 2).join(" · ")}

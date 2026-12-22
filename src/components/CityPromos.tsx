@@ -73,7 +73,7 @@ export function CityPromos({ city, state, name, initial }: Props) {
         <div className="mt-3">
           <ChannelFilter id="city-channel" value={chan} onChange={setChan} counts={chanCounts} />
         </div>
-        <Link href="/mi-cumple" onClick={() => saveLocation({ state, city })} className="btn btn-acid mt-4">
+        <Link href="/mi-cumple" onClick={() => saveLocation({ state, city })} className="max-w-full whitespace-normal text-center btn btn-acid mt-4">
           Armar mi plan en {name} <Icon name="party" />
         </Link>
       </div>

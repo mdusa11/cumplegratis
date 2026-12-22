@@ -4,7 +4,7 @@ export const SITE = {
   tagline: "Todas las promos de cumpleaños de México en un solo lugar",
   description:
     "Café, pastel, cine, descuentos y regalos gratis en tu cumpleaños. Te decimos qué marcas regalan algo, dónde registrarte y hasta cuándo para cobrarlo todo.",
-  lastReview: "octubre 2026",
+  lastReview: "diciembre 2026",
 };
 
 export const ACCENT = "#5b7cff";

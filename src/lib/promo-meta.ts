@@ -157,7 +157,8 @@ export function expiryLabel(p: Promo, soonDays = 60) {
   const end = new Date(`${p.validUntil}T23:59:59`);
   const left = Math.ceil((end.getTime() - Date.now()) / DAY_MS);
   if (left > soonDays) return null;
-  return left <= 1 ? "Vence hoy" : `Vence el ${end.toLocaleDateString("es-MX", { day: "numeric", month: "short" }).replace(".", "")}`;
+  if (left === 1) return "Vence hoy";
+  return `${left < 1 ? "Venció" : "Vence"} el ${end.toLocaleDateString("es-MX", { day: "numeric", month: "short" }).replace(".", "")}`;
 }
 
 export const validityText = (p: Promo) =>

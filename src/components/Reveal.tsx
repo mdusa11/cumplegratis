@@ -27,7 +27,7 @@ export function ScrollWords({ text, className }: { text: string; className?: str
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start 0.85", "end 0.45"] });
   const words = text.split(" ");
   return (
-    <p ref={ref} className={cn("flex flex-wrap", className)} aria-label={text}>
+    <p ref={ref} className={cn("flex flex-wrap", className)}>
       {words.map((w, i) => (
         <Word key={i} progress={scrollYProgress} range={[i / words.length, (i + 1) / words.length]}>
           {w}
@@ -42,8 +42,8 @@ function Word({ children, progress, range }: { children: string; progress: Motio
   const highlight = children.startsWith("*");
   const word = highlight ? children.slice(1) : children;
   return (
-    <motion.span aria-hidden style={{ opacity }} className={cn("mr-[0.25em]", highlight && "rounded-lg bg-acid px-1.5")}>
-      {word}
+    <motion.span style={{ opacity }} className={cn("mr-[0.25em]", highlight && "rounded-lg bg-acid px-1.5")}>
+      {word}{" "}
     </motion.span>
   );
 }
@@ -51,7 +51,8 @@ function Word({ children, progress, range }: { children: string; progress: Motio
 /** Titular que entra letra por letra desde abajo. */
 export function SplitText({ text, className, delay = 0, stagger = 0.03 }: { text: string; className?: string; delay?: number; stagger?: number }) {
   return (
-    <span className={cn("-mt-[0.18em] inline-block overflow-hidden pt-[0.18em] pb-[0.06em]", className)} aria-label={text}>
+    // Aire abajo compensado con margen negativo: la ¿ y la Q bajan de la línea y se cortaban.
+    <span role="img" className={cn("-mt-[0.18em] -mb-[0.14em] inline-block overflow-hidden pt-[0.18em] pb-[0.2em]", className)} aria-label={text}>
       {/* Letras agrupadas por palabra: el renglón solo se corta entre palabras, nunca a media palabra. */}
       {text.split(" ").map((word, w, words) => {
         const start = words.slice(0, w).join(" ").length + (w ? 1 : 0);

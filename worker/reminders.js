@@ -8,7 +8,10 @@ const DAYS_IN = [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]; // febrero con
 const DAY = 864e5;
 const MAX_PER_IP_HOUR = 5;
 const MAX_MAILS_PER_RUN = 90; // plan gratis de Resend: 100/día; el resto queda para las confirmaciones
-const STAGES = [30, 14, 1];
+// Cada aviso tiene una ventana, no un día exacto: quien se apunta a 25 o a 9 días también recibe el suyo, y si un envío
+// falla se reintenta al día siguiente. Los huecos (2-3 y 15-21 días) evitan dos correos seguidos.
+const stageOf = (days) => (days === 1 ? 1 : days >= 4 && days <= 14 ? 14 : days >= 22 && days <= 30 ? 30 : null);
+const STAGE_DAYS = Array.from({ length: 30 }, (_, i) => i + 1).filter(stageOf);
 const TOKEN = /^[0-9a-f]{64}$/;
 
 const newToken = () => [...crypto.getRandomValues(new Uint8Array(32))].map((b) => b.toString(16).padStart(2, "0")).join("");
@@ -130,9 +133,9 @@ function available(p, city, cityStates) {
 }
 
 /** Hasta 8 promos con programa: primero las que aún se alcanzan a registrar (su fecha límite cae en ≤14 días), luego las que ya vencieron. */
-function pickPromos(data, stage, city) {
+function pickPromos(data, stage, city, birthday) {
   const scored = data.promos
-    .filter((p) => available(p, city, data.cityStates))
+    .filter((p) => available(p, city, data.cityStates) && !(p.validUntil && p.validUntil < birthday)) // vence antes de su cumple: no se recomienda
     .map((p) => ({ p, slack: stage - (p.registerDaysBefore ?? 30) }))
     .filter((x) => x.slack <= 14);
   const by = (a, b) => RANK[a.p.confidence] - RANK[b.p.confidence] || (a.slack >= 0 ? a.slack - b.slack : b.slack - a.slack);
@@ -151,9 +154,9 @@ export async function runReminders(env, now = new Date()) {
   console.log(`limpieza: ${del1.meta.changes} pendientes, ${del2.meta.changes} bajas borradas`);
 
   const today = todayMx(now);
-  // Solo traemos a quien cumple en 30/14/1 días: el índice (month, day) evita recorrer toda la tabla.
+  // Solo traemos a quien le toca algún aviso (máximo 23 fechas, 46 parámetros): el índice (month, day) evita recorrer toda la tabla.
   const pairs = new Set();
-  for (const s of STAGES) {
+  for (const s of STAGE_DAYS) {
     const d = new Date(today + s * DAY);
     pairs.add(`${d.getUTCMonth() + 1}-${d.getUTCDate()}`);
     if (d.getUTCMonth() === 1 && d.getUTCDate() === 28 && !leap(d.getUTCFullYear())) pairs.add("2-29");
@@ -168,12 +171,13 @@ export async function runReminders(env, now = new Date()) {
   const due = [];
   for (const r of rows) {
     const u = daysUntil(r.month, r.day, today);
-    if (!u || !STAGES.includes(u.days)) continue;
-    const key = `${u.year}:${u.days}`;
-    if (r.last_sent !== key) due.push({ ...r, stage: u.days, key });
+    const stage = u && stageOf(u.days);
+    if (!stage) continue;
+    const key = `${u.year}:${stage}`;
+    if (r.last_sent !== key) due.push({ ...r, stage, days: u.days, key });
   }
-  due.sort((a, b) => a.stage - b.stage); // si hay más de 90, primero los de mañana
-  if (due.length > MAX_MAILS_PER_RUN) console.warn(`${due.length - MAX_MAILS_PER_RUN} correos quedan sin enviar por el tope diario`);
+  due.sort((a, b) => a.days - b.days); // si hay más de 90, primero los de mañana; el resto sale al día siguiente
+  if (due.length > MAX_MAILS_PER_RUN) console.warn(`${due.length - MAX_MAILS_PER_RUN} correos quedan para mañana por el tope diario`);
   const batch = due.slice(0, MAX_MAILS_PER_RUN);
 
   let data = null;
@@ -190,8 +194,8 @@ export async function runReminders(env, now = new Date()) {
   for (const r of batch) {
     if (r.stage === 1) msgs.push({ r, m: message(r.email, r.token, tomorrowMail(r.token, r.month, r.day)) });
     else if (data) {
-      const { promos, late } = pickPromos(data, r.stage, r.city);
-      msgs.push({ r, m: message(r.email, r.token, promosMail(r.token, r.stage, r.month, r.day, promos, late)) });
+      const { promos, late } = pickPromos(data, r.days, r.city, new Date(today + r.days * DAY).toISOString().slice(0, 10));
+      msgs.push({ r, m: message(r.email, r.token, promosMail(r.token, r.days, r.month, r.day, promos, late)) });
     }
   }
   // Lotes de 50 con /emails/batch (Resend limita a ~2 peticiones/s); solo marcamos last_sent si el lote salió bien.

@@ -108,7 +108,8 @@ export function LocationBand() {
         {state.status === "error" && <span className="mt-1 block text-sm font-bold">{state.message}</span>}
       </p>
       <div className="flex flex-wrap gap-2">
-        {guess && state.status !== "locating" && (
+        {/* La sugerencia toma el lugar del GPS (que casi nadie usa): si se agregara, empujaría todo el plan al llegar. */}
+        {guess && state.status !== "locating" ? (
           <button
             type="button"
             onClick={() => {
@@ -119,10 +120,11 @@ export function LocationBand() {
           >
             Sí, estoy en {CITIES[guess].name}
           </button>
-        )}
+        ) : (
         <button type="button" onClick={locate} disabled={state.status === "locating"} className="btn btn-ink !px-4 !py-2 !text-base disabled:opacity-60">
           {state.status === "locating" ? "Buscándote…" : "Usar mi ubicación"}
         </button>
+        )}
         <button type="button" onClick={openPicker} className="btn btn-paper !px-4 !py-2 !text-base">
           Elegir ciudad
         </button>

@@ -162,7 +162,7 @@ export function Catalog({ total, channels, children }: { total: number; channels
       <div className="z-30 -mx-5 border-y-[2.5px] border-ink bg-paper px-5 py-4 transition-[top] duration-[450ms] ease-[var(--ease-out-expo)] desk:bg-paper/95 desk:backdrop-blur-md sm:-mx-8 sm:px-8 lg:sticky lg:top-24 lg:in-data-[nav=hidden]:top-0">
         <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
           <LayoutGroup id="groups">
-            <div className="-mx-1 flex gap-1 overflow-x-auto px-1 pb-1" role="tablist" aria-label="Categoría">
+            <div className="-mx-1 flex gap-1 overflow-x-auto px-1 pb-1" role="group" aria-label="Categoría">
               {(["todos", ...Object.keys(GROUPS)] as GroupFilter[]).map((g) => (
                 <Pill key={g} active={group === g} onClick={() => pickGroup(g)} layoutId="group-pill">
                   {g === "todos" ? (
@@ -415,8 +415,7 @@ function Pill({
   return (
     <button
       type="button"
-      role="tab"
-      aria-selected={active}
+      aria-pressed={active}
       onClick={onClick}
       disabled={disabled}
       className={cn(

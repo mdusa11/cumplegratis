@@ -102,8 +102,8 @@ export function PromoCard({ promo }: { promo: Promo }) {
           {(avail === "tu-ciudad" || avail === "cerca") && <span className="chip bg-acid">✓ Cerca de ti</span>}
           {avail === "en-linea" && <span className="chip bg-sky">En línea</span>}
           {expiry && (
-            <span className="chip animate-pulse bg-hot">
-              <Icon name="hourglass" /> {expiry}
+            <span className="chip bg-hot">
+              <Icon name="hourglass" /> <span suppressHydrationWarning>{expiry}</span>
             </span>
           )}
           {promo.confidence === "baja" && <span className="chip border-dashed bg-paper">Sin confirmar</span>}

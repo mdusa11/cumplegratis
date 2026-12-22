@@ -100,10 +100,13 @@ export function Analytics() {
     };
     // Como Chrome: el LCP deja de contar tras la primera interacción y el CLS es la mayor ventana de saltos
     // (cada ventana cierra tras 1 s sin saltos o a los 5 s), no la suma de toda la sesión.
-    let interacted = false;
+    // En una pestaña abierta en segundo plano el "LCP" es cuando la persona por fin la mira (salían 120 s): no cuenta.
+    let interacted = document.visibilityState === "hidden";
     const stop = () => (interacted = true);
     addEventListener("pointerdown", stop, { once: true, capture: true });
     addEventListener("keydown", stop, { once: true, capture: true });
+    const hidden = () => document.visibilityState === "hidden" && stop();
+    document.addEventListener("visibilitychange", hidden);
     let win = 0;
     let winStart = 0;
     let winLast = 0;
@@ -124,7 +127,7 @@ export function Analytics() {
       }
     });
     observe("event", (l) => {
-      for (const e of l.getEntries()) vitals.current.inp = Math.max(vitals.current.inp, Math.round(e.duration));
+      for (const e of l.getEntries() as (PerformanceEntry & { interactionId?: number })[]) if (e.interactionId) vitals.current.inp = Math.max(vitals.current.inp, Math.round(e.duration));
     }, { durationThreshold: 40 });
 
     document.addEventListener("click", click, { capture: true });
@@ -142,6 +145,7 @@ export function Analytics() {
       removeEventListener("unhandledrejection", onRejection);
       removeEventListener("pointerdown", stop, { capture: true });
       removeEventListener("keydown", stop, { capture: true });
+      document.removeEventListener("visibilitychange", hidden);
       observers.forEach((o) => o.disconnect());
     };
   }, []);
