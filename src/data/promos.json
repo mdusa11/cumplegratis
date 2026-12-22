@@ -7263,6 +7263,42 @@
     "validUntil": null
   },
   {
+    "slug": "lego",
+    "brand": "LEGO",
+    "category": "otras-tiendas",
+    "benefit": "Minifigura gratis para armar al comprar en tienda",
+    "benefitType": "regalo-con-compra",
+    "details": "Una clienta contó que en una tienda LEGO de la Ciudad de México, al comprar en su cumpleaños, pudo armar una minifigura a su gusto sin costo mostrando su identificación. El reporte es de noviembre de 2023 y LEGO no publica esta promo en su sitio de México, así que pregunta en la tienda antes de ir.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Compra en tienda (monto mínimo no especificado)",
+      "Identificación oficial con fecha de nacimiento"
+    ],
+    "registerDaysBefore": null,
+    "window": "dia",
+    "windowNote": "El día de tu cumpleaños, según el reporte",
+    "minPurchase": null,
+    "howToClaim": "Pregunta en la tienda si la siguen dando. Si es así, haz tu compra, avisa que es tu cumpleaños y muestra tu identificación.",
+    "sources": [
+      "https://www.merca20.com/lego-te-sorprende-en-tu-cumpleanos-asi-lo-puedes-conseguir/",
+      "https://www.lego.com/es-mx/stores/store/perisur",
+      "https://www.lego.com/es-mx/stores/store/santa-fe"
+    ],
+    "confidence": "baja",
+    "coverage": "ciudades",
+    "states": [
+      "CMX"
+    ],
+    "cities": [
+      "cdmx"
+    ],
+    "locationNote": "Tiendas en Perisur y Santa Fe, entre otras. Las operan terceros y sus promociones pueden variar.",
+    "needsId": true,
+    "companions": null,
+    "validUntil": null
+  },
+  {
     "slug": "won-korean-bbq-monterrey",
     "brand": "WON Korean BBQ & Grill",
     "category": "restaurantes",
