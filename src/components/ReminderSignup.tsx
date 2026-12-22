@@ -60,6 +60,7 @@ export function ReminderSignup({ birthday, city, className = "my-16" }: { birthd
           </motion.form>
         )}
       </AnimatePresence>
+      {state === "ok" && <p className="mt-3 max-w-xl font-medium">Revisa que traiga tu fecha correcta y confírmalo. Si no te llega o cambiaste la fecha, vuelve a pedirlo en unos 5 minutos.</p>}
       {state === "error" && <p className="mt-3 font-semibold">No se pudo guardar. Intenta en un rato.</p>}
       {state !== "ok" && <p className="mt-4 text-sm font-medium">Solo guardamos tu correo y tu día y mes de cumpleaños. Te puedes dar de baja cuando quieras.</p>}
     </section>

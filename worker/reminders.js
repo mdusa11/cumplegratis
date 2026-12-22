@@ -65,11 +65,8 @@ export async function signup(request, env) {
       pending_month = NULL, pending_day = NULL, pending_city = NULL WHERE email = ?1 AND state = 'unsubscribed' RETURNING token`).bind(email, month, day, city, newToken(), now);
   }
   const mail = (await claim.first())?.token;
-  if (!mail) {
-    // Doble clic: el correo con esa misma fecha ya salió. Con otra fecha, que lo intente en unos minutos.
-    const same = await env.DB.prepare(`SELECT 1 AS si FROM reminders WHERE email = ?1 AND COALESCE(pending_month, month) = ?2 AND COALESCE(pending_day, day) = ?3`).bind(email, month, day).first();
-    return same ? json({ ok: true }) : json({ ok: false, error: "espera" }, 429);
-  }
+  // Sin turno se responde igual que con él: una respuesta distinta dejaría adivinar si un correo está registrado y con qué fecha.
+  if (!mail) return json({ ok: true });
   await send(env, message(email, mail, confirmMail(mail, month, day)));
   return json({ ok: true });
 }

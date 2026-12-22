@@ -491,7 +491,7 @@ function ReminderForm({ birthday }: { birthday: Birthday }) {
       <AnimatePresence mode="wait">
         {!API_ENABLED ? null : state === "ok" ? (
           <motion.p key="ok" initial={{ scale: 0.8, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} className="display mt-6 text-4xl">
-            ¡Listo! Nos vemos en tu bandeja <Icon name="mail" shadow />
+            Te mandamos un correo para confirmar <Icon name="mail" shadow />
           </motion.p>
         ) : (
           <motion.form key="form" exit={{ opacity: 0 }} onSubmit={submit} className="mt-6 flex flex-col gap-3 sm:flex-row">
@@ -505,6 +505,7 @@ function ReminderForm({ birthday }: { birthday: Birthday }) {
           </motion.form>
         )}
       </AnimatePresence>
+      {state === "ok" && <p className="mt-3 max-w-xl font-medium">Revisa que traiga tu fecha correcta y confírmalo. Si no te llega o cambiaste la fecha, vuelve a pedirlo en unos 5 minutos.</p>}
       {state === "error" && <p className="mt-3 font-semibold">No se pudo guardar. Intenta en un rato.</p>}
       {API_ENABLED && state !== "ok" && (
         <p className="mt-4 text-sm font-medium">
