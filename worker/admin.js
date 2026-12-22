@@ -1,4 +1,5 @@
 import { gsc } from "./gsc.js";
+import { ipKey } from "./ip.js";
 import { suggestions } from "./suggest.js";
 
 // Panel de analítica en /admin: login con contraseña (secreto PANEL_PASSWORD) y /admin/api/stats con todos los agregados.
@@ -52,18 +53,19 @@ const html = (body, status = 200, headers = {}) =>
 const MAX_TRIES_HOUR = 10;
 
 async function login(request, env) {
-  // Tope de intentos fallidos por IP y hora (hash con hora, se purga en el cron): sin esto se podía adivinar la contraseña a la fuerza.
+  // Tope de intentos por IP y hora (hash con hora, se purga en el cron). Se cuenta antes de comparar y en una sola
+  // sentencia: si no, muchas peticiones a la vez leían el mismo contador y se saltaban el tope.
   const hour = Math.floor(Date.now() / 3600000);
-  const h = await sign("login", `${request.headers.get("cf-connecting-ip") ?? "local"}|${hour}`);
-  const tries = await env.DB.prepare("SELECT n FROM reminder_rate WHERE h = ?1 AND hour = ?2").bind(h, hour).first();
-  if (tries?.n >= MAX_TRIES_HOUR) return html(loginPage("Demasiados intentos. Prueba en una hora."), 429);
+  const h = await sign("login", `${ipKey(request.headers.get("cf-connecting-ip"))}|${hour}`);
+  const { n } = await env.DB.prepare("INSERT INTO reminder_rate (h, hour, n) VALUES (?1, ?2, 1) ON CONFLICT (h, hour) DO UPDATE SET n = n + 1 RETURNING n").bind(h, hour).first();
+  if (n > MAX_TRIES_HOUR) return html(loginPage("Demasiados intentos. Prueba en una hora."), 429);
   const form = await request.formData();
   const password = String(form.get("password") ?? "");
   if (!env.PANEL_PASSWORD || !same(password, env.PANEL_PASSWORD)) {
-    await env.DB.prepare("INSERT INTO reminder_rate (h, hour, n) VALUES (?1, ?2, 1) ON CONFLICT (h, hour) DO UPDATE SET n = n + 1").bind(h, hour).run();
     await new Promise((r) => setTimeout(r, 600));
     return html(loginPage("Contraseña incorrecta."), 401);
   }
+  await env.DB.prepare("DELETE FROM reminder_rate WHERE h = ?1 AND hour = ?2").bind(h, hour).run();
   const exp = Date.now() + DAYS_LOGGED * 864e5;
   const value = `${exp}.${await sign(env.PANEL_PASSWORD, `panel|${exp}`)}`;
   return new Response(null, {

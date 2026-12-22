@@ -1,3 +1,5 @@
+import { ipKey } from "./ip.js";
+
 // Sugerencias de promos desde el sitio (POST /api/suggest) y su bandeja en el panel (/admin/api/suggestions).
 
 const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json", "Cache-Control": "no-store" } });
@@ -42,7 +44,7 @@ export async function suggest(request, env) {
 
   // Límite por IP: solo un hash + hora en reminder_rate (el cron lo purga); la IP no se guarda.
   const hour = Math.floor(Date.now() / 3600000);
-  const h = await hash(`sug|${request.headers.get("cf-connecting-ip") ?? "local"}|${hour}`);
+  const h = await hash(`sug|${ipKey(request.headers.get("cf-connecting-ip"))}|${hour}`);
   const rate = await env.DB.prepare(`INSERT INTO reminder_rate (h, hour, n) VALUES (?1, ?2, 1) ON CONFLICT (h, hour) DO UPDATE SET n = n + 1 RETURNING n`).bind(h, hour).first();
   if (rate.n > MAX_PER_IP_HOUR) return json({ ok: false }, 429);
 

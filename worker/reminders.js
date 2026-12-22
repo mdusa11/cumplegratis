@@ -1,3 +1,4 @@
+import { ipKey } from "./ip.js";
 import { confirmMail, message, promosMail, send, tomorrowMail, unsubPage } from "./mail.js";
 
 // Recordatorios por correo: alta con doble opt-in, confirmación, baja y el cron diario que manda los avisos.
@@ -36,7 +37,7 @@ export async function signup(request, env) {
   // Límite por IP: solo un hash + hora en reminder_rate (se purga en el cron); la IP no llega a la tabla de recordatorios.
   const now = Date.now();
   const hour = Math.floor(now / 3600000);
-  const h = await hash(`${request.headers.get("cf-connecting-ip") ?? "local"}|${hour}`);
+  const h = await hash(`${ipKey(request.headers.get("cf-connecting-ip"))}|${hour}`);
   const rate = await env.DB.prepare(`INSERT INTO reminder_rate (h, hour, n) VALUES (?1, ?2, 1) ON CONFLICT (h, hour) DO UPDATE SET n = n + 1 RETURNING n`).bind(h, hour).first();
   if (rate.n > MAX_PER_IP_HOUR) return json({ ok: false }, 429);
 
@@ -60,13 +61,16 @@ export async function signup(request, env) {
       .run();
     if (resend) mail = row.token;
   } else if (row.state === "pending") {
-    await env.DB.prepare(`UPDATE reminders SET month = ?2, day = ?3, city = COALESCE(?4, city) WHERE email = ?1`).bind(email, month, day, city).run();
     // Evita que reenviar el formulario use nuestro correo para acosar a alguien: máximo un reenvío cada 5 min.
-    if (now - row.created_at > 5 * 60000) mail = row.token;
+    const resend = now - (row.change_sent_at ?? row.created_at) > 5 * 60000;
+    await env.DB.prepare(`UPDATE reminders SET month = ?2, day = ?3, city = COALESCE(?4, city), change_sent_at = CASE WHEN ?5 THEN ?6 ELSE change_sent_at END WHERE email = ?1`)
+      .bind(email, month, day, city, resend ? 1 : 0, now)
+      .run();
+    if (resend) mail = row.token;
   } else {
     // Re-alta tras baja: token nuevo (el viejo ya no sirve) y otra vez doble opt-in.
     const token = newToken();
-    await env.DB.prepare(`UPDATE reminders SET month = ?2, day = ?3, city = ?4, state = 'pending', token = ?5, created_at = ?6, confirmed_at = NULL, unsubscribed_at = NULL, last_sent = NULL WHERE email = ?1`).bind(email, month, day, city, token, now).run();
+    await env.DB.prepare(`UPDATE reminders SET month = ?2, day = ?3, city = ?4, state = 'pending', token = ?5, created_at = ?6, confirmed_at = NULL, unsubscribed_at = NULL, last_sent = NULL, change_sent_at = NULL WHERE email = ?1`).bind(email, month, day, city, token, now).run();
     mail = token;
   }
   if (mail) await send(env, message(email, mail, confirmMail(mail, month, day)));
