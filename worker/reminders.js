@@ -21,6 +21,12 @@ async function hash(s) {
   return [...new Uint8Array(buf).slice(0, 8)].map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 
+// Aparta el turno de envío en una sola sentencia: de varias peticiones a la vez, solo una recibe el token y manda correo.
+async function claimSend(env, email, now) {
+  const row = await env.DB.prepare(`UPDATE reminders SET change_sent_at = ?2 WHERE email = ?1 AND COALESCE(change_sent_at, created_at) < ?2 - 300000 RETURNING token`).bind(email, now).first();
+  return row?.token ?? null;
+}
+
 export async function signup(request, env) {
   const origin = request.headers.get("origin") ?? request.headers.get("referer") ?? "";
   if (!/^https:\/\/([a-z0-9-]+\.)?cumplegratis\.fun(\/|$)/.test(origin)) return new Response(null, { status: 403 });
@@ -47,7 +53,7 @@ export async function signup(request, env) {
   if (email.length > 254 || !EMAIL.test(email)) return json({ ok: false, error: "email" }, 400);
   if (!Number.isInteger(month) || month < 1 || month > 12 || !Number.isInteger(day) || day < 1 || day > DAYS_IN[month - 1]) return json({ ok: false, error: "fecha" }, 400);
 
-  const row = await env.DB.prepare(`SELECT state, token, created_at, change_sent_at FROM reminders WHERE email = ?1`).bind(email).first();
+  const row = await env.DB.prepare(`SELECT state FROM reminders WHERE email = ?1`).bind(email).first();
   let mail = null;
   if (!row) {
     const token = newToken();
@@ -55,18 +61,12 @@ export async function signup(request, env) {
     mail = token;
   } else if (row.state === "active") {
     // Cualquiera puede escribir un correo ajeno en el formulario: el cambio queda en espera hasta que el dueño lo confirme.
-    const resend = !row.change_sent_at || now - row.change_sent_at > 5 * 60000;
-    await env.DB.prepare(`UPDATE reminders SET pending_month = ?2, pending_day = ?3, pending_city = ?4, change_sent_at = CASE WHEN ?5 THEN ?6 ELSE change_sent_at END WHERE email = ?1`)
-      .bind(email, month, day, city, resend ? 1 : 0, now)
-      .run();
-    if (resend) mail = row.token;
+    await env.DB.prepare(`UPDATE reminders SET pending_month = ?2, pending_day = ?3, pending_city = ?4 WHERE email = ?1`).bind(email, month, day, city).run();
+    mail = await claimSend(env, email, now);
   } else if (row.state === "pending") {
     // Evita que reenviar el formulario use nuestro correo para acosar a alguien: máximo un reenvío cada 5 min.
-    const resend = now - (row.change_sent_at ?? row.created_at) > 5 * 60000;
-    await env.DB.prepare(`UPDATE reminders SET month = ?2, day = ?3, city = COALESCE(?4, city), change_sent_at = CASE WHEN ?5 THEN ?6 ELSE change_sent_at END WHERE email = ?1`)
-      .bind(email, month, day, city, resend ? 1 : 0, now)
-      .run();
-    if (resend) mail = row.token;
+    await env.DB.prepare(`UPDATE reminders SET month = ?2, day = ?3, city = COALESCE(?4, city) WHERE email = ?1`).bind(email, month, day, city).run();
+    mail = await claimSend(env, email, now);
   } else {
     // Re-alta tras baja: token nuevo (el viejo ya no sirve) y otra vez doble opt-in.
     const token = newToken();
@@ -81,7 +81,8 @@ export async function confirm(request, env) {
   const t = new URL(request.url).searchParams.get("t") ?? "";
   const res = TOKEN.test(t)
     ? await env.DB.batch([
-        env.DB.prepare(`UPDATE reminders SET state = 'active', confirmed_at = COALESCE(confirmed_at, ?2) WHERE token = ?1 AND state IN ('pending','active')`).bind(t, Date.now()),
+        // Al confirmar el alta se libera el turno de envío: si corrige su fecha enseguida, el correo del cambio sí sale.
+        env.DB.prepare(`UPDATE reminders SET change_sent_at = CASE WHEN state = 'pending' THEN 0 ELSE change_sent_at END, state = 'active', confirmed_at = COALESCE(confirmed_at, ?2) WHERE token = ?1 AND state IN ('pending','active')`).bind(t, Date.now()),
         // Si había un cambio de fecha en espera, se aplica ahora que el dueño del correo lo confirmó.
         env.DB.prepare(
           `UPDATE reminders SET month = pending_month, day = pending_day, city = COALESCE(pending_city, city), last_sent = NULL,
