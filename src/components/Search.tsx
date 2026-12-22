@@ -98,7 +98,10 @@ export function SearchDialog() {
 
   useEffect(() => {
     if (!open) return;
-    loadIndex().then(setEntries);
+    // Sin conexión: se olvida el intento para que al volver a abrir lo pida de nuevo.
+    loadIndex().then(setEntries, () => {
+      index = null;
+    });
     lockScroll(true);
     const esc = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
     window.addEventListener("keydown", esc);
