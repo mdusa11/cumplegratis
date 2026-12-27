@@ -756,7 +756,7 @@
     "slug": "hyper-restaurante-guadalajara",
     "reason": "26-dic-2026: revisión de vigencia",
     "patch": {
-      "confidence": "baja"
+      "confidence": "media"
     }
   },
   {
@@ -805,7 +805,14 @@
     "slug": "el-rincon-del-sabor-aguascalientes",
     "reason": "26-dic-2026: revisión de vigencia",
     "patch": {
-      "confidence": "baja"
+      "confidence": "baja",
+      "details": "Los martes de 16:00 a 22:00, en la sucursal INEGI, el cumpleañero no paga si va con 3 adultos o más. No incluye bebidas alcohólicas. El último anuncio de la cenaduría que vimos es de noviembre de 2024: confirma que siga.",
+      "windowNote": "Martes de 16:00 a 22:00",
+      "sources": [
+        "https://www.tiktok.com/@el.rincon.del.sabor/video/7439032644723117368",
+        "https://www.tiktok.com/@el.rincon.del.sabor/video/7298804296991116549",
+        "https://www.tiktok.com/@el.rincon.del.sabor"
+      ]
     }
   },
   {
@@ -885,7 +892,7 @@
     "slug": "kitsilano-mazatlan",
     "reason": "26-dic-2026: revisión de vigencia",
     "patch": {
-      "confidence": "baja",
+      "confidence": "media",
       "details": "Cumpleañeros acompañados de mínimo 4 personas comen gratis. Válido solo pidiendo hamburguesas individuales (no combos ni otros platillos). La publicación es de marzo de 2025: confirma que siga vigente."
     }
   },
@@ -1017,6 +1024,411 @@
         "https://www.tiktok.com/@lugardemax1987/video/7562273698061831435",
         "https://www.lugardemax.com/ubicacion",
         "https://www.tiktok.com/@lugardemax1987/video/7491328285532589317"
+      ]
+    }
+  },
+  {
+    "slug": "helados-azteca-tehuacan",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "brand": "Helados Azteca",
+      "confidence": "alta",
+      "minPurchase": 200,
+      "window": "dia",
+      "windowNote": "Solo el día de tu cumpleaños",
+      "states": [
+        "PUE",
+        "CMX"
+      ],
+      "cities": [
+        "tehuacan",
+        "cdmx"
+      ],
+      "needsId": true,
+      "details": "El día de tu cumpleaños te regalan medio litro de helado del sabor que elijas en una compra mínima de $200. La marca dice que vale en todas sus sucursales.",
+      "locationNote": "Tehuacán (Blvd. Héroe de Nacozari 1419) e Iztapalapa, CDMX, entre otras",
+      "requirements": [
+        "Compra mínima de $200",
+        "Identificación oficial"
+      ],
+      "howToClaim": "Haz tu compra de $200 y muestra tu identificación en caja.",
+      "sources": [
+        "https://www.tiktok.com/@heladosaztecatehuacan/video/7705236888205937927",
+        "https://www.tiktok.com/@heladosazteca/video/7697848407607561490",
+        "https://www.instagram.com/heladosaztecatehuacan/"
+      ]
+    }
+  },
+  {
+    "slug": "la-botanita-reynosa",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "confidence": "alta",
+      "details": "Restaurante familiar que regala el postre al cumpleañero que celebra ahí (publicación oficial de mayo de 2026). No dice si piden identificación o acompañantes.",
+      "sources": [
+        "https://www.tiktok.com/@labotanitareynosa/video/7640207768242179348",
+        "https://www.facebook.com/p/La-Botanita-100055885454885/"
+      ]
+    }
+  },
+  {
+    "slug": "mariscos-boca-del-rio-xalapa",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "confidence": "alta",
+      "benefit": "Comes gratis en tu cumpleaños con 3 acompañantes",
+      "details": "El cumpleañero come gratis si va con 3 personas o más que consuman. La publicación oficial de noviembre de 2026 dice que vale en todas sus sucursales; antes la anunciaron para todo el mes de tu cumpleaños.",
+      "windowNote": "Todo el mes de tu cumpleaños; confirma al reservar",
+      "locationNote": "Todas sus sucursales: Tepic 47 (Col. Progreso, Xalapa), Atenas y La Antigua",
+      "sources": [
+        "https://www.tiktok.com/@mariscosbocadelriolaant/video/7707066201574247701",
+        "https://www.facebook.com/Mariscosbocadelriolaantigua/",
+        "https://www.facebook.com/Mariscosbocadelrio/"
+      ]
+    }
+  },
+  {
+    "slug": "varadero-xalapa",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "confidence": "alta",
+      "details": "En este buffet de mariscos el cumpleañero come gratis si va con 3 personas o más, de martes a domingo.",
+      "locationNote": "Plaza Andador Encanto, local 10, Xalapa",
+      "requirements": [
+        "Ir con 3 personas o más",
+        "De martes a domingo"
+      ],
+      "sources": [
+        "https://www.tiktok.com/@varaderosxalapa/video/7603855968539299090",
+        "https://www.instagram.com/varaderoxalapa/"
+      ]
+    }
+  },
+  {
+    "slug": "feng-sheng-xalapa",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "confidence": "media",
+      "benefit": "Buffet gratis al comprar 4 buffets",
+      "companions": 4,
+      "details": "El cumpleañero come gratis en el buffet de comida china si van con él 4 personas que paguen el suyo. Incluye bebida y helado. Lunes a domingo de 11:00 a 19:00 (video de su cuenta, septiembre de 2025).",
+      "requirements": [
+        "Ir con 4 personas que paguen buffet"
+      ],
+      "locationNote": "Av. Cordillera 11, Plaza La Cima, Praderas, Xalapa",
+      "sources": [
+        "https://www.tiktok.com/@fengsheng33/video/7552375248612510997",
+        "https://www.facebook.com/people/Feng-sheng-comida-china-cantonesa/100083126472734/"
+      ]
+    }
+  },
+  {
+    "slug": "arbol-de-vida-hermosillo",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "confidence": "alta",
+      "details": "El día de tu cumpleaños, con 4 invitados o más, te invitan el desayuno (chilaquiles con café de talega) o la comida (chile de la campana con bebida).",
+      "windowNote": "Solo el día de tu cumpleaños",
+      "requirements": [
+        "Ir con 4 invitados o más",
+        "Solo el día de tu cumpleaños"
+      ],
+      "sources": [
+        "https://www.tiktok.com/@arboldevidahermosillo/video/7613138342615600402",
+        "https://www.facebook.com/p/Arbol-de-Vida-Hermosillo-100038850021177/",
+        "https://www.instagram.com/arboldevidahermosillo/"
+      ]
+    }
+  },
+  {
+    "slug": "hecho-en-brazza-san-luis-potosi",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "confidence": "alta",
+      "details": "Si reúnes 4 personas, el buffet del cumpleañero es gratis y le dan una rebanada de pastel. Más de 20 cortes a la mesa y barra de ensaladas. Aplican restricciones.",
+      "locationNote": "Julián de los Reyes 356C, Villa de Pozos, San Luis Potosí",
+      "requirements": [
+        "Reunir 4 personas",
+        "Aplican restricciones: confírmalas al reservar"
+      ],
+      "sources": [
+        "https://www.tiktok.com/@hechoenbrazza_slp/video/7668081759547821319",
+        "https://www.instagram.com/hechoenbrazza/",
+        "https://www.tiktok.com/@danielzam_/video/7378241968159165701"
+      ]
+    }
+  },
+  {
+    "slug": "carranza-1573-san-luis-potosi",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "confidence": "alta",
+      "details": "El cumpleañero desayuna gratis si va con 3 personas o más. Solo el día de tu cumpleaños y con identificación.",
+      "needsId": true,
+      "howToClaim": "Reserva al 444 218 0231, llega con 3 personas y presenta tu identificación.",
+      "sources": [
+        "https://www.tiktok.com/@carranza1573slp/video/7714791753437547784",
+        "https://www.tiktok.com/@carranza1573slp/video/7553414174995533063",
+        "https://www.tiktok.com/@dianamendiolad/video/7442811202352303416",
+        "https://www.tripadvisor.com/Restaurant_Review-g153477-d33023215-Reviews-Carranza_1573-San_Luis_Potosi_Central_Mexico_and_Gulf_Coast.html"
+      ]
+    }
+  },
+  {
+    "slug": "asador-rustico-buffet-uruapan",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "confidence": "alta",
+      "details": "Si vas con 4 adultos, el cumpleañero no paga su buffet de asador ($349). Incluye entrada, botana, barra y asados al carbón (publicación oficial de septiembre de 2026).",
+      "requirements": [
+        "Ir con 4 adultos",
+        "Reservar al 452 200 1233"
+      ],
+      "sources": [
+        "https://www.tiktok.com/@asador.rustico.bu/video/7689930862586072341",
+        "https://www.instagram.com/asador_rustico_buffet/"
+      ]
+    }
+  },
+  {
+    "slug": "fresasaurios-morelia",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "confidence": "alta",
+      "brand": "FresaSauria",
+      "window": "dia",
+      "windowNote": "El día de tu cumpleaños",
+      "needsId": true,
+      "details": "Fresas gratis para el cumpleañero que muestre una identificación que compruebe su cumpleaños. Aplican términos y condiciones (publicación oficial de mayo de 2026).",
+      "locationNote": "Periférico Paseo de la República 95, Santiaguito, Morelia",
+      "sources": [
+        "https://www.tiktok.com/@fresasauria._/video/7637307273576074503"
+      ]
+    }
+  },
+  {
+    "slug": "cruderia-de-esquina-colima",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "confidence": "alta",
+      "details": "Te regalan tu platillo si vas con 4 o más acompañantes que consuman. Abren viernes, sábado y domingo de 13:00 a 19:00 (publicación oficial de agosto de 2026).",
+      "sources": [
+        "https://www.tiktok.com/@cruderia.de.esqui4/video/7678495398905924884"
+      ]
+    }
+  },
+  {
+    "slug": "carlota-brunch-bistro-comala",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "confidence": "alta",
+      "details": "Te cantan las mañanitas y te dan un pastelito de cortesía. Abre de martes a domingo: brunch de 8:00 a 14:00 y bistró desde las 17:30.",
+      "requirements": [
+        "Reservar al 312 102 2100"
+      ],
+      "sources": [
+        "https://www.tiktok.com/@carlota.comala/video/7609445054205250837",
+        "https://www.instagram.com/carlota.comala/"
+      ]
+    }
+  },
+  {
+    "slug": "bovinos-steakhouse-playa-del-carmen",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "confidence": "media",
+      "details": "El restaurante anuncia «cositas gratis» para los cumpleañeros en cualquiera de sus sucursales, sin decir cuáles (publicación oficial de septiembre de 2025).",
+      "sources": [
+        "https://www.tiktok.com/@bovinossteakhouse/video/7551538432661654791",
+        "https://bovinos.restaurant/eventos/"
+      ]
+    }
+  },
+  {
+    "slug": "mariscos-el-sonorense-mexicali",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "benefit": "Cumpleañero come gratis con 5 acompañantes entre semana",
+      "companions": 5,
+      "window": "otro",
+      "windowNote": "Desde una semana antes hasta una semana después de tu cumpleaños",
+      "details": "En la sucursal Novena comes gratis con 5 acompañantes de lunes a jueves, o con 8 en fin de semana. Lo explican en un video de su cuenta de octubre de 2024: confirma que siga.",
+      "requirements": [
+        "Solo sucursal Novena",
+        "5 acompañantes entre semana u 8 en fin de semana"
+      ],
+      "sources": [
+        "https://www.tiktok.com/@mariscos.elsonorensemxli/video/7429870837974486278",
+        "https://www.facebook.com/mariscossonorensemx/"
+      ]
+    }
+  },
+  {
+    "slug": "moyo",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "confidence": "media",
+      "benefit": "Helado chico con toppings gratis en tu mes",
+      "benefitType": "gratis",
+      "window": "mes",
+      "windowNote": "Todo el mes de tu cumpleaños, según clientes",
+      "details": "En la app aparece un cupón por un helado chico con toppings para tu mes de cumpleaños, si antes hiciste una compra de $45 o más. Tres clientas lo cobraron en 2026; la marca no publica los términos completos.",
+      "requirements": [
+        "App de Moyo con tu fecha de nacimiento",
+        "Una compra previa de $45 o más"
+      ],
+      "howToClaim": "Descarga la app, regístrate, haz una compra de $45 antes de tu cumpleaños y muestra el cupón en tienda.",
+      "sources": [
+        "https://www.tiktok.com/@fannefields/video/7598324053320944917",
+        "https://www.tiktok.com/@feernandavl/video/7698070305222298932",
+        "https://www.tiktok.com/@nellyroura/video/7626449120596659463",
+        "https://apps.apple.com/mx/app/moyo-app/id6443993426",
+        "https://www.sucursales24.com.mx/moyo/todos/"
+      ]
+    }
+  },
+  {
+    "slug": "fomo-bakery-merida",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "confidence": "media",
+      "benefit": "Galleta gratis en tu cumpleaños",
+      "window": "dia",
+      "windowNote": "En tu cumpleaños, según clientes que la usaron en 2026",
+      "needsId": true,
+      "details": "Te regalan una galleta rellena. Tres clientes la cobraron entre marzo y septiembre de 2026.",
+      "requirements": [
+        "INE",
+        "Seguir su Instagram"
+      ],
+      "howToClaim": "Muestra tu INE y que sigues su Instagram.",
+      "sources": [
+        "https://www.tiktok.com/@gisychady/video/7659565683222662421",
+        "https://www.tiktok.com/@zuncho27/video/7625876816229633298",
+        "https://www.tiktok.com/@nayeescamilla23/video/7689198850149715201",
+        "https://www.instagram.com/fomobakery/"
+      ]
+    }
+  },
+  {
+    "slug": "rooli-rolls-merida",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "benefit": "Rol gratis en tu cumpleaños",
+      "window": "dia",
+      "windowNote": "En tu cumpleaños, según una clienta en 2026",
+      "needsId": true,
+      "details": "Te regalan un rol. Lo cuenta una clienta que lo cobró en julio de 2026 mostrando su INE.",
+      "requirements": [
+        "INE"
+      ],
+      "howToClaim": "Muestra tu INE en caja.",
+      "sources": [
+        "https://www.tiktok.com/@gisychady/video/7659565683222662421",
+        "https://roolirolls.com.mx/"
+      ]
+    }
+  },
+  {
+    "slug": "chunkies-merida",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "confidence": "media",
+      "benefit": "Galleta gratis en tu cumpleaños",
+      "window": "dia",
+      "windowNote": "En tu cumpleaños, según clientas que la usaron en 2026",
+      "details": "Te regalan una galleta al registrarte en su programa de lealtad (hay un código QR en la tienda). Dos clientas la cobraron en mayo y julio de 2026.",
+      "requirements": [
+        "Registro en su programa de lealtad"
+      ],
+      "howToClaim": "Regístrate con el código QR de la tienda y pide tu galleta.",
+      "locationNote": "Plaza Temozón y García Lavín, Mérida",
+      "sources": [
+        "https://www.tiktok.com/@dianaaquintal/video/7637608295942851860",
+        "https://www.tiktok.com/@gisychady/video/7659565683222662421",
+        "https://www.instagram.com/chunkiesmid/"
+      ]
+    }
+  },
+  {
+    "slug": "corniche-merida",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "benefit": "Bebida gratis en tu cumpleaños",
+      "window": "dia",
+      "windowNote": "En tu cumpleaños, según una clienta en 2026",
+      "needsId": true,
+      "details": "Te regalan una bebida mostrando tu INE. Lo cuenta una clienta que la cobró en julio de 2026.",
+      "requirements": [
+        "INE"
+      ],
+      "howToClaim": "Muestra tu INE en caja.",
+      "sources": [
+        "https://www.tiktok.com/@gisychady/video/7659565683222662421",
+        "https://www.instagram.com/corniche.mid/"
+      ]
+    }
+  },
+  {
+    "slug": "floe-merida",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "confidence": "media",
+      "benefit": "250 g de yogurt helado gratis en tu cumpleaños",
+      "window": "dia",
+      "windowNote": "En tu cumpleaños, según clientes que lo usaron en 2026",
+      "needsId": true,
+      "details": "Te regalan hasta 250 g de yogurt helado con toppings; si te pasas, pagas la diferencia. Dos clientes lo cobraron en marzo y julio de 2026.",
+      "requirements": [
+        "INE",
+        "Seguir sus redes sociales"
+      ],
+      "howToClaim": "Muestra tu INE y que sigues sus redes.",
+      "sources": [
+        "https://www.tiktok.com/@gisychady/video/7659565683222662421",
+        "https://www.tiktok.com/@zuncho27/video/7625876816229633298",
+        "https://www.instagram.com/floe.mx/"
+      ]
+    }
+  },
+  {
+    "slug": "tremendos-roles-merida",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "benefit": "Rol gratis en tu cumpleaños",
+      "window": "dia",
+      "windowNote": "En tu cumpleaños, según un cliente en 2026",
+      "details": "Te regalan el rol que elijas de los disponibles. Lo cuenta un cliente que lo cobró en marzo de 2026.",
+      "requirements": [
+        "Seguir su Instagram"
+      ],
+      "howToClaim": "Muestra que sigues su Instagram y tu INE por si la piden.",
+      "sources": [
+        "https://www.tiktok.com/@zuncho27/video/7625876816229633298",
+        "https://www.instagram.com/tremendosroles/"
+      ]
+    }
+  },
+  {
+    "slug": "pizza-ajedrez-merida",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "details": "En tu mes de cumpleaños no pagas el buffet de pizzas, pastas y tacos si vas con 3 personas y reservas, y te regalan pastel. Puedes ir las veces que quieras, menos los martes de 2x1. Lo cuenta un creador local en marzo de 2026.",
+      "sources": [
+        "https://www.tiktok.com/@yucatecosviajerosmx/video/7613470269088304405",
+        "https://www.facebook.com/p/Pizzas-Ajedrez-100064825983328/"
+      ]
+    }
+  },
+  {
+    "slug": "dennys",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "details": "El día de tu cumpleaños te regalan un Original Grand Slam o unos boneless mostrando identificación. Denny's Zacatecas lo anunció en su cuenta en mayo de 2025; en las demás sucursales no hay aviso oficial y algunas piden ir con 2 adultos.",
+      "sources": [
+        "https://www.tiktok.com/@dennyszacatecas/video/7507420469243465016",
+        "https://www.tiktok.com/@marketingconmelissa/video/7446531453107719430",
+        "https://dennysmexico.com/sucursales"
       ]
     }
   }

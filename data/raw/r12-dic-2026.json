@@ -1,0 +1,330 @@
+[
+ {
+  "program": null,
+  "signupUrl": null,
+  "registerDaysBefore": null,
+  "minPurchase": null,
+  "coverage": "ciudades",
+  "benefitType": "gratis",
+  "category": "restaurantes",
+  "needsId": true,
+  "companions": null,
+  "requirements": [
+   "Identificación oficial"
+  ],
+  "slug": "rodizio-do-brasil-villahermosa",
+  "brand": "Rodizio do Brasil Villahermosa",
+  "benefit": "Buffet gratis con 8 personas, o descuento igual a tu edad",
+  "details": "Todo el mes de tu cumpleaños eliges: un descuento en tu buffet igual a los años que cumples (35 años, 35%) o el buffet gratis si celebras con 8 personas o más.",
+  "window": "mes",
+  "windowNote": "Todo el mes de tu cumpleaños",
+  "howToClaim": "Presenta tu identificación oficial y dile al mesero cuál opción quieres.",
+  "sources": [
+   "https://www.tiktok.com/@rodizio_restaurantevhsa/video/7670216412798913812"
+  ],
+  "confidence": "alta",
+  "states": [
+   "TAB"
+  ],
+  "cities": [
+   "villahermosa"
+  ],
+  "locationNote": "Av. Paseo La Choca 126, Villahermosa"
+ },
+ {
+  "program": null,
+  "signupUrl": null,
+  "registerDaysBefore": null,
+  "minPurchase": null,
+  "coverage": "ciudades",
+  "benefitType": "gratis",
+  "category": "restaurantes",
+  "needsId": null,
+  "companions": 6,
+  "requirements": [
+   "Reservar",
+   "Ir con más de 5 invitados"
+  ],
+  "slug": "carreta-polanco-zacatecas",
+  "brand": "Carreta Polanco",
+  "benefit": "El cumpleañero come gratis con más de 5 invitados",
+  "details": "En este buffet de comida mexicana con vista, si reservas y vas con más de 5 acompañantes, la casa paga lo del cumpleañero.",
+  "window": "otro",
+  "windowNote": "La publicación no precisa si es el día, la semana o el mes",
+  "howToClaim": "Reserva al 492 870 8370 y avisa que festejas tu cumpleaños.",
+  "sources": [
+   "https://www.tiktok.com/@otapa68/video/7614992181056572680"
+  ],
+  "confidence": "alta",
+  "states": [
+   "ZAC"
+  ],
+  "cities": [
+   "zacatecas"
+  ],
+  "locationNote": "Zacatecas; pide la ubicación al reservar"
+ },
+ {
+  "program": null,
+  "signupUrl": null,
+  "registerDaysBefore": null,
+  "minPurchase": null,
+  "coverage": "ciudades",
+  "benefitType": "gratis",
+  "category": "restaurantes",
+  "needsId": null,
+  "companions": 4,
+  "requirements": [
+   "Ir con 4 adultos que paguen su buffet",
+   "De lunes a viernes"
+  ],
+  "slug": "rodizio-pampas-veracruz",
+  "brand": "Pampas Veracruz (rodizio)",
+  "benefit": "Buffet gratis con 4 adultos que paguen",
+  "details": "De lunes a viernes, en la semana de tu cumpleaños, no pagas tu rodizio si vas con 4 adultos que sí paguen el suyo. Lo cuentan dos clientas en octubre de 2026; en su web no la vimos. La bebida va aparte.",
+  "window": "semana",
+  "windowNote": "De lunes a viernes, en la semana de tu cumpleaños",
+  "howToClaim": "Reserva y avisa que es tu cumpleaños; confirma las condiciones antes de ir.",
+  "sources": [
+   "https://www.tiktok.com/@feernandavl/video/7698070305222298932",
+   "https://www.tiktok.com/@mar.cortes71/video/7694063882012232967"
+  ],
+  "confidence": "media",
+  "states": [
+   "VER"
+  ],
+  "cities": [
+   "veracruz"
+  ],
+  "locationNote": "Veracruz y Boca del Río"
+ },
+ {
+  "program": "Tarjeta de cliente frecuente",
+  "signupUrl": null,
+  "registerDaysBefore": null,
+  "minPurchase": null,
+  "coverage": "ciudades",
+  "benefitType": "gratis",
+  "category": "cafe",
+  "needsId": null,
+  "companions": null,
+  "requirements": [
+   "Tarjeta de cliente frecuente"
+  ],
+  "slug": "casa-recoleta-veracruz",
+  "brand": "Casa Recoleta",
+  "benefit": "Bebida gratis en tu cumpleaños con su tarjeta",
+  "details": "Con su tarjeta de cliente frecuente te regalan la bebida que prefieras por tu cumpleaños y además descuento en tus consumos de ese mes. Lo cuenta una clienta en abril de 2026.",
+  "window": "mes",
+  "windowNote": "En tu mes de cumpleaños, según una clienta",
+  "howToClaim": "Saca su tarjeta de cliente frecuente y pídela en tu mes.",
+  "sources": [
+   "https://www.tiktok.com/@nellyroura/video/7626449120596659463"
+  ],
+  "confidence": "baja",
+  "states": [
+   "VER"
+  ],
+  "cities": [
+   "veracruz"
+  ],
+  "locationNote": "Veracruz"
+ },
+ {
+  "program": null,
+  "signupUrl": null,
+  "registerDaysBefore": null,
+  "minPurchase": null,
+  "coverage": "ciudades",
+  "benefitType": "descuento",
+  "category": "cafe",
+  "needsId": null,
+  "companions": null,
+  "requirements": [],
+  "slug": "bubble-house-veracruz",
+  "brand": "Bubble House",
+  "benefit": "50% de descuento en tu bebida con tapioca",
+  "details": "El día de tu cumpleaños te dejan tu bebida a mitad de precio. Lo cuenta una clienta que la usó en octubre de 2026.",
+  "window": "dia",
+  "windowNote": "El día de tu cumpleaños",
+  "howToClaim": "Avisa en caja que es tu cumpleaños y lleva identificación por si la piden.",
+  "sources": [
+   "https://www.tiktok.com/@feernandavl/video/7698070305222298932"
+  ],
+  "confidence": "baja",
+  "states": [
+   "VER"
+  ],
+  "cities": [
+   "veracruz"
+  ],
+  "locationNote": "Veracruz y Boca del Río"
+ },
+ {
+  "program": null,
+  "signupUrl": null,
+  "registerDaysBefore": null,
+  "minPurchase": null,
+  "coverage": "ciudades",
+  "benefitType": "gratis",
+  "category": "comida-rapida",
+  "needsId": true,
+  "companions": null,
+  "requirements": [
+   "INE",
+   "Seguir su Instagram"
+  ],
+  "slug": "chunkydogs-merida",
+  "brand": "ChunkyDogs",
+  "benefit": "Banderilla gratis en tu cumpleaños",
+  "details": "Te regalan una banderilla con la cubierta que elijas (tocino, papa, Flamin' Hot o Cheetos). Dos clientas la cobraron en mayo y julio de 2026.",
+  "window": "dia",
+  "windowNote": "En tu cumpleaños, según clientes que la usaron en 2026",
+  "howToClaim": "Muestra tu INE y que sigues su Instagram.",
+  "sources": [
+   "https://www.tiktok.com/@dianaaquintal/video/7637608295942851860",
+   "https://www.tiktok.com/@gisychady/video/7659565683222662421"
+  ],
+  "confidence": "media",
+  "states": [
+   "YUC"
+  ],
+  "cities": [
+   "merida"
+  ],
+  "locationNote": "Plaza Temozón, Mérida"
+ },
+ {
+  "program": null,
+  "signupUrl": null,
+  "registerDaysBefore": null,
+  "minPurchase": null,
+  "coverage": "ciudades",
+  "benefitType": "gratis",
+  "category": "postres",
+  "needsId": true,
+  "companions": null,
+  "requirements": [
+   "INE",
+   "Seguir su Instagram"
+  ],
+  "slug": "tarte-tatin-merida",
+  "brand": "Tarte Tatin",
+  "benefit": "Rebanada de tarta gratis en tu cumpleaños",
+  "details": "Te regalan una rebanada de tarta, salada o dulce. Lo cuenta una clienta que la cobró en mayo de 2026.",
+  "window": "dia",
+  "windowNote": "En tu cumpleaños, según clientes que la usaron en 2026",
+  "howToClaim": "Muestra tu INE y que sigues su Instagram.",
+  "sources": [
+   "https://www.tiktok.com/@dianaaquintal/video/7637608295942851860"
+  ],
+  "confidence": "baja",
+  "states": [
+   "YUC"
+  ],
+  "cities": [
+   "merida"
+  ],
+  "locationNote": "Plaza Temozón, Mérida"
+ },
+ {
+  "program": null,
+  "signupUrl": null,
+  "registerDaysBefore": null,
+  "minPurchase": null,
+  "coverage": "ciudades",
+  "benefitType": "gratis",
+  "category": "cafe",
+  "needsId": true,
+  "companions": null,
+  "requirements": [
+   "INE",
+   "Seguir su Instagram"
+  ],
+  "slug": "caffe-latte-itzimna-merida",
+  "brand": "Caffè Latte Itzimná",
+  "benefit": "Café gratis en tu cumpleaños",
+  "details": "Te regalan el café que elijas. Lo cuenta un cliente que lo cobró en marzo de 2026.",
+  "window": "dia",
+  "windowNote": "En tu cumpleaños, según clientes que la usaron en 2026",
+  "howToClaim": "Muestra tu INE y que sigues su Instagram.",
+  "sources": [
+   "https://www.tiktok.com/@zuncho27/video/7625876816229633298"
+  ],
+  "confidence": "baja",
+  "states": [
+   "YUC"
+  ],
+  "cities": [
+   "merida"
+  ],
+  "locationNote": "Itzimná, Mérida"
+ },
+ {
+  "program": null,
+  "signupUrl": null,
+  "registerDaysBefore": null,
+  "minPurchase": null,
+  "coverage": "ciudades",
+  "benefitType": "gratis",
+  "category": "postres",
+  "needsId": true,
+  "companions": null,
+  "requirements": [
+   "INE",
+   "Seguir su Instagram"
+  ],
+  "slug": "nuup-panaderia-merida",
+  "brand": "Nuup Panadería",
+  "benefit": "Pan o bebida gratis en tu cumpleaños",
+  "details": "Te regalan un pan o una bebida de los disponibles, menos los de temporada. Dos clientes lo cobraron en marzo y mayo de 2026.",
+  "window": "dia",
+  "windowNote": "En tu cumpleaños, según clientes que la usaron en 2026",
+  "howToClaim": "Muestra tu INE y que sigues su Instagram.",
+  "sources": [
+   "https://www.tiktok.com/@zuncho27/video/7625876816229633298",
+   "https://www.tiktok.com/@dianaaquintal/video/7637608295942851860"
+  ],
+  "confidence": "media",
+  "states": [
+   "YUC"
+  ],
+  "cities": [
+   "merida"
+  ],
+  "locationNote": "Mérida; ubicación en su Instagram"
+ },
+ {
+  "program": null,
+  "signupUrl": null,
+  "registerDaysBefore": null,
+  "minPurchase": null,
+  "coverage": "ciudades",
+  "benefitType": "gratis",
+  "category": "postres",
+  "needsId": true,
+  "companions": null,
+  "requirements": [
+   "INE",
+   "Seguir su Instagram"
+  ],
+  "slug": "amoressa-merida",
+  "brand": "Amoressa",
+  "benefit": "Fresas con crema gratis en tu cumpleaños",
+  "details": "Te regalan unas fresas grandes clásicas con dos toppings. Lo cuenta una clienta que las cobró en julio de 2026.",
+  "window": "dia",
+  "windowNote": "En tu cumpleaños, según clientes que la usaron en 2026",
+  "howToClaim": "Muestra tu INE y que sigues su Instagram.",
+  "sources": [
+   "https://www.tiktok.com/@gisychady/video/7659565683222662421"
+  ],
+  "confidence": "baja",
+  "states": [
+   "YUC"
+  ],
+  "cities": [
+   "merida"
+  ],
+  "locationNote": "Mérida; ubicación en su Instagram"
+ }
+]

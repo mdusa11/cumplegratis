@@ -11,7 +11,7 @@ import { CITIES, NEARBY_KM, STATES, citiesOf, distanceKm, type CitySlug } from "
 import { CATEGORIES, byProminence, promos, type CategoryId } from "@/lib/promos";
 import { PromoCard } from "@/components/PromoCard";
 import { countChannels } from "@/lib/channels";
-import { channel } from "@/lib/availability";
+import { availability, channel } from "@/lib/availability";
 import { PAGE_SIZE, breadcrumbs, clip, itemList, jsonLd } from "@/lib/site";
 import { GROUP_PAGE, STATE_SLUG, cityGroups, isThinCity } from "@/lib/seo-pages";
 
@@ -47,9 +47,12 @@ export default async function CityPage({ params }: PageProps<"/ciudades/[slug]">
   // Texto propio de cada ciudad (marcas y categorías locales) para que ninguna página sea copia de otra.
   // Los ejemplos, de negocios de la ciudad antes que de cadenas regionales: son los que no conoces.
   const own = (p: (typeof local)[number]) => p.coverage === "ciudades" && p.cities.length <= 2;
-  const topLocal = [...local.filter(own), ...local.filter((p) => !own(p))]
+  const topLocal = [...local.filter(own), ...local.filter((p) => !own(p) && p.coverage === "ciudades")]
     .slice(0, 3)
     .map((p) => p.brand.replace(/\s*\([^)]*\)/g, ""));
+  // En ciudades chicas casi todo está en otra parte del estado: hay que decirlo.
+  const close = [...local, ...national].filter((p) => ["tu-ciudad", "cerca"].includes(availability(p, loc))).length;
+  const mostlyFar = close < (local.length + national.length) / 3;
   const catCount = new Map<string, number>();
   local.forEach((p) => catCount.set(CATEGORIES[p.category].label.toLowerCase(), (catCount.get(CATEGORIES[p.category].label.toLowerCase()) ?? 0) + 1));
   const topCats = [...catCount.entries()].sort((a, b) => b[1] - a[1]).slice(0, 3).map(([c]) => c);
@@ -95,10 +98,17 @@ export default async function CityPage({ params }: PageProps<"/ciudades/[slug]">
           <b className="display text-2xl sm:text-4xl">
             <CountUp value={local.length + national.length} />
           </b>{" "}
-          lugares te regalan algo en tu cumpleaños en {name}: {national.length} cadenas que ya conoces y {local.length}{" "}
+          lugares te regalan algo en tu cumpleaños {mostlyFar ? "si vives en" : "en"} {name}: {national.length} cadenas que ya conoces y {local.length}{" "}
           {local.length === 1 ? "local o regional" : "locales y regionales"}
           {topLocal.length > 0 && <> como {topLocal.join(", ")}</>}.
-          {topCats.length > 0 && <> Lo que más hay aquí: {topCats.join(", ")}.</>}
+          {mostlyFar ? (
+            <>
+              {" "}
+              {close === 0 ? "Ninguno queda" : close === 1 ? "Solo 1 queda" : `Solo ${close} quedan`} a menos de {NEARBY_KM} km; el resto se cobra en línea o en otras ciudades de {stateName}.
+            </>
+          ) : (
+            topCats.length > 0 && <> Lo que más hay aquí: {topCats.join(", ")}.</>
+          )}
         </p>
         <SetCityButton city={slug} />
       </div>

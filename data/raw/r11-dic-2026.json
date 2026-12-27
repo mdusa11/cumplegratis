@@ -390,7 +390,8 @@
   "minPurchase": null,
   "howToClaim": "Ve con 4 personas o más.",
   "sources": [
-   "https://www.tiktok.com/@valeriadingfelder/video/7684502795797466386"
+   "https://www.tiktok.com/@valeriadingfelder/video/7684502795797466386",
+   "https://www.tiktok.com/@bycawazhos/video/7662927784838188295"
   ],
   "confidence": "baja",
   "coverage": "ciudades",
@@ -2109,19 +2110,23 @@
   "category": "restaurantes",
   "benefit": "El cumpleañero no paga su buffet",
   "benefitType": "gratis",
-  "details": "La sucursal Apodaca publicó en septiembre de 2026 «cumpleañero no paga». No dice cuántos acompañantes piden ni qué días.",
+  "details": "El cumpleañero no paga su buffet de adulto si va con 4 personas más (mínimo 5 en total). Vale toda la semana de tu cumpleaños y la publicación menciona pastel, mañanitas y velas (pregunta si el pastel lo pone la casa). No aplica con otras promociones.",
   "program": null,
   "signupUrl": null,
-  "requirements": [],
-  "registerDaysBefore": null,
-  "window": "otro",
-  "windowNote": "La publicación no indica ventana",
-  "minPurchase": null,
-  "howToClaim": "Pregunta las condiciones en la sucursal.",
-  "sources": [
-   "https://www.tiktok.com/@eltiagosucapodaca/video/7688180790638808341"
+  "requirements": [
+   "Identificación",
+   "Ir con 4 personas más"
   ],
-  "confidence": "media",
+  "registerDaysBefore": null,
+  "window": "semana",
+  "windowNote": "Toda la semana de tu cumpleaños",
+  "minPurchase": null,
+  "howToClaim": "Muestra tu identificación al llegar.",
+  "sources": [
+   "https://www.tiktok.com/@eltiagosucapodaca/video/7688180790638808341",
+   "https://www.tiktok.com/@eltiagosucapodaca/video/7694107924901268757"
+  ],
+  "confidence": "alta",
   "coverage": "ciudades",
   "states": [
    "NLE"
@@ -2130,8 +2135,8 @@
    "monterrey"
   ],
   "locationNote": "Apodaca, Nuevo León",
-  "needsId": null,
-  "companions": null
+  "needsId": true,
+  "companions": 4
  },
  {
   "slug": "denilos-coffee-nuevo-laredo",
@@ -2860,19 +2865,23 @@
   "category": "restaurantes",
   "benefit": "Alitas o boneless gratis los lunes de tu mes",
   "benefitType": "gratis",
-  "details": "Los lunes de tu mes de cumpleaños te regalan alitas o boneless en la sucursal Zona Luz (publicación de agosto de 2025).",
+  "details": "Los lunes de tu mes de cumpleaños te regalan 8 alitas o 8 boneless con la salsa que elijas, más las mañanitas, con un consumo mínimo de $100 en la sucursal Zona Luz.",
   "program": null,
   "signupUrl": null,
-  "requirements": [],
+  "requirements": [
+   "Consumo mínimo de $100",
+   "Solo lunes"
+  ],
   "registerDaysBefore": null,
   "window": "mes",
   "windowNote": "Los lunes de tu mes de cumpleaños",
-  "minPurchase": null,
+  "minPurchase": 100,
   "howToClaim": "Ve un lunes de tu mes",
   "sources": [
-   "https://www.tiktok.com/@buenas.alitas/video/7534809363656051975"
+   "https://www.tiktok.com/@buenas.alitas/video/7534809363656051975",
+   "https://www.tiktok.com/@lindaperaltavlogs/video/7692917865309130002"
   ],
-  "confidence": "media",
+  "confidence": "alta",
   "coverage": "ciudades",
   "states": [
    "TAB"
