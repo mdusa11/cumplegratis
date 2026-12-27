@@ -184,7 +184,7 @@ export const validityText = (p: Promo) =>
 const FAMOUS = [
   "mcdonalds", "mcdonalds-mexico", "starbucks", "cinepolis", "cinemex", "liverpool", "sephora", "el-palacio-de-hierro", "palacio-de-hierro",
   "krispy-kreme", "dairy-queen", "nutrisa", "vips", "toks", "italiannis", "chilis", "sanborns", "kidzania", "six-flags-mexico",
-  "nike", "adidas", "xiaomi", "victorias-secret", "bath-and-body-works", "pandora", "miniso", "petco", "dominos", "carls-jr",
+  "nike", "adidas", "xiaomi", "victorias-secret", "bath-and-body-works", "pandora", "miniso", "petco", "carls-jr",
   "el-globo", "cielito-querido", "benavides", "farmacias-del-ahorro", "kfc", "subway", "little-caesars", "burger-king",
 ];
 const FAMOUS_RANK = new Map(FAMOUS.map((slug, i) => [slug, i]));

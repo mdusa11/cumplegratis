@@ -7,9 +7,10 @@
   {
     "slug": "kataplum",
     "patch": {
-      "howToClaim": "Presenta la copia de tu identificación en taquillas de ¡Kataplum! (Parque Las Antenas, Iztapalapa, CDMX)."
+      "howToClaim": "Presenta la copia de tu identificación en taquillas de ¡Kataplum! (Parque Las Antenas, Iztapalapa, CDMX).",
+      "details": "\"Viernes cumpleañero\": los viernes de tu mes de cumpleaños, 2x1 en la compra de un Kataporte en taquilla ($390, acceso ilimitado a 30 atracciones). Una promoción por cumpleañero por viernes, no acumulable, hasta agotar existencias. Socios KataClub anual reciben además 1 Kataporte gratis para acompañante y combo de palomitas y refresco."
     },
-    "reason": "Los T&C oficiales listan un solo parque: Parque Las Antenas"
+    "reason": "Los T&C oficiales listan un solo parque: Parque Las Antenas | 26-dic-2026: revisión de vigencia"
   },
   {
     "slug": "sushi-factory",
@@ -105,7 +106,7 @@
     "slug": "palacio-de-hierro",
     "patch": {
       "benefit": "Platillo gratis con Llave Palacio; vino y comida con tarjeta",
-      "details": "Sin tarjeta: con la app gratuita Llave Palacio, el festejado recibe un platillo sin costo en el Restaurante Palacio con consumo mínimo de $300 e identificación. Tarjetahabientes Palacio, Socio y Total reciben botella de vino; Total y Socio, además, comida de cortesía hasta $450. Vigente del 11 de junio al 31 de diciembre de 2026.",
+      "details": "Sin tarjeta: con la app gratuita Llave Palacio, el festejado recibe un platillo sin costo en el Restaurante Palacio con consumo mínimo de $300 e identificación; vigente hasta el 31 de diciembre de 2027. Tarjetahabientes Palacio, Socio y Total reciben botella de vino; Total y Socio, además, comida de cortesía hasta $450 (beneficios de tarjeta publicados solo para 2026).",
       "requirements": [
         "Llave Palacio (app gratis) o Tarjeta Palacio",
         "Identificación oficial vigente",
@@ -114,10 +115,12 @@
       "program": "Llave Palacio / Tarjeta Palacio",
       "sources": [
         "https://www.elpalaciodehierro.com/tarjetapalacio/celebramos-contigo.html",
-        "https://www.elpalaciodehierro.com/sucursales.html"
-      ]
+        "https://www.elpalaciodehierro.com/sucursales.html",
+        "https://www.elpalaciodehierro.com/on/demandware.static/-/Library-Sites-palacio-content-global/default/PDF/Informativas/Terminos-y-condiciones/Llave-Palacio/PLATILLO-DE-CUMPLEANOS.pdf"
+      ],
+      "howToClaim": "Con Llave Palacio, muestra tu identificación y el cupón de la app en el Restaurante Palacio. Con Tarjeta Palacio, acude con ella y tu identificación al módulo de Tarjeta Palacio o al restaurante participante."
     },
-    "reason": "T&C oficiales Llave Palacio 2026 agregan beneficio sin tarjeta"
+    "reason": "T&C oficiales Llave Palacio 2026 agregan beneficio sin tarjeta | 26-dic-2026: revisión de vigencia"
   },
   {
     "slug": "suburbia",
@@ -132,9 +135,14 @@
       "details": "Socios de Wow+ (Alsea) reciben por correo, los primeros días de su mes de cumpleaños, un cupón de $200 con consumo mínimo de $600. Requiere fecha de nacimiento en el registro e identificación; no aplica en sucursales en franquicia.",
       "sources": [
         "https://www.wow-plus.com/pages/terminos-y-condiciones.html"
+      ],
+      "requirements": [
+        "Cuenta Wow Rewards (Wow+) con fecha de nacimiento",
+        "Consumo mínimo de $600",
+        "Identificación oficial"
       ]
     },
-    "reason": "Términos oficiales Wow+ citan el cupón de cumpleaños (leídos vía buscador)"
+    "reason": "Términos oficiales Wow+ citan el cupón de cumpleaños (leídos vía buscador) | 26-dic-2026: revisión de vigencia"
   },
   {
     "slug": "the-cheesecake-factory",
@@ -144,9 +152,14 @@
       "details": "Socios de Wow+ (Alsea) reciben por correo, los primeros días de su mes de cumpleaños, un cupón de $200 con consumo mínimo de $600. Requiere fecha de nacimiento en el registro e identificación; no aplica en sucursales en franquicia.",
       "sources": [
         "https://www.wow-plus.com/pages/terminos-y-condiciones.html"
+      ],
+      "requirements": [
+        "Cuenta Wow Rewards (Wow+) con fecha de nacimiento",
+        "Consumo mínimo de $600",
+        "Identificación oficial"
       ]
     },
-    "reason": "Términos oficiales Wow+ citan el cupón de cumpleaños (leídos vía buscador)"
+    "reason": "Términos oficiales Wow+ citan el cupón de cumpleaños (leídos vía buscador) | 26-dic-2026: revisión de vigencia"
   },
   {
     "slug": "ventura-park-cancun",
@@ -191,9 +204,14 @@
   {
     "slug": "aztlan-parque-urbano",
     "patch": {
-      "confidence": "alta"
+      "confidence": "alta",
+      "sources": [
+        "https://heraldodemexico.com.mx/espectaculos/2026/3/24/con-este-truco-puedes-entrar-aztlan-feria-de-chapultepec-subirte-todos-los-juegos-sin-pagar-784716.html",
+        "https://www.chilango.com/que-hacer/feria-de-chapultepec-requisitos-entrada-gratis-aztlan/",
+        "https://aztlanferiadechapultepec.com.mx/promociones/paquete-festejes/"
+      ]
     },
-    "reason": "Confirmado en su cuenta oficial"
+    "reason": "Confirmado en su cuenta oficial | 26-dic-2026: revisión de vigencia"
   },
   {
     "slug": "santander-fiesta-rewards-oro",
@@ -255,9 +273,10 @@
       "states": [
         "BCN"
       ],
-      "locationNote": "Tijuana: Hipódromo, Macro y Zona Río"
+      "locationNote": "Tijuana: Hipódromo, Macro y Zona Río",
+      "details": "El cumpleañero no paga el rodizio en Tijuana, de lunes a miércoles. En Galerías Hipódromo, de 12:00 a 18:00 y acompañado de 4 adultos; en Zona Río y Macro, todo el día. No se combina con otras promociones. Lo publica en una imagen de su página de inicio, que no precisa si es el día o la semana de tu cumpleaños: pregunta al reservar."
     },
-    "reason": "El cartel oficial de la promo solo cubre las sucursales de Tijuana"
+    "reason": "El cartel oficial de la promo solo cubre las sucursales de Tijuana | 26-dic-2026: revisión de vigencia"
   },
   {
     "slug": "aquatico-inbursa-veracruz",
@@ -328,9 +347,10 @@
   {
     "slug": "mariscos-de-la-rosa-matamoros",
     "patch": {
-      "companions": 5
+      "companions": 5,
+      "confidence": "baja"
     },
-    "reason": "'yendo con un mínimo de 5 personas' (26-oct-2026)"
+    "reason": "'yendo con un mínimo de 5 personas' (26-oct-2026) | 26-dic-2026: revisión de vigencia"
   },
   {
     "slug": "incredible-pizza-chihuahua",
@@ -508,5 +528,388 @@
       "howToClaim": "Presenta el cupón y la Tarjeta Mágica en caja de una tienda Sears.",
       "windowNote": "Mes de cumpleaños; solo en tienda física"
     }
+  },
+  {
+    "slug": "parque-girasoles-purisima",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "details": "El cumpleañero entra gratis al balneario si compra en línea el acceso de 2 acompañantes (adultos $180, niños $90, en cualquier combinación). Aplica cualquier día de tu mes de cumpleaños, excepto martes. El sitio pide reservar con 1 día de anticipación en una parte y con 2 en otra: hazlo con 2. Vigente hasta el 31 de diciembre de 2026.",
+      "requirements": [
+        "Comprar el acceso de 2 acompañantes",
+        "Reservar al menos 2 días antes",
+        "Identificación oficial, CURP o acta de nacimiento"
+      ],
+      "windowNote": "Cualquier día de tu mes de cumpleaños, excepto martes"
+    }
+  },
+  {
+    "slug": "scappino-mexico-bonus-card",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "details": "Los miembros del programa Scappino Loyalty (Bonus Card) obtienen en el mes de su cumpleaños un porcentaje de su bonificación en una sola compra; el porcentaje no se publica. Se requiere identificación oficial con foto al comprar, y el beneficio vale en todas las tiendas Scappino de la República Mexicana excepto corners en tiendas departamentales y outlets. Cada Bonus Card vence al cierre del año indicado en ella y acumula máximo $3,000.",
+      "windowNote": "Solo durante el mes de tu cumpleaños"
+    }
+  },
+  {
+    "slug": "occidental-costa-cancun-daypass",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "details": "Si tienes la membresía Acceso Sin Límite vigente (es de paga), entras gratis al day pass todo incluido del Occidental Costa Cancún durante la semana de tu cumpleaños, de 8:00 a 18:00, yendo con al menos 2 adultos que paguen tarifa de socio. La promo cubre al titular y hasta 3 invitados. El hotel no ofrece day pass en las fiestas de fin de año (desde el 22 de diciembre). Vigente hasta el 31 de diciembre de 2026.",
+      "windowNote": "Semana de tu cumpleaños, de 8:00 a 18:00"
+    }
+  },
+  {
+    "slug": "mexico-verde-jalcomulco",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "details": "El paquete \"Cumpleañero\" de Expediciones México Verde (rafting y aventura en Jalcomulco) es una aventura en grupo de mínimo 4 personas y, como regalo especial, el cumpleañero disfruta de hospedaje gratis. La página no detalla precio, actividades incluidas ni identificación. Vigente hasta el 31 de diciembre de 2026.",
+      "requirements": [
+        "Grupo de mínimo 4 personas",
+        "Contratar el paquete Cumpleañero",
+        "Confirmar actividades y restricciones con la empresa"
+      ],
+      "windowNote": "El sitio habla de tu mes de cumpleaños; confirma la fecha al cotizar"
+    }
+  },
+  {
+    "slug": "fishers-queretaro-morelia",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "requirements": [
+        "Usuario registrado en la app de Fisher's",
+        "Redimir el cupón desde la app (una captura no basta)",
+        "INE o pasaporte del cumpleañero",
+        "Mayor de edad",
+        "Con consumo de alimentos en sucursal, a partir de las 14:30 h",
+        "Un Pato Beto por mesa; no aplica para llevar ni en Oyster's Bar"
+      ]
+    }
+  },
+  {
+    "slug": "calvin-klein-mexico",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "benefit": "15% de descuento en tu cumpleaños al suscribirte",
+      "details": "El formulario de suscripción de calvinklein.mx ofrece 15% de descuento en tu cumpleaños; pide correo y fecha de nacimiento. La página no publica la vigencia, cuándo llega el cupón ni en qué productos aplica.",
+      "requirements": [
+        "Suscribirte en calvinklein.mx con correo y fecha de nacimiento"
+      ],
+      "howToClaim": "Suscríbete en calvinklein.mx con tu fecha de nacimiento y revisa tu correo.",
+      "windowNote": "El sitio no precisa cuándo se envía ni cuánto dura"
+    }
+  },
+  {
+    "slug": "contender-go-karts-puebla-cuernavaca",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "benefit": "Piloto cumpleañero: 20% de descuento en una carrera",
+      "details": "Piloto Cumpleañero: 20% de descuento en una carrera. En Puebla, Pachuca y Querétaro aplica en la carrera Light de 8 minutos ($319 con descuento); en Cuernavaca, Culiacán y Riviera Maya, en la Light ($279) o la Pro de 12 minutos ($399). La tabla oficial solo dice \"Cumpleaños\": no precisa si es el día o todo el mes. No es acumulable y los precios pueden cambiar.",
+      "requirements": [
+        "Puebla, Pachuca y Querétaro: carrera Light",
+        "Cuernavaca, Culiacán y Riviera Maya: carrera Light o Pro",
+        "No acumulable con otras promociones",
+        "Lleva identificación por si piden validar tu fecha"
+      ],
+      "window": "otro",
+      "windowNote": "El sitio no precisa si es el día o el mes: confirma en la pista",
+      "states": [
+        "HID",
+        "MOR",
+        "PUE",
+        "QUE",
+        "ROO",
+        "SIN"
+      ],
+      "cities": [
+        "puebla",
+        "cuernavaca",
+        "pachuca",
+        "queretaro",
+        "culiacan",
+        "playa-del-carmen"
+      ],
+      "locationNote": "Pistas en Puebla (San Pedro Cholula), Cuernavaca, Pachuca, Querétaro, Culiacán y Riviera Maya."
+    }
+  },
+  {
+    "slug": "coffee-park-pachuca",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "benefit": "Rebanada de pastel con topper y vela de bengala a $89",
+      "details": "El menú de repostería del sitio oficial incluye el 'Pastel de Cumpleaños': eliges una rebanada (rompope, cheesecake o brownie) con cake topper y vela de bengala por $89, válido presentando una identificación oficial con tu fecha de cumpleaños. El sitio no aclara si aplica solo el día o todo el mes, ni si hace falta ir acompañado.",
+      "minPurchase": 89
+    }
+  },
+  {
+    "slug": "cielito-querido",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "details": "Una bebida tamaño mediano (400 ml) caliente, fría o granizada en tu mes de cumpleaños. Requiere un ticket mínimo de $35 registrado en la app en los 60 días previos; extras se cobran.",
+      "sources": [
+        "https://cielitoquerido.com.mx/terminos-y-condiciones-de-la-aplicacion/",
+        "https://cielitoquerido.com.mx/tiendas/",
+        "https://www.cielitoqueridocafe.com.mx/terminos-y-condiciones/"
+      ]
+    }
+  },
+  {
+    "slug": "grilia-puebla",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "benefit": "Decoración y brownie de cortesía al festejar",
+      "details": "Grilia publica en su Instagram oficial (diciembre de 2026) que consiente al festejado con decoración de globos, letrero de feliz cumpleaños y un brownie de cortesía. Hay que reservar mesa; no publica mínimo de acompañantes ni de consumo.",
+      "howToClaim": "Reserva tu festejo por WhatsApp (221 210 0358) y pide la decoración y el brownie de cortesía.",
+      "sources": [
+        "https://www.instagram.com/grilia.puebla/"
+      ]
+    }
+  },
+  {
+    "slug": "wingo",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "benefit": "Postre gratis: Fried Oreo o brownie",
+      "details": "Un postre individual de cortesía a elegir, Fried Oreo o brownie, una sola vez en tu mes de cumpleaños, con consumo mínimo de $100. Solo en comedor, en todas las sucursales, y se puede combinar con los 2x1. Para niños de 3 a 17 años piden su CURP.",
+      "requirements": [
+        "Credencial que compruebe tu mes de cumpleaños",
+        "CURP para niños de 3 a 17 años",
+        "Consumo mínimo de $100",
+        "Solo en comedor"
+      ],
+      "minPurchase": 100,
+      "signupUrl": null,
+      "howToClaim": "Al ordenar en el restaurante, pide el postre de cumpleaños y muestra tu credencial.",
+      "sources": [
+        "https://www.wingo.mx/condiciones",
+        "https://www.wingo.mx/ubicaciones"
+      ]
+    }
+  },
+  {
+    "slug": "amigo-milenium-cumpleanos",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "details": "Los socios del programa gratuito Amigo Milenium reciben en restaurantes y bares participantes un postre exclusivo de cumpleaños y un descuento sobre el total de la cuenta igual a sus años cumplidos, con tope de 50%. Aplica desde 15 días antes hasta 15 días después de tu cumpleaños, todos los días en desayuno, comida o cena, solo 1 beneficio por visita y máximo 15 personas por mesa. Hay que presentar la Tarjeta Milenium y una identificación oficial; el beneficio de edad es solo en restaurantes (no en hospedaje). El programa anunció en su sitio que cierra: válido hasta el 31 de diciembre de 2026.",
+      "confidence": "media"
+    }
+  },
+  {
+    "slug": "camino-real-guadalajara-cumpleanos",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "details": "\"Tu mejor celebración está aquí\": durante tu mes de cumpleaños, con la compra de 3 comidas de invitados, el festejado no paga en los restaurantes María Bonita o La Huerta, todos los días de 9:00 a 22:00 h. Requiere identificación oficial vigente y no es combinable con otras promociones. Vigente hasta el 31 de diciembre de 2026.",
+      "windowNote": "Todo tu mes de cumpleaños, de 9:00 a 22:00 h"
+    }
+  },
+  {
+    "slug": "camino-real-pedregal-bistro-cumpleanos",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "details": "\"Tu cumpleaños sabe bien en Bistro\": durante tu mes de cumpleaños, con mínimo 5 acompañantes el consumo del festejado es cortesía del restaurante Bistro del hotel. La promoción no aplica a menores de edad. Vigente hasta el 31 de diciembre de 2026; el sitio no detalla horarios ni si pide identificación.",
+      "windowNote": "Todo tu mes de cumpleaños"
+    }
+  },
+  {
+    "slug": "cimaco-cumpleanos",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "benefit": "Cortesía de cumpleaños de Cimaco (monto no publicado)",
+      "details": "Al inscribirte en Ecológica Cimaco (estado de cuenta electrónico de tu crédito) recibes por correo, 7 días antes de tu cumpleaños, una cortesía con vigencia de 2 meses; la tienda no publica en qué consiste. Si no te llega, puedes pedirla en el Departamento de Crédito de cualquier tienda.",
+      "requirements": [
+        "Crédito Cimaco",
+        "Inscripción en Ecológica Cimaco (estado de cuenta electrónico)"
+      ],
+      "windowNote": "Llega 7 días antes de tu cumpleaños y dura 2 meses",
+      "howToClaim": "Revisa tu correo una semana antes de tu cumpleaños; si no llegó, pídela en el Departamento de Crédito.",
+      "locationNote": "Tiendas Cimaco en Torreón, Saltillo y Monclova (también Ciudad Juárez, Mazatlán y Culiacán)."
+    }
+  },
+  {
+    "slug": "carls-jr",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "signupUrl": "https://apps.apple.com/mx/app/carls-jr-m%C3%A9xico/id6754666781"
+    }
+  },
+  {
+    "slug": "sky-zone-cdmx",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "signupUrl": null,
+      "sources": [
+        "http://www.skyzonesantafe.com.mx/promociones/",
+        "https://www.tiktok.com/discover/los-mejores-parques-de-trampolines-cdmx"
+      ],
+      "details": "Guías de terceros indican que en Sky Zone el cumpleañero salta 2 horas gratis. En diciembre de 2026, las promociones que publica Sky Zone Santa Fe no la incluyen y el sitio de Lindavista no abre: confirma con la sucursal antes de ir."
+    }
+  },
+  {
+    "slug": "olive-garden-mexico",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "confidence": "baja"
+    }
+  },
+  {
+    "slug": "hyper-restaurante-guadalajara",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "confidence": "baja"
+    }
+  },
+  {
+    "slug": "buffet-w-acapulco",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "confidence": "baja"
+    }
+  },
+  {
+    "slug": "ozumo-buffet-fusion-bar-puebla",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "confidence": "baja"
+    }
+  },
+  {
+    "slug": "va-q-va-cancun",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "confidence": "baja"
+    }
+  },
+  {
+    "slug": "dr-galletas-merida",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "confidence": "baja"
+    }
+  },
+  {
+    "slug": "tacos-el-chato-sanchez-celaya",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "confidence": "baja"
+    }
+  },
+  {
+    "slug": "fogon-do-brasil-xalapa",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "confidence": "baja"
+    }
+  },
+  {
+    "slug": "el-rincon-del-sabor-aguascalientes",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "confidence": "baja"
+    }
+  },
+  {
+    "slug": "barrio-mexicano-tuxtla-gutierrez",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "confidence": "baja",
+      "details": "El Facebook oficial del restaurante publicó que el cumpleañero come gratis si va con 3 familiares o amigos que consuman el buffet a precio regular y presenta identificación. La publicación es de abril de 2021: confirma que siga vigente. Buffet mexicano de lunes a domingo de 8:00 am a 6:00 pm.",
+      "requirements": [
+        "Ir con 3 personas que consuman el buffet a precio regular",
+        "Presentar identificación"
+      ]
+    }
+  },
+  {
+    "slug": "el-quelite-tepic",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "confidence": "baja",
+      "details": "Publicación de su Facebook oficial: \"Promo Cumpleañero: el cumpleañero come gratis (acompañado de 4 personas)\" con camarones de 200 g o filete de pescado con arroz y ensalada. La publicación es de marzo de 2021: confirma vigencia y días con el restaurante."
+    }
+  },
+  {
+    "slug": "crocs",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "confidence": "baja",
+      "details": "Crocs México tiene una página oficial 'Recibe tu descuento de cumpleaños' para miembros de Crocs Club, pero no publica el porcentaje ni las condiciones. En diciembre de 2026 esa página ya no existe y el sitio no menciona el descuento: pregunta antes de comprar.",
+      "signupUrl": null,
+      "howToClaim": "Pregunta en crocs.com.mx o en tienda si sigue activo el descuento de cumpleaños antes de comprar."
+    }
+  },
+  {
+    "slug": "habaneros-merida",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "confidence": "baja",
+      "details": "Durante todo el mes de tu cumpleaños, ve con 3 o más amigos (mesa de 4 con el festejado) y el cumpleañero come gratis y recibe de regalo un Queso Napolitano. Las cuatro personas deben consumir un platillo de la carta de platos fuertes; no aplica en platillos para compartir (Bomba Yucateca, Bacab, Longaniza, etc.). Una promoción por mesa. En diciembre de 2026 su sitio nuevo ya no publica la promoción: confirma con el restaurante antes de ir."
+    }
+  },
+  {
+    "slug": "elemental-beauty-center",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "confidence": "baja",
+      "details": "Durante tu mes de cumpleaños obtienes 15% de descuento en cualquier tratamiento de depilación láser o de rejuvenecimiento facial. Debes presentar tu identificación o tarjeta de cliente en el momento de la cita; la página no menciona compra mínima ni vigencia adicional. En diciembre de 2026 el sitio ya no tiene la página de promociones: confirma al agendar.",
+      "signupUrl": null
+    }
+  },
+  {
+    "slug": "bolerama",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "confidence": "baja",
+      "details": "En la \"Promo Cumpleaños\" de Bolerama recibes una malteada gratis en el mes de tu cumpleaños, en cualquiera de sus sucursales, mostrando una identificación oficial. Válida solo para una malteada y sujeta a disponibilidad de producto. En diciembre de 2026 su página de promociones aparece vacía: confirma con la sucursal antes de ir.",
+      "signupUrl": null,
+      "windowNote": "En el mes de tu cumpleaños"
+    }
+  },
+  {
+    "slug": "autodromo-de-leon",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "confidence": "baja",
+      "details": "Promo Cumpleañero: el cumpleañero recibe su renta de kart gratis si presenta identificación oficial, va con mínimo 4 personas, se toma una foto en el marco de cumpleañero y la publica en redes etiquetando al autódromo. Válida de miércoles a viernes y sujeta a confirmar disponibilidad. El sitio actual lista la promo en su menú pero el detalle completo está en su página anterior de promociones; no publica fecha de fin. En diciembre de 2026 el sitio ya no muestra las reglas de la promo: confirma por WhatsApp antes de ir."
+    }
+  },
+  {
+    "slug": "los-reyes-del-cafe-zapopan",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "confidence": "baja",
+      "details": "Los viernes, el cumpleañero desayuna gratis en el buffet (8:30 am a 12:30 pm) si va con 3 adultos que consuman buffet. Solo aplica la semana de tu cumpleaños y un cumpleañero por cuenta. El buffet cuesta $229 por adulto y $169 por niño menor de 8 años. En diciembre de 2026 ni su sitio ni su menú mencionan la promo: confirma antes de ir."
+    }
+  },
+  {
+    "slug": "kitsilano-mazatlan",
+    "reason": "26-dic-2026: revisión de vigencia",
+    "patch": {
+      "confidence": "baja",
+      "details": "Cumpleañeros acompañados de mínimo 4 personas comen gratis. Válido solo pidiendo hamburguesas individuales (no combos ni otros platillos). La publicación es de marzo de 2025: confirma que siga vigente."
+    }
+  },
+  {
+    "slug": "the-body-shop-mexico",
+    "reason": "26-dic-2026: revisión de vigencia: cerró operaciones en México en abril de 2026 (sdpnoticias.com) y su tienda en línea ya no existe",
+    "remove": true
+  },
+  {
+    "slug": "dominos",
+    "reason": "26-dic-2026: revisión de vigencia: la lista oficial de beneficios de cumpleaños de Wow+ no la incluye (solo Chili's, P.F. Chang's, Italianni's, Cheesecake Factory y Vips)",
+    "remove": true
+  },
+  {
+    "slug": "cinedot-connect-pink",
+    "reason": "26-dic-2026: revisión de vigencia: su única fuente no habla de cumpleaños y el dominio cinedot.mx está en venta",
+    "remove": true
+  },
+  {
+    "slug": "upa-trampolines-antea-queretaro",
+    "reason": "26-dic-2026: revisión de vigencia: es un paquete de fiesta de pago y su sitio no abre",
+    "remove": true
+  },
+  {
+    "slug": "casa-bariachi-guadalajara",
+    "reason": "26-dic-2026: revisión de vigencia: es un paquete de pago y la página oficial de promociones ya no lo muestra",
+    "remove": true
   }
 ]
