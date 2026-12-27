@@ -37,7 +37,8 @@
         "MIC",
         "NLE",
         "SIN"
-      ]
+      ],
+      "windowNote": "Solo el día exacto de tu cumpleaños, hasta el 31 de diciembre de 2026"
     },
     "reason": "Sucursales confirmadas en sushifactory.com.mx/sucursales; la promo no aplica en Tepic"
   },
@@ -747,7 +748,8 @@
     "slug": "olive-garden-mexico",
     "reason": "26-dic-2026: revisión de vigencia",
     "patch": {
-      "confidence": "baja"
+      "confidence": "baja",
+      "windowNote": "Todo el mes de tu cumpleaños, hasta el 31 de diciembre de 2026"
     }
   },
   {
@@ -911,5 +913,111 @@
     "slug": "casa-bariachi-guadalajara",
     "reason": "26-dic-2026: revisión de vigencia: es un paquete de pago y la página oficial de promociones ya no lo muestra",
     "remove": true
+  },
+  {
+    "slug": "recorcholis",
+    "reason": "26-dic-2026: búsqueda de promos nuevas",
+    "patch": {
+      "details": "Todos los martes de tu mes de cumpleaños, 2x1 en recargas de $300 hasta $1,500 en tu Recorcard (el saldo extra no vale en boliche ni snacks; solo sucursales participantes). En Parque Lindavista, además, 2 líneas de boliche gratis cualquier día de tu mes si vas con 2 amigos que compren las suyas. Vigente hasta el 31 de diciembre de 2026."
+    }
+  },
+  {
+    "slug": "liverpool",
+    "reason": "26-dic-2026: búsqueda de promos nuevas",
+    "patch": {
+      "windowNote": "Una sola vez durante tu mes de cumpleaños, hasta el 31 de diciembre de 2026"
+    }
+  },
+  {
+    "slug": "porfirios-merida",
+    "reason": "26-dic-2026: búsqueda de promos nuevas",
+    "patch": {
+      "confidence": "baja",
+      "locationNote": "Solo Porfirio's Mérida. Su página de promociones ya no la muestra: confirma por teléfono antes de ir."
+    }
+  },
+  {
+    "slug": "el-gran-pastor",
+    "reason": "26-dic-2026: búsqueda de promos nuevas",
+    "patch": {
+      "confidence": "alta",
+      "details": "El cumpleañero no paga su buffet de desayuno si va con 5 acompañantes. En la tarde, desde las 17:00, una mesa de 6 con consumo mínimo de $3,500 recibe pastel. En Reynosa, desde las 15:00, además dan una taza de cumpleaños.",
+      "requirements": [
+        "Ir con 5 acompañantes",
+        "Identificación oficial",
+        "Buffet de desayuno (7 am a 12 pm)"
+      ],
+      "companions": 5,
+      "needsId": true,
+      "windowNote": "La publicación no precisa si es el día o la semana; confirma con la sucursal",
+      "states": [
+        "NLE",
+        "TAM"
+      ],
+      "cities": [
+        "monterrey",
+        "reynosa"
+      ],
+      "locationNote": "Monterrey, Guadalupe, San Nicolás, San Pedro y Reynosa",
+      "sources": [
+        "https://www.tiktok.com/@elgranpastormx/video/7707703495733890311",
+        "https://residente.mx/restaurantes/el-gran-pastor",
+        "https://elgranpastor.com/"
+      ]
+    }
+  },
+  {
+    "slug": "stars-and-cream-tampico",
+    "reason": "26-dic-2026: búsqueda de promos nuevas",
+    "patch": {
+      "confidence": "alta",
+      "details": "Restaurante, cafetería y panadería tampiqueña: el cumpleañero come gratis si va con 2 personas o más (publicación oficial de marzo de 2026). Aplican restricciones que no detalla.",
+      "sources": [
+        "https://www.tiktok.com/@starscreamrestaurante/video/7614223505101475090",
+        "https://www.facebook.com/starscreamrestaurante/",
+        "https://www.instagram.com/starscream.restaurant/",
+        "https://starscream.mx/"
+      ]
+    }
+  },
+  {
+    "slug": "santa-cuchara-chihuahua",
+    "reason": "26-dic-2026: búsqueda de promos nuevas",
+    "patch": {
+      "confidence": "alta",
+      "details": "El cumpleañero come gratis si va acompañado de 3 o más personas. Aplican condiciones que la publicación oficial (octubre de 2026) no detalla.",
+      "cities": [
+        "delicias"
+      ],
+      "locationNote": "Av. Plutarco Elías Calles 234, Fracc. Vencedores del Desierto, Delicias, Chihuahua",
+      "requirements": [
+        "Ir con 3 personas o más",
+        "Aplican condiciones: confírmalas antes de ir"
+      ],
+      "howToClaim": "Avisa al llegar que es tu cumpleaños; confirma condiciones por sus redes.",
+      "sources": [
+        "https://www.tiktok.com/@santa.cuchara.del/video/7692159835428687122"
+      ]
+    }
+  },
+  {
+    "slug": "el-lugar-de-max",
+    "reason": "26-dic-2026: búsqueda de promos nuevas",
+    "patch": {
+      "confidence": "alta",
+      "states": [
+        "NLE"
+      ],
+      "cities": [
+        "monterrey"
+      ],
+      "locationNote": "6 sucursales en Nuevo León: Guadalupe (Azteca y Miguel Alemán), Apodaca, San Pedro, San Nicolás y Monterrey (Tecnológico)",
+      "details": "En tu mes de cumpleaños tu buffet de almuerzo es gratis si te acompañan 3 personas que paguen el suyo. Puedes ir las veces que quieras. Las bebidas no están incluidas.",
+      "sources": [
+        "https://www.tiktok.com/@lugardemax1987/video/7562273698061831435",
+        "https://www.lugardemax.com/ubicacion",
+        "https://www.tiktok.com/@lugardemax1987/video/7491328285532589317"
+      ]
+    }
   }
 ]

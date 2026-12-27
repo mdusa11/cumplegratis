@@ -368,7 +368,7 @@
     "category": "restaurantes",
     "benefit": "Acceso gratis a las estaciones del buffet",
     "benefitType": "gratis",
-    "details": "El cumpleañero accede sin costo a todas las estaciones de comida durante el mes de su cumpleaños si lo acompañan 3 adultos que paguen buffet. Las bebidas no están incluidas.",
+    "details": "En tu mes de cumpleaños tu buffet de almuerzo es gratis si te acompañan 3 personas que paguen el suyo. Puedes ir las veces que quieras. Las bebidas no están incluidas.",
     "program": null,
     "signupUrl": null,
     "requirements": [
@@ -383,18 +383,19 @@
     "minPurchase": null,
     "howToClaim": "Reserva y presenta tu identificación al llegar.",
     "sources": [
-      "https://www.excelsior.com.mx/recetas/restaurantes-cdmx-donde-puedes-celebrar-cumpleanos-comiendo-gratis",
+      "https://www.tiktok.com/@lugardemax1987/video/7562273698061831435",
+      "https://www.lugardemax.com/ubicacion",
       "https://www.tiktok.com/@lugardemax1987/video/7491328285532589317"
     ],
-    "confidence": "media",
+    "confidence": "alta",
     "coverage": "ciudades",
     "states": [
-      "CMX"
+      "NLE"
     ],
     "cities": [
-      "cdmx"
+      "monterrey"
     ],
-    "locationNote": "Confirmar sucursal CDMX en lugardemax.com",
+    "locationNote": "6 sucursales en Nuevo León: Guadalupe (Azteca y Miguel Alemán), Apodaca, San Pedro, San Nicolás y Monterrey (Tecnológico)",
     "needsId": true,
     "companions": 3,
     "validUntil": null
@@ -529,7 +530,7 @@
     ],
     "registerDaysBefore": null,
     "window": "mes",
-    "windowNote": "Todo el mes de tu cumpleaños; vigencia reportada hasta diciembre 2026",
+    "windowNote": "Todo el mes de tu cumpleaños, hasta el 31 de diciembre de 2026",
     "minPurchase": null,
     "howToClaim": "Menciona al mesero que es tu cumpleaños antes de ordenar y presenta tu INE.",
     "sources": [
@@ -546,7 +547,7 @@
     "locationNote": "Confirma en tu sucursal si participa",
     "needsId": true,
     "companions": 2,
-    "validUntil": null
+    "validUntil": "2026-12-31"
   },
   {
     "slug": "rancho-magico",
@@ -2946,7 +2947,7 @@
     "category": "experiencias",
     "benefit": "2x1 en recargas de $300 a $1,500 los martes",
     "benefitType": "2x1",
-    "details": "Todos los martes de tu mes de cumpleaños, 2x1 en recargas de $300 hasta $1,500 en tu Recorcard. El saldo extra no vale en boliche ni snacks; solo sucursales participantes. Vigente 27 jul–31 dic 2026.",
+    "details": "Todos los martes de tu mes de cumpleaños, 2x1 en recargas de $300 hasta $1,500 en tu Recorcard (el saldo extra no vale en boliche ni snacks; solo sucursales participantes). En Parque Lindavista, además, 2 líneas de boliche gratis cualquier día de tu mes si vas con 2 amigos que compren las suyas. Vigente hasta el 31 de diciembre de 2026.",
     "program": "Recorcard",
     "signupUrl": null,
     "requirements": [
@@ -2986,7 +2987,7 @@
     "locationNote": "Solo 12 sucursales participantes; Lerma -> toluca, Interlomas -> naucalpan, Salamanca -> irapuato",
     "needsId": true,
     "companions": null,
-    "validUntil": null
+    "validUntil": "2026-12-31"
   },
   {
     "slug": "sport-bowl-merida",
@@ -4966,7 +4967,7 @@
     ],
     "registerDaysBefore": null,
     "window": "dia",
-    "windowNote": "Solo el día exacto de tu cumpleaños (vigencia enero-diciembre 2026)",
+    "windowNote": "Solo el día exacto de tu cumpleaños, hasta el 31 de diciembre de 2026",
     "minPurchase": null,
     "howToClaim": "Llega con tus 3 acompañantes, presenta tu identificación oficial y pide el rollo de cortesía al ordenar en el restaurante.",
     "sources": [
@@ -5000,7 +5001,7 @@
     "locationNote": "Sucursales en Culiacán y Mazatlán (SIN), Guadalajara/Zapopan (JAL), Tijuana (BCN), Morelia (MIC), La Paz (BCS), Monterrey (NLE) y CDMX/Naucalpan; la promo no aplica en la sucursal de Tepic",
     "needsId": true,
     "companions": 3,
-    "validUntil": null
+    "validUntil": "2026-12-31"
   },
   {
     "slug": "justo",
@@ -5812,34 +5813,37 @@
     "category": "restaurantes",
     "benefit": "Buffet de desayuno gratis para el cumpleañero",
     "benefitType": "gratis",
-    "details": "El cumpleañero come gratis el buffet de desayuno si va acompañado de al menos 4 amigos o familiares. Solo lo vimos en un directorio y videos de terceros; su sitio oficial no publica los términos, solo menciona promociones mensuales.",
+    "details": "El cumpleañero no paga su buffet de desayuno si va con 5 acompañantes. En la tarde, desde las 17:00, una mesa de 6 con consumo mínimo de $3,500 recibe pastel. En Reynosa, desde las 15:00, además dan una taza de cumpleaños.",
     "program": null,
     "signupUrl": null,
     "requirements": [
-      "Ir con al menos 4 amigos o familiares",
-      "Buffet de desayuno (7 am a 12 pm)",
-      "Confirmar reglas con la sucursal"
+      "Ir con 5 acompañantes",
+      "Identificación oficial",
+      "Buffet de desayuno (7 am a 12 pm)"
     ],
     "registerDaysBefore": null,
     "window": "otro",
-    "windowNote": "Vigencia no especificada; confirmar con la sucursal",
+    "windowNote": "La publicación no precisa si es el día o la semana; confirma con la sucursal",
     "minPurchase": null,
     "howToClaim": "Reserva o avisa al llegar que es tu cumpleaños; llama al (81) 8129-4453 para confirmar.",
     "sources": [
+      "https://www.tiktok.com/@elgranpastormx/video/7707703495733890311",
       "https://residente.mx/restaurantes/el-gran-pastor",
       "https://elgranpastor.com/"
     ],
-    "confidence": "baja",
+    "confidence": "alta",
     "coverage": "ciudades",
     "states": [
-      "NLE"
+      "NLE",
+      "TAM"
     ],
     "cities": [
-      "monterrey"
+      "monterrey",
+      "reynosa"
     ],
-    "locationNote": "Unas 8 sucursales en Monterrey, Guadalupe, San Nicolás y San Pedro",
-    "needsId": null,
-    "companions": 4,
+    "locationNote": "Monterrey, Guadalupe, San Nicolás, San Pedro y Reynosa",
+    "needsId": true,
+    "companions": 5,
     "validUntil": null
   },
   {
@@ -7190,6 +7194,3150 @@
     "validUntil": null
   },
   {
+    "slug": "helados-carmela-cdmx",
+    "brand": "Helados Carmela",
+    "category": "postres",
+    "benefit": "Helado gratis el día de tu cumpleaños",
+    "benefitType": "gratis",
+    "details": "El programa de lealtad de Helados Carmela regala un helado a sus miembros, solo el día del cumpleaños.",
+    "program": "Club Carmelita",
+    "signupUrl": "https://www.heladoscarmela.com/clubcarmelita",
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "dia",
+    "windowNote": "Solo el día de tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Inscríbete al programa de lealtad y pide tu helado el día de tu cumpleaños.",
+    "sources": [
+      "https://www.heladoscarmela.com/clubcarmelita"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "CMX"
+    ],
+    "cities": [
+      "cdmx"
+    ],
+    "locationNote": "Polanco, Del Valle, V. Anzures, Condesa, Coyoacán y otras sucursales en CDMX",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "bondai-cafe-cdmx",
+    "brand": "Bondai Café",
+    "category": "cafe",
+    "benefit": "Regalo sorpresa de cumpleaños con la Bondai Card",
+    "benefitType": "gratis",
+    "details": "La tarjeta digital gratuita Bondai Card incluye un regalo de cumpleaños. El sitio no dice qué es: pregunta en barra.",
+    "program": "Bondai Card",
+    "signupUrl": "https://bondaicafe.com/",
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "En tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Crea tu Bondai Card gratis en su sitio.",
+    "sources": [
+      "https://bondaicafe.com/"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "CMX"
+    ],
+    "cities": [
+      "cdmx"
+    ],
+    "locationNote": "Río Nazas 67 (Cuauhtémoc) y Arquímedes 26 (Polanco)",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "casa-bruna-cdmx",
+    "brand": "Casa Bruna",
+    "category": "cafe",
+    "benefit": "Bebida clásica de 12 oz gratis en tu mes de cumpleaños",
+    "benefitType": "gratis",
+    "details": "Con Bruna Rewards recibes una bebida de la línea Clásicos de 12 oz de cortesía en tu mes de cumpleaños. Tienes 1 mes para canjearla.",
+    "program": "Bruna Rewards",
+    "signupUrl": "https://casabruna.com.mx/tarjeta-de-lealtad",
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "mes",
+    "windowNote": "Tu mes de cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Regístrate en Bruna Rewards y canjea la bebida en cafetería.",
+    "sources": [
+      "https://casabruna.com.mx/tarjeta-de-lealtad"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "CMX"
+    ],
+    "cities": [
+      "cdmx"
+    ],
+    "locationNote": "4 sucursales en CDMX",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "torini-cafe",
+    "brand": "Torini Café",
+    "category": "cafe",
+    "benefit": "900 puntos cashback ($90 MXN aprox.) por tu cumpleaños",
+    "benefitType": "descuento",
+    "details": "Su programa de fidelización da 900 Puntos Cashback por cumpleaños; 500 puntos equivalen a $50 de descuento en pedidos mayores a $60.",
+    "program": "Programa de fidelización Torini",
+    "signupUrl": "https://www.torinicafe.com/loyalty",
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "Por tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Regístrate como miembro y captura tu fecha de nacimiento.",
+    "sources": [
+      "https://www.torinicafe.com/loyalty"
+    ],
+    "confidence": "media",
+    "coverage": "nacional",
+    "states": [],
+    "cities": [],
+    "locationNote": "Tienda en línea",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "enspresso-ensenada",
+    "brand": "Enspresso Coffee Bar",
+    "category": "cafe",
+    "benefit": "Bebida de barra clásica de cumpleaños",
+    "benefitType": "gratis",
+    "details": "Recompensa de su programa Rewards: 1 bebida de barra clásica. Requiere INE, mínimo 3 sellos acumulados y haber hecho la última visita en los últimos 3 meses; vigencia de 1 semana para canjearla.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "INE",
+      "Mínimo 3 sellos acumulados",
+      "Última visita en los últimos 3 meses"
+    ],
+    "registerDaysBefore": null,
+    "window": "semana",
+    "windowNote": "La recompensa dura 1 semana para canjearse",
+    "minPurchase": null,
+    "howToClaim": "Presenta tu INE y tu tarjeta con al menos 3 sellos.",
+    "sources": [
+      "https://enspresso.com/"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "BCN"
+    ],
+    "cities": [
+      "ensenada"
+    ],
+    "locationNote": "Calle 10 y Revolución 605, Local B, Plaza EnsenadaHoy",
+    "needsId": true,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "ziba-activewear",
+    "brand": "Ziba Activewear",
+    "category": "ropa",
+    "benefit": "2,000 puntos ($50 MXN) y cupón por tu cumpleaños",
+    "benefitType": "descuento",
+    "details": "Al ingresar tu fecha de cumpleaños recibes 2,000 puntos (equivalentes a $50) y además un cupón el día de tu cumpleaños. El monto del cupón no se publica.",
+    "program": "Ziba Rewards",
+    "signupUrl": "https://zibaactivewear.com/es-us/pages/ziba-rewards/",
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "dia",
+    "windowNote": "Cupón el día de tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Crea tu cuenta y registra tu fecha de cumpleaños.",
+    "sources": [
+      "https://zibaactivewear.com/es-us/pages/ziba-rewards/"
+    ],
+    "confidence": "alta",
+    "coverage": "nacional",
+    "states": [],
+    "cities": [],
+    "locationNote": "Tienda en línea",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "sazon-secreto-tijuana",
+    "brand": "Sazón Secreto",
+    "category": "restaurantes",
+    "benefit": "Platillo y bebida gratis para el cumpleañero",
+    "benefitType": "gratis",
+    "details": "Un platillo y una bebida gratis presentando INE y llegando con 4 acompañantes. Válido el día del cumpleaños y hasta 7 días después.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "INE",
+      "4 acompañantes"
+    ],
+    "registerDaysBefore": null,
+    "window": "semana",
+    "windowNote": "El día del cumpleaños y hasta 7 días después",
+    "minPurchase": null,
+    "howToClaim": "Presenta tu INE y ve con 4 acompañantes.",
+    "sources": [
+      "https://www.tiktok.com/@sazonsecreto/video/7708091517906242824"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "BCN"
+    ],
+    "cities": [
+      "tijuana",
+      "ensenada"
+    ],
+    "locationNote": "Tijuana (Zona Centro y Playas de Tijuana) y Ensenada; confirma la dirección de tu sucursal en sus redes",
+    "needsId": true,
+    "companions": 4,
+    "validUntil": null
+  },
+  {
+    "slug": "dcapriccio-tijuana",
+    "brand": "Restaurante D'Capriccio",
+    "category": "restaurantes",
+    "benefit": "Desayuno de cortesía en tu mes de cumpleaños",
+    "benefitType": "gratis",
+    "details": "Brunch de 8 am a 1 pm con el platillo de tu elección de cortesía. Debe ser tu mes de cumpleaños, con mínimo 5 personas en total, identificación y reservación previa. Aplican restricciones.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Identificación oficial",
+      "Mínimo 5 personas en total",
+      "Reservación previa"
+    ],
+    "registerDaysBefore": null,
+    "window": "mes",
+    "windowNote": "Tu mes de cumpleaños, brunch de 8 am a 1 pm",
+    "minPurchase": null,
+    "howToClaim": "Reserva antes y lleva identificación.",
+    "sources": [
+      "https://www.tiktok.com/@dcapriccio.tj/video/7715505903880932609"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "BCN"
+    ],
+    "cities": [
+      "tijuana"
+    ],
+    "locationNote": "D'Capriccio Paseo del Río, Blvd. Manuel J. Clouthier 6627, Zona Río 3ra etapa",
+    "needsId": true,
+    "companions": 4,
+    "validUntil": null
+  },
+  {
+    "slug": "dona-lencha-tijuana",
+    "brand": "Buffet Mexicano Doña Lencha",
+    "category": "restaurantes",
+    "benefit": "Cumpleañero come gratis con 3 personas",
+    "benefitType": "gratis",
+    "details": "El video oficial (mayo de 2025) anuncia que el cumpleañero come gratis en su buffet mexicano si va con 3 personas.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "3 acompañantes"
+    ],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "La publicación no precisa día o semana",
+    "minPurchase": null,
+    "howToClaim": "Ve acompañado de 3 personas.",
+    "sources": [
+      "https://www.tiktok.com/@buffetmexicanodonalencha/video/7509682853240671496"
+    ],
+    "confidence": "media",
+    "coverage": "ciudades",
+    "states": [
+      "BCN"
+    ],
+    "cities": [
+      "tijuana"
+    ],
+    "locationNote": "Buffet en Tijuana; dirección en su perfil",
+    "needsId": null,
+    "companions": 3,
+    "validUntil": null
+  },
+  {
+    "slug": "girls-club-mexicali",
+    "brand": "The Girls Club",
+    "category": "belleza",
+    "benefit": "Café gratis (birthday latte) en tu cumpleaños",
+    "benefitType": "gratis",
+    "details": "Beauty spot y coffee bar que consiente a la cumpleañera con un café. La publicación no indica condiciones.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "La publicación no precisa la vigencia",
+    "minPurchase": null,
+    "howToClaim": "Avisa que cumples años.",
+    "sources": [
+      "https://www.tiktok.com/@girlsclubmxli/video/7707412967284903189"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "BCN"
+    ],
+    "cities": [
+      "mexicali"
+    ],
+    "locationNote": "Río Tecate 1701, Independencia",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "mariscos-el-memin",
+    "brand": "Mariscos El Memin",
+    "category": "restaurantes",
+    "benefit": "Platillo o postre de regalo en la semana de tu cumpleaños",
+    "benefitType": "regalo-con-compra",
+    "details": "En tu semana de cumpleaños: con consumo mayor a $2,000 te regalan un platillo seleccionado; si es menor, el postre.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "semana",
+    "windowNote": "Durante la semana de tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Ve a festejar en tu semana de cumpleaños.",
+    "sources": [
+      "https://www.tiktok.com/@elmemin.mariscos/video/7699522336063507764"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "COA",
+      "JAL",
+      "SIN"
+    ],
+    "cities": [
+      "mazatlan",
+      "guadalajara",
+      "puerto-vallarta",
+      "saltillo"
+    ],
+    "locationNote": "Sucursales en Mazatlán, Guadalajara, Vallarta y Saltillo",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "la-mamache-hermosillo",
+    "brand": "La Mamache",
+    "category": "restaurantes",
+    "benefit": "El consumo del cumpleañero es gratis",
+    "benefitType": "gratis",
+    "details": "El video oficial (abril de 2025) dice que el consumo del cumpleañero es gratis presentando credencial o acta de nacimiento. No aclara si hay tope ni acompañantes.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Credencial o acta de nacimiento"
+    ],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "La publicación no precisa día o semana",
+    "minPurchase": null,
+    "howToClaim": "Lleva tu credencial o acta de nacimiento.",
+    "sources": [
+      "https://www.tiktok.com/@lamamachehmo/video/7489884730221972791"
+    ],
+    "confidence": "media",
+    "coverage": "ciudades",
+    "states": [
+      "SON"
+    ],
+    "cities": [
+      "hermosillo"
+    ],
+    "locationNote": "Blvd. Manuel J. Clouthier y Av. de los Labradores, Hermosillo",
+    "needsId": true,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "casa-de-la-glorieta-ensenada",
+    "brand": "Casa de la Glorieta",
+    "category": "restaurantes",
+    "benefit": "Cumpleañero come gratis con 4 personas o más",
+    "benefitType": "gratis",
+    "details": "Para validar la promoción deben ir 4 personas o más. El lugar abre viernes, sábado y domingo.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "4 personas o más"
+    ],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "La fuente no precisa día o semana; abre de viernes a domingo",
+    "minPurchase": null,
+    "howToClaim": "Ve con 4 personas o más.",
+    "sources": [
+      "https://www.tiktok.com/@valeriadingfelder/video/7684502795797466386"
+    ],
+    "confidence": "baja",
+    "coverage": "ciudades",
+    "states": [
+      "BCN"
+    ],
+    "cities": [
+      "ensenada"
+    ],
+    "locationNote": "Blvd. Estancia 321, Valle Dorado",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "norte-burgers-tijuana",
+    "brand": "Norte Burgers",
+    "category": "comida-rapida",
+    "benefit": "Hamburguesa gratis en tu mes de cumpleaños",
+    "benefitType": "gratis",
+    "details": "Durante todo tu mes de cumpleaños eliges la hamburguesa que quieras. Debes ir acompañado y mostrar tu INE.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "INE",
+      "Ir acompañado"
+    ],
+    "registerDaysBefore": null,
+    "window": "mes",
+    "windowNote": "Los 30 días de tu mes de cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Ve acompañado y enseña tu INE.",
+    "sources": [
+      "https://www.tiktok.com/@gueritagabs/video/7620951836484259092"
+    ],
+    "confidence": "baja",
+    "coverage": "ciudades",
+    "states": [
+      "BCN"
+    ],
+    "cities": [
+      "tijuana"
+    ],
+    "locationNote": "Callejón Río Bravo 9690, Marrón",
+    "needsId": true,
+    "companions": 1,
+    "validUntil": null
+  },
+  {
+    "slug": "lirio-cafe-tijuana",
+    "brand": "Lirio Café",
+    "category": "cafe",
+    "benefit": "Bebida de cumpleaños gratis",
+    "benefitType": "gratis",
+    "details": "Una creadora local canjeó una bebida cumpleañera con velita y le dijeron que para el cumpleañero es gratis.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "La fuente no precisa la vigencia",
+    "minPurchase": null,
+    "howToClaim": "Avisa que es tu cumpleaños y pide la bebida cumpleañera.",
+    "sources": [
+      "https://www.tiktok.com/@andiescalantee/video/7691125420309204244"
+    ],
+    "confidence": "baja",
+    "coverage": "ciudades",
+    "states": [
+      "BCN"
+    ],
+    "cities": [
+      "tijuana"
+    ],
+    "locationNote": "Tijuana",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "finitas-mexicali",
+    "brand": "Finitas Pastelería",
+    "category": "postres",
+    "benefit": "Bebida gratis de cumpleaños",
+    "benefitType": "gratis",
+    "details": "Según el video de una clienta, regalan una bebida el día de tu cumpleaños mostrando identificación. El negocio no publica las condiciones.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Identificación"
+    ],
+    "registerDaysBefore": null,
+    "window": "dia",
+    "windowNote": "El día de tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Pregunta en tienda por la bebida de cumpleaños.",
+    "sources": [
+      "https://www.tiktok.com/@alefun15/video/7701487012242820360"
+    ],
+    "confidence": "baja",
+    "coverage": "ciudades",
+    "states": [
+      "BCN"
+    ],
+    "cities": [
+      "mexicali"
+    ],
+    "locationNote": "Mexicali",
+    "needsId": true,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "picnic-brunch-tijuana",
+    "brand": "Picnic Brunch",
+    "category": "cafe",
+    "benefit": "Pastel y bebida gratis para el cumpleañero",
+    "benefitType": "gratis",
+    "details": "Pastel gratis y una bebida a elegir en mesas de mínimo 4 personas, de martes a domingo de 8 am a 1 pm.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Identificación oficial vigente",
+      "Mesa de mínimo 4 personas"
+    ],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "Martes a domingo, 8 am a 1 pm (la nota no precisa día o semana de cumpleaños)",
+    "minPurchase": null,
+    "howToClaim": "Avisa al llegar y muestra identificación.",
+    "sources": [
+      "https://amotijuana.com/restaurante-de-brunch-en-la-cacho-dara-pastel-y-bebida-gratis-a-cumpleaneros/"
+    ],
+    "confidence": "baja",
+    "coverage": "ciudades",
+    "states": [
+      "BCN"
+    ],
+    "cities": [
+      "tijuana"
+    ],
+    "locationNote": "Av. Guanajuato 2825, Madero Sur (La Cacho)",
+    "needsId": true,
+    "companions": 3,
+    "validUntil": null
+  },
+  {
+    "slug": "steak-and-cheese-mexicali",
+    "brand": "Steak & Cheese",
+    "category": "restaurantes",
+    "benefit": "Cumpleañero come gratis en el buffet de desayuno",
+    "benefitType": "gratis",
+    "details": "En el buffet de desayuno los cumpleañeros comen gratis, solo el día del cumpleaños. El buffet es de jueves a domingo de 8 am a 1 pm.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "dia",
+    "windowNote": "El día de tu cumpleaños, jueves a domingo de 8 am a 1 pm",
+    "minPurchase": null,
+    "howToClaim": "Ve el día de tu cumpleaños.",
+    "sources": [
+      "https://www.tiktok.com/@capitalmexicali/video/7483716690065280311"
+    ],
+    "confidence": "baja",
+    "coverage": "ciudades",
+    "states": [
+      "BCN"
+    ],
+    "cities": [
+      "mexicali"
+    ],
+    "locationNote": "Blvd. Lázaro Cárdenas esq. Blvd. Carranza, frente a la Coca-Cola",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "ta-shirloin-coacalco",
+    "brand": "Ta Shirloin",
+    "category": "restaurantes",
+    "benefit": "Cumpleañero come gratis en el buffet",
+    "benefitType": "gratis",
+    "details": "El cumpleañero no paga su buffet al comprar al menos 3 buffets de adulto. No aplica fines de semana ni festivos y no incluye bebidas.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "Entre semana, sin festivos (la página no precisa si es el día o el mes)",
+    "minPurchase": null,
+    "howToClaim": "Presenta tu identificación y avisa al pedir la promoción.",
+    "sources": [
+      "https://tashirloin.com/about-us/"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "MEX"
+    ],
+    "cities": [
+      "ecatepec"
+    ],
+    "locationNote": "Av. José López Portillo 1, Bosques del Valle, Coacalco",
+    "needsId": null,
+    "companions": 3,
+    "validUntil": null
+  },
+  {
+    "slug": "dragonwings-coacalco-ecatepec",
+    "brand": "Dragonwings",
+    "category": "restaurantes",
+    "benefit": "Buffet gratis para el cumpleañero con 4 amigos, o postre gratis",
+    "benefitType": "gratis",
+    "details": "Con 4 amigos el buffet del cumpleañero es gratis (sin bebida); cada persona debe consumir buffet o a la carta y una bebida. También hay postre gratis en tu cumple.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Identificación oficial",
+      "Menores: CURP y credencial con foto"
+    ],
+    "registerDaysBefore": null,
+    "window": "mes",
+    "windowNote": "Todos los días del mes de tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Presenta tu identificación y avisa al pedir la promoción.",
+    "sources": [
+      "https://dragonwings.com.mx/promociones"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "MEX"
+    ],
+    "cities": [
+      "ecatepec"
+    ],
+    "locationNote": "Coacalco: Vía José López Portillo esq. Blvd. Coacalco, Villa de las Flores; Ecatepec: Estación 4 Mexicable, Tablas del Pozo",
+    "needsId": true,
+    "companions": 4,
+    "validUntil": null
+  },
+  {
+    "slug": "la-finca-de-adobe-metepec",
+    "brand": "La Finca de Adobe",
+    "category": "restaurantes",
+    "benefit": "El festejado no paga su buffet con 2 adultos que paguen",
+    "benefitType": "gratis",
+    "details": "El día de tu cumpleaños no pagas tu buffet si tus acompañantes consumen 2 buffets de adulto. Una promoción por consumo, no acumulable.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "INE"
+    ],
+    "registerDaysBefore": null,
+    "window": "dia",
+    "windowNote": "El día de tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Presenta tu identificación y avisa al pedir la promoción.",
+    "sources": [
+      "https://lafincadeadobe.com.mx/desayunos.html",
+      "https://www.tiktok.com/@restaurantefincadeadobe/video/7633490086797020437"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "MEX"
+    ],
+    "cities": [
+      "toluca"
+    ],
+    "locationNote": "Leona Vicario 1330, Metepec",
+    "needsId": true,
+    "companions": 2,
+    "validUntil": null
+  },
+  {
+    "slug": "mascara-y-sazon-zumpango",
+    "brand": "Máscara y Sazón",
+    "category": "restaurantes",
+    "benefit": "Dogo o torta y bebida gratis para el cumpleañero",
+    "benefitType": "gratis",
+    "details": "Eliges un dogo o una torta y tu bebida favorita de la carta va por la casa. Debes ir con al menos 2 personas.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "INE o CURP (menores)",
+      "Ir con al menos 2 personas"
+    ],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "La publicación no precisa día o mes",
+    "minPurchase": null,
+    "howToClaim": "Presenta tu identificación y avisa al pedir la promoción.",
+    "sources": [
+      "https://www.tiktok.com/@mascara_sazon/video/7698078798402702613"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "MEX"
+    ],
+    "cities": [
+      "ecatepec"
+    ],
+    "locationNote": "Calle 5 de Mayo 17, Barrio de San Juan, Zumpango",
+    "needsId": true,
+    "companions": 2,
+    "validUntil": null
+  },
+  {
+    "slug": "hello-wok-interlomas",
+    "brand": "Hello Wok",
+    "category": "restaurantes",
+    "benefit": "Buffet y pastel gratis para el cumpleañero",
+    "benefitType": "gratis",
+    "details": "Con 4 acompañantes tu buffet y pastel van gratis, desde 3 días antes hasta 3 días después de tu cumpleaños.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Identificación"
+    ],
+    "registerDaysBefore": null,
+    "window": "semana",
+    "windowNote": "3 días antes o después de tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Presenta tu identificación y avisa al pedir la promoción.",
+    "sources": [
+      "https://www.tiktok.com/@hellowokinternacional/video/7664032626113596693"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "MEX"
+    ],
+    "cities": [
+      "naucalpan"
+    ],
+    "locationNote": "Paseo Interlomas, Huixquilucan",
+    "needsId": true,
+    "companions": 4,
+    "validUntil": null
+  },
+  {
+    "slug": "kaiten-akiba-cdmx",
+    "brand": "Kaiten Akiba",
+    "category": "restaurantes",
+    "benefit": "Buffet de sushi y postre gratis el día de tu cumpleaños",
+    "benefitType": "gratis",
+    "details": "El mero día de tu cumpleaños te regalan el buffet completo y un postre sorpresa. El video oficial no pide acompañantes.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Identificación oficial",
+      "Solo el día exacto de tu cumpleaños"
+    ],
+    "registerDaysBefore": null,
+    "window": "dia",
+    "windowNote": "El día de tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Reserva al 55 2328 1572 y presenta tu identificación.",
+    "sources": [
+      "https://www.tiktok.com/@kaiten.akiba.mx/video/7718249471032773909"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "CMX"
+    ],
+    "cities": [
+      "cdmx"
+    ],
+    "locationNote": "Forum Buenavista, Insurgentes Norte 259, Cuauhtémoc",
+    "needsId": true,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "coffee-and-jazz-lindavista",
+    "brand": "Coffee and Jazz Lindavista",
+    "category": "restaurantes",
+    "benefit": "Buffet gratis para el festejado con 5 adultos",
+    "benefitType": "gratis",
+    "details": "Sábado o domingo, en desayuno o comida: si llevas 5 adultos, tu buffet es gratis.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "Sábados y domingos (la publicación no precisa día o mes)",
+    "minPurchase": null,
+    "howToClaim": "Reserva al 55 3997 1633.",
+    "sources": [
+      "https://www.tiktok.com/@coffeeandjazzlindavista/video/7619152248907648274"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "CMX"
+    ],
+    "cities": [
+      "cdmx"
+    ],
+    "locationNote": "Calle Pernambuco 762, Lindavista, Gustavo A. Madero",
+    "needsId": null,
+    "companions": 5,
+    "validUntil": null
+  },
+  {
+    "slug": "el-milagro-cafe-san-mateo-atenco",
+    "brand": "El Milagro Café San Mateo",
+    "category": "cafe",
+    "benefit": "Desayuno gratis yendo con 5 adultos",
+    "benefitType": "gratis",
+    "details": "Tu desayuno a la carta va por la casa cuando vas con 5 invitados adultos, de martes a jueves. No hace falta reservar.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "INE o acta de nacimiento (menores)"
+    ],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "Desayunos de martes a jueves",
+    "minPurchase": null,
+    "howToClaim": "Presenta tu identificación y avisa al pedir la promoción.",
+    "sources": [
+      "https://www.tiktok.com/@elmilagrosnmateo/video/7577837975560572167"
+    ],
+    "confidence": "media",
+    "coverage": "ciudades",
+    "states": [
+      "MEX"
+    ],
+    "cities": [
+      "toluca"
+    ],
+    "locationNote": "San Mateo Atenco (zona Toluca-Metepec)",
+    "needsId": true,
+    "companions": 5,
+    "validUntil": null
+  },
+  {
+    "slug": "caballito-playero-nezahualcoyotl",
+    "brand": "Caballito Playero",
+    "category": "restaurantes",
+    "benefit": "Platillo y bebida gratis para el cumpleañero",
+    "benefitType": "gratis",
+    "details": "Te regalan un platillo y una bebida al ir con dos o más personas.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "La publicación no precisa día o mes",
+    "minPurchase": null,
+    "howToClaim": "Presenta tu identificación y avisa al pedir la promoción.",
+    "sources": [
+      "https://www.tiktok.com/@caballitoplayero/video/7533382584546512133"
+    ],
+    "confidence": "media",
+    "coverage": "ciudades",
+    "states": [
+      "MEX"
+    ],
+    "cities": [
+      "nezahualcoyotl"
+    ],
+    "locationNote": "Av. Vicente Villada 465, Benito Juárez",
+    "needsId": null,
+    "companions": 2,
+    "validUntil": null
+  },
+  {
+    "slug": "los-painos-chimalhuacan",
+    "brand": "Los Painos",
+    "category": "restaurantes",
+    "benefit": "Hamburguesa, papas y refresco gratis",
+    "benefitType": "gratis",
+    "details": "El día de tu cumpleaños te regalan una hamburguesa con papas y un refresco si vas con 2 acompañantes.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Ir con 2 acompañantes",
+      "Ir el mero día de tu cumpleaños"
+    ],
+    "registerDaysBefore": null,
+    "window": "dia",
+    "windowNote": "Solo el día de tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Ve el día de tu cumpleaños con 2 acompañantes y lleva algo que compruebe la fecha.",
+    "sources": [
+      "https://www.tiktok.com/@los.painos/video/7613882022682987796"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "MEX"
+    ],
+    "cities": [
+      "nezahualcoyotl"
+    ],
+    "locationNote": "Chimalhuacán",
+    "needsId": null,
+    "companions": 2,
+    "validUntil": null
+  },
+  {
+    "slug": "hacienda-panoaya-amecameca",
+    "brand": "Hacienda Panoaya",
+    "category": "parques",
+    "benefit": "Entrada con Paquete Oro gratis en tu cumpleaños",
+    "benefitType": "gratis",
+    "details": "El parque regala la entrada con Paquete Oro (cuesta $365) al cumpleañero. Según una visitante en diciembre de 2026, vale solo el mero día y con INE o CURP.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "INE o CURP"
+    ],
+    "registerDaysBefore": null,
+    "window": "dia",
+    "windowNote": "El día de tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Presenta INE o CURP en taquilla.",
+    "sources": [
+      "https://haciendapanoaya.com/contact-us/",
+      "https://www.tiktok.com/@fanycherrys/video/7715140008440646933",
+      "https://www.tiktok.com/@fanycherrys/video/7715140008440646933"
+    ],
+    "confidence": "media",
+    "coverage": "ciudades",
+    "states": [
+      "MEX"
+    ],
+    "cities": [
+      "nezahualcoyotl"
+    ],
+    "locationNote": "Hacienda Panoaya, Amecameca",
+    "needsId": true,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "chez-vous-timecafe-cdmx",
+    "brand": "Chez Vous Time Café",
+    "category": "cafe",
+    "benefit": "Cumpleañero no paga yendo con 5 amigos",
+    "benefitType": "gratis",
+    "details": "Festejas con bebidas y snacks ilimitados y no pagas tu cuenta si vas con 5 amigos.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "La publicación no precisa día o mes",
+    "minPurchase": null,
+    "howToClaim": "Confirma la sucursal y el día antes de ir.",
+    "sources": [
+      "https://www.tiktok.com/@chezvoustimecafe/video/7667266806335212821"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "CMX"
+    ],
+    "cities": [
+      "cdmx"
+    ],
+    "locationNote": "Sucursales en Juárez, Del Valle y Coyoacán, entre otras",
+    "needsId": null,
+    "companions": 5,
+    "validUntil": null
+  },
+  {
+    "slug": "taco-game-cdmx",
+    "brand": "Taco Game",
+    "category": "restaurantes",
+    "benefit": "Malteada gratis en el mes de tu cumpleaños",
+    "benefitType": "gratis",
+    "details": "Durante el mes de tu cumpleaños te regalan una malteada mostrando identificación.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Identificación"
+    ],
+    "registerDaysBefore": null,
+    "window": "mes",
+    "windowNote": "Todo tu mes de cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Presenta tu identificación y avisa al pedir la promoción.",
+    "sources": [
+      "https://www.tiktok.com/@tacogameoficial/video/7698940923010403636"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "CMX"
+    ],
+    "cities": [
+      "cdmx"
+    ],
+    "locationNote": "Narvarte y otras sucursales en CDMX",
+    "needsId": true,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "delicioso-buffet-metepec",
+    "brand": "Delicioso Buffet",
+    "category": "restaurantes",
+    "benefit": "50% de descuento en tu buffet",
+    "benefitType": "descuento",
+    "details": "El cumpleañero paga la mitad del buffet: $119 en lugar de $238. La publicación no detalla más condiciones.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "La publicación no precisa día o mes",
+    "minPurchase": null,
+    "howToClaim": "Confirma condiciones antes de ir.",
+    "sources": [
+      "https://www.tiktok.com/@delicioso.buffet/video/7644694030349045009",
+      "https://www.tiktok.com/@delicioso.buffet/video/7710336082411310388"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "MEX"
+    ],
+    "cities": [
+      "toluca"
+    ],
+    "locationNote": "Av. Tecnológico, plaza Portal del Sol, Metepec (también Toluca)",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "marisquero-buffet-la-viga-cdmx",
+    "brand": "Marisquero Buffet La Viga",
+    "category": "restaurantes",
+    "benefit": "Cumpleañero come gratis en el buffet de mariscos",
+    "benefitType": "gratis",
+    "details": "El buffet de mariscos anuncia que el cumpleañero come gratis. La publicación no detalla condiciones; confirma cuántos acompañantes piden.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "Confirma día o mes y acompañantes",
+    "minPurchase": null,
+    "howToClaim": "Confirma condiciones con el restaurante antes de ir.",
+    "sources": [
+      "https://www.tiktok.com/@marisquero.laviga/video/7596501540580461844"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "CMX"
+    ],
+    "cities": [
+      "cdmx"
+    ],
+    "locationNote": "Calz. de la Viga 124, Local 10-A, Lorenzo Boturini, Venustiano Carranza",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "carboncito-express-izcalli",
+    "brand": "Carboncito Express",
+    "category": "restaurantes",
+    "benefit": "Comida gratis por tu cumpleaños",
+    "benefitType": "gratis",
+    "details": "Una reseña local de febrero de 2025 muestra comida gratis para el cumpleañero en este buffet de espadas. No detalla condiciones.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "Confirma condiciones",
+    "minPurchase": null,
+    "howToClaim": "Confirma condiciones antes de ir.",
+    "sources": [
+      "https://www.tiktok.com/@elaperez_/video/7469499157930151223"
+    ],
+    "confidence": "baja",
+    "coverage": "ciudades",
+    "states": [
+      "MEX"
+    ],
+    "cities": [
+      "tlalnepantla"
+    ],
+    "locationNote": "Cuautitlán Izcalli",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "arre-restaurante-iztapalapa",
+    "brand": "Arre Restaurante",
+    "category": "restaurantes",
+    "benefit": "Cumpleañero no paga",
+    "benefitType": "gratis",
+    "details": "El restaurante anuncia que el cumpleañero no paga presentando identificación. Aplican términos y condiciones.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Identificación oficial"
+    ],
+    "registerDaysBefore": null,
+    "window": "mes",
+    "windowNote": "Cumpleañeros del mes",
+    "minPurchase": null,
+    "howToClaim": "Presenta tu identificación y avisa al pedir la promoción.",
+    "sources": [
+      "https://www.tiktok.com/@arre.restaurante/video/7662965662326787335"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "CMX"
+    ],
+    "cities": [
+      "cdmx"
+    ],
+    "locationNote": "Río Nazas 1 esq. Periférico Oriente, Puente Blanco, Iztapalapa",
+    "needsId": true,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "pepes-burgers-chalco-ixtapaluca-amecameca",
+    "brand": "Pepe's Burgers",
+    "category": "comida-rapida",
+    "benefit": "Menú de cumpleaños gratis con 4 amigos",
+    "benefitType": "gratis",
+    "details": "Si vas con 4 o más amigos que consuman, eliges gratis uno de 3 menús cumpleañeros: plato fuerte, papas y bebida. Vale toda la semana en la que cumples años.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Identificación oficial",
+      "Ir con 4 o más amigos que consuman"
+    ],
+    "registerDaysBefore": null,
+    "window": "semana",
+    "windowNote": "Toda la semana de tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Presenta tu identificación y avisa al pedir la promoción.",
+    "sources": [
+      "https://www.tiktok.com/@pepesburgers/video/7695269378945764660"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "MEX"
+    ],
+    "cities": [
+      "nezahualcoyotl"
+    ],
+    "locationNote": "Sucursales en Chalco, Ixtapaluca y Amecameca",
+    "needsId": true,
+    "companions": 4,
+    "validUntil": null
+  },
+  {
+    "slug": "buffet-taco-san-salvador-atenco",
+    "brand": "Buffet Taco",
+    "category": "restaurantes",
+    "benefit": "Cumpleañero no paga el buffet de tacos",
+    "benefitType": "gratis",
+    "details": "El cumpleañero no paga presentando INE y con mínimo 4 adultos que paguen buffet. Aplica el día o la semana de tu cumpleaños.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "INE"
+    ],
+    "registerDaysBefore": null,
+    "window": "semana",
+    "windowNote": "El día o la semana de tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Presenta tu identificación y avisa al pedir la promoción.",
+    "sources": [
+      "https://www.tiktok.com/@buffetaco3/video/7669475651765816594",
+      "https://www.tiktok.com/@buffetaco3/video/7555382742221901063"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "MEX"
+    ],
+    "cities": [
+      "ecatepec"
+    ],
+    "locationNote": "Carretera Lechería-Texcoco, San Francisco Acuexcomac, San Salvador Atenco",
+    "needsId": true,
+    "companions": 4,
+    "validUntil": null
+  },
+  {
+    "slug": "la-malquerida-coacalco",
+    "brand": "La Malquerida",
+    "category": "restaurantes",
+    "benefit": "Pastel, decoración y show de cumpleaños de regalo",
+    "benefitType": "gratis",
+    "details": "Una reseña local dice que al festejar tu cumpleaños te regalan pastel, decoración y show.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "Confirma condiciones",
+    "minPurchase": null,
+    "howToClaim": "Confirma condiciones con el restaurante.",
+    "sources": [
+      "https://www.tiktok.com/@matrikarec1/video/7694525711628979478"
+    ],
+    "confidence": "baja",
+    "coverage": "ciudades",
+    "states": [
+      "MEX"
+    ],
+    "cities": [
+      "ecatepec"
+    ],
+    "locationNote": "Coacalco",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "xtreme-park-cumpleaneros",
+    "brand": "Xtreme Park",
+    "category": "parques",
+    "benefit": "Entrada gratis el primer domingo del mes",
+    "benefitType": "gratis",
+    "details": "El primer domingo de cada mes hacen un «domingo cumpleañero»: el festejado entra gratis, con mañanitas y pastelito individual. En julio de 2026 lo anunciaron para quienes cumplían en julio y agosto; confirma la próxima fecha en sus redes.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Documento oficial con fecha de nacimiento"
+    ],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "El primer domingo de cada mes, según el parque",
+    "minPurchase": null,
+    "howToClaim": "Revisa en sus redes la fecha del domingo cumpleañero y lleva acta de nacimiento o identificación.",
+    "sources": [
+      "https://www.tiktok.com/@xtremepark.mx/video/7657943788089773320",
+      "https://www.tiktok.com/@xtremepark.mx"
+    ],
+    "confidence": "media",
+    "coverage": "ciudades",
+    "states": [
+      "MEX"
+    ],
+    "cities": [
+      "ecatepec",
+      "naucalpan"
+    ],
+    "locationNote": "Coacalco, Interlomas y Nicolás Romero; confirma si tu sucursal participa",
+    "needsId": true,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "marisqueria-del-real-ecatepec",
+    "brand": "Marisquería del Real",
+    "category": "restaurantes",
+    "benefit": "Cumpleañero gratis en el buffet de mariscos",
+    "benefitType": "gratis",
+    "details": "El buffet de mariscos anuncia que el cumpleañero es gratis (marzo de 2025). Una reseña de julio de 2026 indica que piden 6 acompañantes o más.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "Confirma día o mes",
+    "minPurchase": null,
+    "howToClaim": "Reserva al 56 1002 3631 y confirma condiciones.",
+    "sources": [
+      "https://www.tiktok.com/@marisqueria.de.real/video/7480266474930654469",
+      "https://www.tiktok.com/@alexa_arm/video/7666336360373964050"
+    ],
+    "confidence": "media",
+    "coverage": "ciudades",
+    "states": [
+      "MEX"
+    ],
+    "cities": [
+      "ecatepec"
+    ],
+    "locationNote": "San Isidro 55064, Av. Lechería-Texcoco, a dos minutos de la termoeléctrica",
+    "needsId": null,
+    "companions": 6,
+    "validUntil": null
+  },
+  {
+    "slug": "rosalinda-buffet-italiano-cdmx",
+    "brand": "Rosalinda Buffet Italiano",
+    "category": "restaurantes",
+    "benefit": "Comes gratis el día de tu cumpleaños",
+    "benefitType": "gratis",
+    "details": "Una guía de buffets de noviembre de 2025 indica que en tu cumpleaños comes gratis. No dice cuántos acompañantes piden.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "dia",
+    "windowNote": "El día de tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Confirma condiciones antes de ir.",
+    "sources": [
+      "https://foodandpleasure.com/restaurantes-buffet-cdmx/",
+      "https://www.tiktok.com/@soyhali/video/7615047994525699348"
+    ],
+    "confidence": "baja",
+    "coverage": "ciudades",
+    "states": [
+      "CMX"
+    ],
+    "cities": [
+      "cdmx"
+    ],
+    "locationNote": "Galerías Insurgentes (Benito Juárez) y otras sucursales",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "rulfo-hyatt-regency-cdmx",
+    "brand": "Rulfo (Hyatt Regency)",
+    "category": "restaurantes",
+    "benefit": "Cumpleañero no paga el brunch con 4 personas más",
+    "benefitType": "gratis",
+    "details": "Una reseña local de 2026 dice que en el brunch de domingo el cumpleañero no paga si hay 4 personas más en el consumo.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "Brunch de domingo (confirma si es día o mes)",
+    "minPurchase": null,
+    "howToClaim": "Confirma condiciones al reservar.",
+    "sources": [
+      "https://www.tiktok.com/@michelleuribeg/video/7694533324852841734"
+    ],
+    "confidence": "baja",
+    "coverage": "ciudades",
+    "states": [
+      "CMX"
+    ],
+    "cities": [
+      "cdmx"
+    ],
+    "locationNote": "Campos Elíseos 204, Polanco, Miguel Hidalgo",
+    "needsId": null,
+    "companions": 4,
+    "validUntil": null
+  },
+  {
+    "slug": "la-fornata-nezahualcoyotl",
+    "brand": "La Fornata",
+    "category": "cafe",
+    "benefit": "Tu consumo gratis con 5 acompañantes",
+    "benefitType": "gratis",
+    "details": "Una reseña local dice que si cumples años y llegas con 5 acompañantes tu consumo es gratis.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "Confirma día o mes",
+    "minPurchase": null,
+    "howToClaim": "Confirma condiciones antes de ir.",
+    "sources": [
+      "https://www.tiktok.com/@87chapis90/video/7723003555396832533"
+    ],
+    "confidence": "baja",
+    "coverage": "ciudades",
+    "states": [
+      "MEX"
+    ],
+    "cities": [
+      "nezahualcoyotl"
+    ],
+    "locationNote": "Nezahualcóyotl",
+    "needsId": null,
+    "companions": 5,
+    "validUntil": null
+  },
+  {
+    "slug": "ilusion-bowl",
+    "brand": "Ilusion Bowl",
+    "category": "experiencias",
+    "benefit": "El cumpleañero juega boliche gratis en el mes de su cumpleaños",
+    "benefitType": "gratis",
+    "details": "Requiere al menos 3 acompañantes jugando además del cumpleañero. Se usa una sola vez en el mes y solo en tarifa de boliche por juego, no por horas. Aplica en las 4 sucursales, sujeto a disponibilidad de pista y no se combina con otras promociones.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Identificación oficial",
+      "Mínimo 3 acompañantes jugando",
+      "Tarifa por juego, no por horas"
+    ],
+    "registerDaysBefore": null,
+    "window": "mes",
+    "windowNote": "Todo el mes de tu cumpleaños, una sola vez",
+    "minPurchase": null,
+    "howToClaim": "Presenta identificación o acreditación de cumpleaños en la sucursal.",
+    "sources": [
+      "https://ilusionbowl.com/promos",
+      "https://ilusionbowl.com/santa-anita"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "JAL",
+      "NLE"
+    ],
+    "cities": [
+      "zapopan",
+      "guadalajara",
+      "monterrey"
+    ],
+    "locationNote": "Zapopan (Zona Real y Ciudadela), Tlajomulco (Galerías Santa Anita) y San Pedro Garza García (Plaza San Pedro), Tlajomulco de Zúñiga",
+    "needsId": true,
+    "companions": 3,
+    "validUntil": null
+  },
+  {
+    "slug": "la-crepe-parisienne",
+    "brand": "La Crêpe Parisienne",
+    "category": "postres",
+    "benefit": "Crepa gratis de cumpleaños con Club Parisienne",
+    "benefitType": "gratis",
+    "details": "Los miembros del Club Parisienne reciben una crepa gratis por su cumpleaños: de la línea Les Classiques en nivel Bronce, Les Favorites en Plata, y crepa dulce con bebida de 16 oz en Oro. Ojo: se canjea durante el mes siguiente a tu cumpleaños.",
+    "program": "Club Parisienne",
+    "signupUrl": "https://www.lacrepeparisienne.com/club-parisienne",
+    "requirements": [
+      "Registro en Club Parisienne",
+      "Identificación oficial"
+    ],
+    "registerDaysBefore": null,
+    "window": "mes",
+    "windowNote": "Durante el mes siguiente a tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Canjea en la plataforma Club Parisienne y presenta identificación",
+    "sources": [
+      "https://www.lacrepeparisienne.com/terminosycondiciones",
+      "https://www.lacrepeparisienne.com/ubicaciones"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "AGU",
+      "BCN",
+      "CMX",
+      "GUA",
+      "JAL",
+      "MEX",
+      "NLE",
+      "QUE"
+    ],
+    "cities": [
+      "cdmx",
+      "guadalajara",
+      "zapopan",
+      "naucalpan",
+      "toluca",
+      "queretaro",
+      "monterrey",
+      "leon",
+      "tijuana",
+      "aguascalientes"
+    ],
+    "locationNote": "CDMX, Guadalajara, Zapopan, Tlajomulco, Satélite, Metepec, Querétaro, Monterrey, San Pedro, León, Tijuana y Aguascalientes",
+    "needsId": true,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "mandarina-colima",
+    "brand": "Mandarina",
+    "category": "restaurantes",
+    "benefit": "Desayuno gratis para el cumpleañero con 4 acompañantes",
+    "benefitType": "gratis",
+    "details": "Requiere mínimo 4 acompañantes y aplica un cumpleañero por mesa. No se combina con otras promociones ni vale para el Combo Desayuno Mandarina; los ingredientes extra se cobran.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Mínimo 4 acompañantes",
+      "Un cumpleañero por mesa"
+    ],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "Desayunos de 8:00 a 13:30; la publicación no dice si es solo el día",
+    "minPurchase": null,
+    "howToClaim": "Pídelo en la sucursal; teléfono 312 102 6981.",
+    "sources": [
+      "https://www.tiktok.com/@mandarina.colima/video/7714364425267842312"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "COL"
+    ],
+    "cities": [
+      "colima"
+    ],
+    "locationNote": "Ignacio Sandoval 2008, Col. La Cantera, Colima",
+    "needsId": null,
+    "companions": 4,
+    "validUntil": null
+  },
+  {
+    "slug": "playa-grill-uruapan",
+    "brand": "Playa Grill",
+    "category": "restaurantes",
+    "benefit": "Platillo gratis el miércoles de la semana de tu cumpleaños",
+    "benefitType": "gratis",
+    "details": "Invitan un platillo al cumpleañero que va con sus invitados. Solo los miércoles de la semana del cumpleaños. Aplican restricciones.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Identificación oficial",
+      "Ir con invitados",
+      "Solo miércoles"
+    ],
+    "registerDaysBefore": null,
+    "window": "semana",
+    "windowNote": "Miércoles de la semana de tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Presenta identificación oficial; teléfonos (452) 519 43 13 y 452 307 1556.",
+    "sources": [
+      "https://www.tiktok.com/discover/playa-grill-uruapan",
+      "https://www.tiktok.com/@playa.grill/video/7587481385389051143"
+    ],
+    "confidence": "media",
+    "coverage": "ciudades",
+    "states": [
+      "MIC"
+    ],
+    "cities": [
+      "uruapan"
+    ],
+    "locationNote": "Paseo Lázaro Cárdenas 1250-A, Uruapan",
+    "needsId": true,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "el-rey-de-las-crepas-guadalajara",
+    "brand": "El Rey de las Crepas",
+    "category": "restaurantes",
+    "benefit": "Desayuno gratis en tu mes de cumpleaños con 4 acompañantes",
+    "benefitType": "gratis",
+    "details": "Con 4 acompañantes, el desayuno del cumpleañero va por cuenta de la casa. Se canjea un día durante el mes del cumpleaños, consumiendo en sucursal. Aplican restricciones.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Identificación oficial",
+      "4 acompañantes",
+      "Consumo en sucursal"
+    ],
+    "registerDaysBefore": null,
+    "window": "mes",
+    "windowNote": "Un día durante el mes de tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Presenta identificación en la sucursal.",
+    "sources": [
+      "https://www.tiktok.com/@elreydelascrepasgdl/video/7572238962048191762"
+    ],
+    "confidence": "media",
+    "coverage": "ciudades",
+    "states": [
+      "JAL"
+    ],
+    "cities": [
+      "guadalajara"
+    ],
+    "locationNote": "Av. Guadalupe 1404, Chapalita, y Av. Terranova 599, Providencia",
+    "needsId": true,
+    "companions": 4,
+    "validUntil": null
+  },
+  {
+    "slug": "la-planteria-vivero-cafe-tlajomulco",
+    "brand": "La Plantería Vivero Café",
+    "category": "cafe",
+    "benefit": "Mañanitas y una plantita de regalo en tu cumpleaños",
+    "benefitType": "gratis",
+    "details": "Según una reseña de octubre de 2026, al cumpleañero le cantan las mañanitas y le regalan una plantita. No publica condiciones.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "dia",
+    "windowNote": "En tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Avisa que es tu cumpleaños; teléfono 33 1655 0070.",
+    "sources": [
+      "https://www.tiktok.com/@princeali.oficial/video/7698830771141889300"
+    ],
+    "confidence": "baja",
+    "coverage": "ciudades",
+    "states": [
+      "JAL"
+    ],
+    "cities": [
+      "guadalajara"
+    ],
+    "locationNote": "Av. Camino Real a Colima 3024, Hacienda del Oro, San Agustín, Jal., Tlajomulco de Zúñiga",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "fogueira-oaxaca",
+    "brand": "Fogueira Churrasquería",
+    "category": "restaurantes",
+    "benefit": "Cumpleañero come gratis con 5 acompañantes",
+    "benefitType": "gratis",
+    "details": "El cumpleañero come gratis si celebra con 5 acompañantes, una vez durante su mes de cumpleaños. No incluye bebidas ni postres y no aplica con otras promociones.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "mes",
+    "windowNote": "Una vez durante el mes del cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Ir con 5 acompañantes en el mes de tu cumpleaños.",
+    "sources": [
+      "https://fogueira.mx/"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "OAX"
+    ],
+    "cities": [
+      "oaxaca"
+    ],
+    "locationNote": "Calzada Porfirio Díaz 223, Col. Reforma, Oaxaca",
+    "needsId": null,
+    "companions": 5,
+    "validUntil": null
+  },
+  {
+    "slug": "tepeztlan-tepoztlan",
+    "brand": "TePEZtlan",
+    "category": "restaurantes",
+    "benefit": "Cumpleañero come gratis con 5 acompañantes",
+    "benefitType": "gratis",
+    "details": "El cumpleañero come gratis si celebra acompañado de cinco personas más. Incluye un filete de pescado al gusto o camarones al mojo.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "El sitio no dice si es día, semana o mes",
+    "minPurchase": null,
+    "howToClaim": "Reservar al 777 376 4825 e ir con 5 personas más.",
+    "sources": [
+      "https://tepeztlan.com/"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "MOR"
+    ],
+    "cities": [
+      "cuernavaca"
+    ],
+    "locationNote": "Av. Revolución 1910 #49, Col. Santo Domingo (cierra jueves), Tepoztlán",
+    "needsId": null,
+    "companions": 5,
+    "validUntil": null
+  },
+  {
+    "slug": "mariscos-la-zota-yauhquemehcan",
+    "brand": "Mariscos La Zota y Algo Más",
+    "category": "restaurantes",
+    "benefit": "Pastelito gratis y 10% de descuento en el consumo",
+    "benefitType": "descuento",
+    "details": "Si festejas tu cumpleaños con familia o amigos te dan un pastelito gratis para apagar la vela y 10% de descuento en el consumo total.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "La publicación no dice si es día, semana o mes",
+    "minPurchase": null,
+    "howToClaim": "Reservar y avisar que es tu cumpleaños.",
+    "sources": [
+      "https://www.tiktok.com/@mariscoslazotayalgomas/video/7639767585076137236"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "TLA"
+    ],
+    "cities": [
+      "tlaxcala"
+    ],
+    "locationNote": "Prolongación Blvd. La Libertad 2507, Yauhquemehcan (zona Apizaco)",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "por-la-manana-cholula",
+    "brand": "Por La Mañana",
+    "category": "cafe",
+    "benefit": "Hotcakes de dulce de leche de cortesía",
+    "benefitType": "gratis",
+    "details": "En el desayuno cumpleañero la cafetería da de cortesía unos hotcakes de dulce de leche.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "La publicación no dice si es día, semana o mes",
+    "minPurchase": null,
+    "howToClaim": "Ir a desayunar y avisar que es tu cumpleaños.",
+    "sources": [
+      "https://www.tiktok.com/@porlamanana_/video/7705580595249761554"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "PUE"
+    ],
+    "cities": [
+      "puebla"
+    ],
+    "locationNote": "Av. Morelos 201, Centro, San Pedro Cholula",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "masaro-cafe-tehuacan",
+    "brand": "Masaro Café",
+    "category": "cafe",
+    "benefit": "Postre o bebida gratis para el cumpleañero",
+    "benefitType": "gratis",
+    "details": "La cafetería regala un postre o una bebida al cumpleañero.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "La publicación no dice cuándo vale",
+    "minPurchase": null,
+    "howToClaim": "Avisar que es tu cumpleaños.",
+    "sources": [
+      "https://www.tiktok.com/@masarocafemx/video/7706193135767948564"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "PUE"
+    ],
+    "cities": [
+      "tehuacan"
+    ],
+    "locationNote": "Tehuacán, Puebla; dirección en sus redes",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "skyline-trampoline-park-oaxaca",
+    "brand": "Skyline Trampoline Park",
+    "category": "parques",
+    "benefit": "1 hora de salto gratis para el cumpleañero",
+    "benefitType": "gratis",
+    "details": "El cumpleañero gana 1 hora de salto gratis, o el mismo tiempo de salto que adquieran sus acompañantes. Válido de lunes a domingo.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "CURP impresa"
+    ],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "La publicación dice «¿Es tu cumpleaños?»; no precisa si admite otros días",
+    "minPurchase": null,
+    "howToClaim": "Llevar la CURP impresa.",
+    "sources": [
+      "https://www.tiktok.com/@skylineoaxaca/video/7700392817130016007"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "OAX"
+    ],
+    "cities": [
+      "oaxaca"
+    ],
+    "locationNote": "San Sebastián Tutla, zona metropolitana de Oaxaca",
+    "needsId": true,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "buffet-espiritu-santo-pachuca",
+    "brand": "Buffet Espíritu Santo",
+    "category": "restaurantes",
+    "benefit": "Rebanada de pastel gratis",
+    "benefitType": "gratis",
+    "details": "Los cumpleañeros reciben gratis una rebanada de pastel.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "La publicación no dice cuándo vale",
+    "minPurchase": null,
+    "howToClaim": "Reservar al 771 688 6037 y avisar del cumpleaños.",
+    "sources": [
+      "https://www.tiktok.com/@buffetespiritusanto/video/7703369597898067207"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "HID"
+    ],
+    "cities": [
+      "pachuca"
+    ],
+    "locationNote": "Camino Real de la Plata 102-A, Edificio Plétora, Pachuca",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "delfinas-pachuca",
+    "brand": "Delfina's",
+    "category": "restaurantes",
+    "benefit": "Postre de cortesía, decoración y chisperos con reservación",
+    "benefitType": "gratis",
+    "details": "Reservando con anticipación te decoran la mesa sin costo y dan postre de cortesía y chisperos.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "La publicación no dice si es día, semana o mes",
+    "minPurchase": null,
+    "howToClaim": "Reservar con anticipación (771 345 7749).",
+    "sources": [
+      "https://www.tiktok.com/@delfinas.tacosygrill/video/7667759090591927559",
+      "https://www.tiktok.com/@delfinas.tacosygrill/video/7690729939200593160"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "HID"
+    ],
+    "cities": [
+      "pachuca"
+    ],
+    "locationNote": "Calle Urbano Ejidal La Paz 100, Col. Las Águilas, Mineral de la Reforma",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "carvaao-pachuca",
+    "brand": "Carvaao Buffet",
+    "category": "restaurantes",
+    "benefit": "Buffet del cumpleañero gratis al pagar 4 de adulto",
+    "benefitType": "gratis",
+    "details": "Pagando 4 buffets de adulto, el del cumpleañero va por la casa. Solo de lunes a viernes durante la semana de tu cumpleaños, con INE.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "INE"
+    ],
+    "registerDaysBefore": null,
+    "window": "semana",
+    "windowNote": "Lunes a viernes de la semana de tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Ir con 4 adultos que paguen buffet y mostrar INE.",
+    "sources": [
+      "https://www.tiktok.com/@carvaao.pachuca/video/7571173040831171847"
+    ],
+    "confidence": "media",
+    "coverage": "ciudades",
+    "states": [
+      "HID"
+    ],
+    "cities": [
+      "pachuca"
+    ],
+    "locationNote": "Blvd. Luis Donaldo Colosio 1300, Arboledas de Santa Elena",
+    "needsId": true,
+    "companions": 4,
+    "validUntil": null
+  },
+  {
+    "slug": "terraza-catedral-cuernavaca",
+    "brand": "Terraza Catedral",
+    "category": "restaurantes",
+    "benefit": "Cumpleañero come gratis en su semana",
+    "benefitType": "gratis",
+    "details": "De 13:00 a 18:00 el cumpleañero recibe un platillo gratis (pasta, enchiladas verdes o hamburguesa clásica, sin bebida). Requiere mínimo 2 acompañantes que pidan platillos a la carta.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Identificación oficial"
+    ],
+    "registerDaysBefore": null,
+    "window": "semana",
+    "windowNote": "Semana de cumpleaños, 13:00 a 18:00",
+    "minPurchase": null,
+    "howToClaim": "Ir con 2 acompañantes o más y mostrar identificación.",
+    "sources": [
+      "https://www.tiktok.com/@terrazacatedralcuernava1/video/7551155824526134548"
+    ],
+    "confidence": "media",
+    "coverage": "ciudades",
+    "states": [
+      "MOR"
+    ],
+    "cities": [
+      "cuernavaca"
+    ],
+    "locationNote": "Centro de Cuernavaca",
+    "needsId": true,
+    "companions": 2,
+    "validUntil": null
+  },
+  {
+    "slug": "olla-de-barro-cholula",
+    "brand": "Olla de Barro",
+    "category": "restaurantes",
+    "benefit": "Precio especial de $200 en el buffet para cumpleañeros",
+    "benefitType": "descuento",
+    "details": "Su sitio anuncia que los cumpleañeros pagan $200 en el desayuno buffet. Según su TikTok de junio de 2026, abren viernes, sábado y domingo.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "El sitio no precisa la vigencia del cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Avisar que es tu cumpleaños; confirmar al 221 171 6912.",
+    "sources": [
+      "https://olladebarro.com.mx/",
+      "https://www.tiktok.com/@buffet.olladebarro/video/7650142015723834645"
+    ],
+    "confidence": "media",
+    "coverage": "ciudades",
+    "states": [
+      "PUE"
+    ],
+    "cities": [
+      "puebla"
+    ],
+    "locationNote": "3 Poniente 312, San Pedro Cholula",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "casa-cielo-cuernavaca",
+    "brand": "Casa Cielo",
+    "category": "restaurantes",
+    "benefit": "Cheesecake de regalo al cumpleañero",
+    "benefitType": "gratis",
+    "details": "Según una creadora local, regalan un cheesecake al cumpleañero. El restaurante no publica las condiciones.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "La fuente no precisa cuándo vale",
+    "minPurchase": null,
+    "howToClaim": "Confirmar al 777 353 2219 antes de ir.",
+    "sources": [
+      "https://www.tiktok.com/@jackyocampo3/video/7716330154133409031"
+    ],
+    "confidence": "baja",
+    "coverage": "ciudades",
+    "states": [
+      "MOR"
+    ],
+    "cities": [
+      "cuernavaca"
+    ],
+    "locationNote": "Priv. Colima 104, Jacarandas, Cuernavaca",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "sirloin-stockade-norte",
+    "brand": "Sirloin Stockade (Monterrey, Saltillo, Reynosa y Metepec)",
+    "category": "restaurantes",
+    "benefit": "Buffet de cumpleaños gratis al comprar 2 buffets y 3 refrescos",
+    "benefitType": "gratis",
+    "details": "Con el cupón oficial, tu buffet es gratis en la semana de tu cumpleaños (contando de lunes) al comprar 2 buffets y 3 refrescos refill. No se combina con otras promociones. Vigente hasta el 31 de enero de 2027.",
+    "program": null,
+    "signupUrl": "https://promociones.sirloinstockade.mx/refran/cupon/cupon-cumpleanos",
+    "requirements": [
+      "Cupón en línea",
+      "Identificación oficial (INE, CURP o acta de nacimiento)",
+      "Compra de 2 buffets y 3 refrescos refill"
+    ],
+    "registerDaysBefore": null,
+    "window": "semana",
+    "windowNote": "Semana de tu cumpleaños, contando de lunes",
+    "minPurchase": null,
+    "howToClaim": "Desbloquea el cupón en línea (pide correo y nombre) y preséntalo con tu identificación.",
+    "sources": [
+      "https://promociones.sirloinstockade.mx/refran/cupon/cupon-cumpleanos"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "COA",
+      "MEX",
+      "NLE",
+      "TAM"
+    ],
+    "cities": [
+      "monterrey",
+      "saltillo",
+      "reynosa",
+      "toluca"
+    ],
+    "locationNote": "Santa Catarina, Anáhuac, Linda Vista, Sendero y Galerías Monterrey (NL), Galerías Saltillo, Reynosa y Galerías Metepec",
+    "needsId": true,
+    "companions": 2,
+    "validUntil": "2027-01-31"
+  },
+  {
+    "slug": "360-grill-bar-tampico",
+    "brand": "360 Grill & Bar",
+    "category": "restaurantes",
+    "benefit": "Rebanada de pastel de cortesía y mañanitas en tu mes",
+    "benefitType": "gratis",
+    "details": "En tu mes de cumpleaños te dan una rebanada de pastel de cortesía y mañanitas (publicación oficial de abril de 2026). Aplican condiciones que no detalla.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "mes",
+    "windowNote": "Tu mes de cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Avisa que es tu cumpleaños.",
+    "sources": [
+      "https://www.tiktok.com/@360grillandbar/video/7629371135892802824"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "TAM"
+    ],
+    "cities": [
+      "tampico"
+    ],
+    "locationNote": "Av. Hidalgo 4713, Lomas de Rosales, y Blvd. Fidel Velázquez 206, Anáhuac, Tampico",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "paradero-saltillo",
+    "brand": "Paradero",
+    "category": "restaurantes",
+    "benefit": "Galletas de Don Panadero de regalo en tu mes",
+    "benefitType": "gratis",
+    "details": "En este buffet de carne asada, el cumpleañero del mes recibe de regalo unas galletas de Don Panadero al ir a comer.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "mes",
+    "windowNote": "Tu mes de cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Come en el restaurante en tu mes y avisa que cumples años.",
+    "sources": [
+      "https://www.tiktok.com/@paradero.slw/video/7715344798844030226"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "COA"
+    ],
+    "cities": [
+      "saltillo"
+    ],
+    "locationNote": "Blvd. Venustiano Carranza 8100, Saltillo",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "totem-saltillo",
+    "brand": "Tótem",
+    "category": "restaurantes",
+    "benefit": "Cumpleañero come gratis con 6 acompañantes; con menos, postre gratis",
+    "benefitType": "gratis",
+    "details": "Con 6 personas de compañía el cumpleañero come gratis y hay show; con menos de 6, postre gratis y show. Se reserva por teléfono o WhatsApp.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Reservación"
+    ],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "La publicación no indica ventana",
+    "minPurchase": null,
+    "howToClaim": "Reserva tu cumpleaños al 844 502 31 08.",
+    "sources": [
+      "https://www.tiktok.com/@totem.norte.slw/video/7716687419709345045"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "COA"
+    ],
+    "cities": [
+      "saltillo"
+    ],
+    "locationNote": "Blvd. Musa de León 793, frente a UANE, Saltillo",
+    "needsId": null,
+    "companions": 6,
+    "validUntil": null
+  },
+  {
+    "slug": "boneless-y-algo-mas-saltillo",
+    "brand": "Boneless y Algo Más",
+    "category": "restaurantes",
+    "benefit": "Platillo gratis para el cumpleañero con 5 invitados",
+    "benefitType": "gratis",
+    "details": "El festejado elige un sushi clásico, una orden de alitas chicas o un doble de boneless si va con mínimo 5 invitados que consuman. Aplican restricciones.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "La publicación no indica ventana",
+    "minPurchase": null,
+    "howToClaim": "Reserva o manda mensaje al negocio.",
+    "sources": [
+      "https://www.tiktok.com/@bonelessyalgomas/video/7687741008540405012",
+      "https://web.didiglobal.com/mx/food/saltillo-coa/boneless-y-algo-mas/5764612408581292932/"
+    ],
+    "confidence": "media",
+    "coverage": "ciudades",
+    "states": [
+      "COA"
+    ],
+    "cities": [
+      "saltillo"
+    ],
+    "locationNote": "Saltillo; confirma la dirección con el negocio",
+    "needsId": null,
+    "companions": 5,
+    "validUntil": null
+  },
+  {
+    "slug": "el-tiago-apodaca",
+    "brand": "El Tiago",
+    "category": "restaurantes",
+    "benefit": "El cumpleañero no paga su buffet",
+    "benefitType": "gratis",
+    "details": "La sucursal Apodaca publicó en septiembre de 2026 «cumpleañero no paga». No dice cuántos acompañantes piden ni qué días.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "La publicación no indica ventana",
+    "minPurchase": null,
+    "howToClaim": "Pregunta las condiciones en la sucursal.",
+    "sources": [
+      "https://www.tiktok.com/@eltiagosucapodaca/video/7688180790638808341"
+    ],
+    "confidence": "media",
+    "coverage": "ciudades",
+    "states": [
+      "NLE"
+    ],
+    "cities": [
+      "monterrey"
+    ],
+    "locationNote": "Apodaca, Nuevo León",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "denilos-coffee-nuevo-laredo",
+    "brand": "Denilos Coffee",
+    "category": "cafe",
+    "benefit": "Iced coffee o refresher gratis el día de tu cumpleaños",
+    "benefitType": "gratis",
+    "details": "Solo el día de tu cumpleaños, mostrando una identificación con fecha de nacimiento. Vale únicamente en la sucursal de Reynosa 2011. Lo cuenta un creador local, no la cuenta del café.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Identificación con fecha de nacimiento"
+    ],
+    "registerDaysBefore": null,
+    "window": "dia",
+    "windowNote": "Solo el día de tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Muestra tu identificación en el local el día de tu cumpleaños.",
+    "sources": [
+      "https://www.tiktok.com/@carlosescobedoj/video/7676771788159847701",
+      "https://www.instagram.com/deniloscoffee/"
+    ],
+    "confidence": "media",
+    "coverage": "ciudades",
+    "states": [
+      "TAM"
+    ],
+    "cities": [
+      "nuevo-laredo"
+    ],
+    "locationNote": "Reynosa 2011 esq. con Perú, Nuevo Laredo",
+    "needsId": true,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "bakings-torreon",
+    "brand": "Bakings",
+    "category": "postres",
+    "benefit": "Rebanada de pastel gratis en la semana de tu cumpleaños",
+    "benefitType": "regalo-con-compra",
+    "details": "Una rebanada de pastel en la semana de tu cumpleaños con consumo mínimo de $200 por mesa, solo en tienda y con identificación oficial.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Identificación oficial",
+      "Consumo mínimo de $200 por mesa"
+    ],
+    "registerDaysBefore": null,
+    "window": "semana",
+    "windowNote": "La semana de tu cumpleaños",
+    "minPurchase": 200,
+    "howToClaim": "Pídela en la sucursal mostrando tu identificación.",
+    "sources": [
+      "https://bakings.com.mx/"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "COA"
+    ],
+    "cities": [
+      "torreon"
+    ],
+    "locationNote": "Plaza Real, Blvd. Independencia 3545 Ote., frente al Parque España, Torreón",
+    "needsId": true,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "nectarworks-monterrey",
+    "brand": "Nectarworks",
+    "category": "restaurantes",
+    "benefit": "Postre gratis en el mes de tu cumpleaños (con la app)",
+    "benefitType": "gratis",
+    "details": "El programa de lealtad de su app incluye postre gratis en tu mes. La app y las promociones no aplican en Aeropuerto de Monterrey, Plaza Almanara (Torreón) ni Summit (Chihuahua).",
+    "program": "Programa de lealtad Nectarworks (app)",
+    "signupUrl": "https://nectarworks.mx/",
+    "requirements": [
+      "Registro en la app"
+    ],
+    "registerDaysBefore": null,
+    "window": "mes",
+    "windowNote": "Tu mes de cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Regístrate gratis en la app de Nectarworks y canjéalo en una sucursal participante.",
+    "sources": [
+      "https://nectarworks.mx/"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "NLE"
+    ],
+    "cities": [
+      "monterrey"
+    ],
+    "locationNote": "San Pedro Garza García (5), Monterrey (3) y Paseo Almenares en San Nicolás",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "yuupi-family-park-reynosa",
+    "brand": "Yuupi Family Park",
+    "category": "experiencias",
+    "benefit": "Pastel de regalo y mañanitas si vas en tu cumpleaños",
+    "benefitType": "gratis",
+    "details": "Publicación del parque de abril de 2026: si cumples años y vas, te cantan las mañanitas y te regalan pastel.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "La publicación no indica ventana",
+    "minPurchase": null,
+    "howToClaim": "Avisa en el parque que es tu cumpleaños.",
+    "sources": [
+      "https://www.tiktok.com/@yuupifamilypark/video/7631262527720033556",
+      "https://www.instagram.com/yuupifamilypark/"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "TAM"
+    ],
+    "cities": [
+      "reynosa"
+    ],
+    "locationNote": "Col. Rodríguez, calle del taco frente a la primaria Benito Juárez, Reynosa",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "las-aliadas-monterrey",
+    "brand": "Las Aliadas",
+    "category": "restaurantes",
+    "benefit": "Comes gratis en tu cumpleaños si vas con 5 amigos",
+    "benefitType": "gratis",
+    "details": "Según la ficha de Residente (guía local), si vas en tu cumpleaños con 5 amigos comes gratis. No hay confirmación en la página de la cadena; pregunta en la sucursal.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "En tu cumpleaños (la fuente no precisa la ventana)",
+    "minPurchase": null,
+    "howToClaim": "Pregunta en la sucursal antes de ir.",
+    "sources": [
+      "https://residente.mx/restaurantes/las-aliadas"
+    ],
+    "confidence": "baja",
+    "coverage": "ciudades",
+    "states": [
+      "NLE"
+    ],
+    "cities": [
+      "monterrey"
+    ],
+    "locationNote": "9 sucursales en Nuevo León (Monterrey, Apodaca, Escobedo, Guadalupe, entre otras)",
+    "needsId": null,
+    "companions": 5,
+    "validUntil": null
+  },
+  {
+    "slug": "jaipen-guadalupe",
+    "brand": "Jaipen",
+    "category": "restaurantes",
+    "benefit": "Buffet de cumpleaños gratis de lunes a jueves",
+    "benefitType": "gratis",
+    "details": "Según Residente, en la semana de tu cumpleaños, de lunes a jueves, con identificación oficial y mínimo 3 invitados. No incluye bebida.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Identificación oficial",
+      "Mínimo 3 invitados"
+    ],
+    "registerDaysBefore": null,
+    "window": "semana",
+    "windowNote": "La semana de tu cumpleaños, de lunes a jueves",
+    "minPurchase": null,
+    "howToClaim": "Muestra tu identificación; confirma antes por redes.",
+    "sources": [
+      "https://residente.mx/restaurantes/jaipen"
+    ],
+    "confidence": "baja",
+    "coverage": "ciudades",
+    "states": [
+      "NLE"
+    ],
+    "cities": [
+      "monterrey"
+    ],
+    "locationNote": "Plaza El Encino, Guadalupe (la marca anuncia otra sede en Garza Sada)",
+    "needsId": true,
+    "companions": 3,
+    "validUntil": null
+  },
+  {
+    "slug": "sierra-madre-brewing-monterrey",
+    "brand": "Sierra Madre Brewing Co.",
+    "category": "bares",
+    "benefit": "Pizza y 2 jarras de cerveza en la semana de tu cumpleaños",
+    "benefitType": "regalo-con-compra",
+    "details": "Según Residente, en la semana de tu cumpleaños regalan una pizza y dos jarras de cerveza. La ficha no dice si hay consumo mínimo (reseñas antiguas mencionan $500).",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "semana",
+    "windowNote": "La semana de tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Pídelo en la sucursal y pregunta si hay consumo mínimo.",
+    "sources": [
+      "https://residente.mx/restaurantes/sierra-madre"
+    ],
+    "confidence": "baja",
+    "coverage": "ciudades",
+    "states": [
+      "NLE"
+    ],
+    "cities": [
+      "monterrey"
+    ],
+    "locationNote": "7 sucursales (Monterrey, Apodaca, Escobedo, Guadalupe, San Pedro)",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "zagar-comedy-bar-monterrey",
+    "brand": "Zagar Comedy Bar",
+    "category": "bares",
+    "benefit": "Cumpleañero sin cover; con 6 amigos, shots y 5 cervezas gratis",
+    "benefitType": "gratis",
+    "details": "Según Residente, el festejado no paga cover y, si va con 6 amigos, recibe un pastel de shots y una cubeta de cinco cervezas.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "La fuente no precisa la ventana",
+    "minPurchase": null,
+    "howToClaim": "Reserva y menciona tu cumpleaños.",
+    "sources": [
+      "https://residente.mx/restaurantes/zagar-comedy-bar"
+    ],
+    "confidence": "baja",
+    "coverage": "ciudades",
+    "states": [
+      "NLE"
+    ],
+    "cities": [
+      "monterrey"
+    ],
+    "locationNote": "Monterrey, Guadalupe y San Nicolás",
+    "needsId": null,
+    "companions": 6,
+    "validUntil": null
+  },
+  {
+    "slug": "mi-pueblito-buffet-leon",
+    "brand": "Mi Pueblito Buffet Mexicano",
+    "category": "restaurantes",
+    "benefit": "Cumpleañero come gratis con 3 acompañantes",
+    "benefitType": "gratis",
+    "details": "El día de tu cumpleaños comes gratis en el buffet si vas con 3 acompañantes y muestras tu INE.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "INE",
+      "Ir con 3 acompañantes"
+    ],
+    "registerDaysBefore": null,
+    "window": "dia",
+    "windowNote": "Solo el día de tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Ve el día de tu cumpleaños con 3 acompañantes y tu INE.",
+    "sources": [
+      "https://www.tiktok.com/@mi.pueblito.buffe/video/7699160314012601652",
+      "https://www.tiktok.com/@mi.pueblito.buffe/video/7714065405450472711"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "GUA"
+    ],
+    "cities": [
+      "leon"
+    ],
+    "locationNote": "Paseo de los Insurgentes 2210, Lomas del Sol, León; confirma la sucursal antes de ir",
+    "needsId": true,
+    "companions": 3,
+    "validUntil": null
+  },
+  {
+    "slug": "helaya-celaya",
+    "brand": "Helaya",
+    "category": "postres",
+    "benefit": "Cuarto helado gratis para el cumpleañero al comprar 3",
+    "benefitType": "regalo-con-compra",
+    "details": "Al comprar 3 helados de $85 cada uno, el cuarto es gratis para el cumpleañero. Vale en la semana de tu cumpleaños, pero se canjea de lunes a jueves; no se combina con otras promos ni con precios de mayoreo.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Identificación que compruebe tu cumpleaños"
+    ],
+    "registerDaysBefore": null,
+    "window": "semana",
+    "windowNote": "Semana de tu cumpleaños; canje de lunes a jueves",
+    "minPurchase": 255,
+    "howToClaim": "Compra 3 helados y muestra tu identificación",
+    "sources": [
+      "https://www.tiktok.com/@helayaa_/video/7714444876380769557"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "GUA"
+    ],
+    "cities": [
+      "celaya"
+    ],
+    "locationNote": "Guadalupe 254A, col. Alameda, Celaya",
+    "needsId": true,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "puerto-la-pena-guanajuato",
+    "brand": "Puerto la Peña",
+    "category": "restaurantes",
+    "benefit": "Platillo y pastel gratis con 4 invitados",
+    "benefitType": "gratis",
+    "details": "En tu mes de cumpleaños, si vas con 4 invitados, tu platillo y tu pastel van por cuenta de la casa, y puedes repetir las veces que quieras. Aplican términos y condiciones.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Ir con 4 invitados"
+    ],
+    "registerDaysBefore": null,
+    "window": "mes",
+    "windowNote": "Cualquier día de tu mes de cumpleaños, las veces que quieras",
+    "minPurchase": null,
+    "howToClaim": "Ve con 4 invitados y avisa que cumples años; pregunta condiciones al 473 144 5303.",
+    "sources": [
+      "https://www.tiktok.com/@puertolapena/video/7652459551945526536"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "GUA"
+    ],
+    "cities": [
+      "guanajuato"
+    ],
+    "locationNote": "Alameda 56, Zona Centro, Guanajuato",
+    "needsId": null,
+    "companions": 4,
+    "validUntil": null
+  },
+  {
+    "slug": "buffet-fernandos-celaya",
+    "brand": "Fernandos Buffet",
+    "category": "restaurantes",
+    "benefit": "Cumpleañero come gratis con 5 acompañantes, más pastel",
+    "benefitType": "gratis",
+    "details": "El día de tu cumpleaños el festejo y el pastel son de regalo; si vas con 5 acompañantes, tu buffet es gratis.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "INE, CURP o acta de nacimiento"
+    ],
+    "registerDaysBefore": null,
+    "window": "dia",
+    "windowNote": "Solo el día de tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Ve el mero día con identificación; para el buffet gratis lleva 5 acompañantes",
+    "sources": [
+      "https://www.tiktok.com/@buffetfernandos/video/7715604443835665682"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "GUA"
+    ],
+    "cities": [
+      "celaya"
+    ],
+    "locationNote": "Celaya; dirección en sus redes",
+    "needsId": true,
+    "companions": 5,
+    "validUntil": null
+  },
+  {
+    "slug": "terraza-bar-inn-san-luis-potosi",
+    "brand": "Terraza Bar Inn",
+    "category": "bares",
+    "benefit": "El consumo del cumpleañero va por cuenta de la casa",
+    "benefitType": "gratis",
+    "details": "Reserva tu mesa con amigos o familia y el consumo del cumpleañero corre por cuenta de la casa. La publicación dice que aplican restricciones, sin detallarlas.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "La publicación no precisa el día; aplican restricciones",
+    "minPurchase": null,
+    "howToClaim": "Escríbeles y reserva tu mesa",
+    "sources": [
+      "https://www.tiktok.com/@terrazabarinn/video/7604896685537496338"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "SLP"
+    ],
+    "cities": [
+      "san-luis-potosi"
+    ],
+    "locationNote": "Av. Benito Juárez #130, Prados, Glorieta (junto al hotel One), San Luis Potosí",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "lulu-burgers-leon-irapuato",
+    "brand": "Lulú Burgers",
+    "category": "comida-rapida",
+    "benefit": "Playera o pastelito de regalo con 3 amigos",
+    "benefitType": "gratis",
+    "details": "Si vas con 3 amigos te regalan una playera o un pastelito. La publicación es de abril de 2025.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "La publicación no precisa el día",
+    "minPurchase": null,
+    "howToClaim": "Ve con 3 amigos y avisa que cumples años",
+    "sources": [
+      "https://www.tiktok.com/@luluburgers/video/7489122723659042103"
+    ],
+    "confidence": "media",
+    "coverage": "ciudades",
+    "states": [
+      "GUA"
+    ],
+    "cities": [
+      "leon",
+      "irapuato"
+    ],
+    "locationNote": "León (Plaza Skina y Altacia) e Irapuato (Plaza Murano y Cibeles)",
+    "needsId": null,
+    "companions": 3,
+    "validUntil": null
+  },
+  {
+    "slug": "xama-aguascalientes",
+    "brand": "Xamá",
+    "category": "restaurantes",
+    "benefit": "Paquete de desayuno gratis al ir con 3 personas",
+    "benefitType": "gratis",
+    "details": "Ven acompañado de 3 personas y el cumpleañero recibe un paquete de desayuno gratis. Lo dice el video oficial de octubre de 2026.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "El video no precisa el día",
+    "minPurchase": null,
+    "howToClaim": "Ve a desayunar con 3 personas y avisa que cumples años",
+    "sources": [
+      "https://www.tiktok.com/@xamarestaurantemx/video/7694010161832168712"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "AGU"
+    ],
+    "cities": [
+      "aguascalientes"
+    ],
+    "locationNote": "Centro de Aguascalientes",
+    "needsId": null,
+    "companions": 3,
+    "validUntil": null
+  },
+  {
+    "slug": "ipanema-pizzeria-queretaro",
+    "brand": "Ipanema Pizzería",
+    "category": "restaurantes",
+    "benefit": "Cumpleañero come gratis en la semana de su cumpleaños",
+    "benefitType": "gratis",
+    "details": "El cumpleañero come gratis si va con al menos una persona que consuma buffet. Vale en la semana de tu cumpleaños, de lunes a domingo.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "semana",
+    "windowNote": "Semana de tu cumpleaños, de lunes a domingo",
+    "minPurchase": null,
+    "howToClaim": "Ve con al menos una persona que consuma buffet",
+    "sources": [
+      "https://www.tiktok.com/@ipanemaqro/video/7654329851830324498"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "QUE"
+    ],
+    "cities": [
+      "queretaro"
+    ],
+    "locationNote": "Calle Benito Juárez Nte. 115, Centro, Querétaro",
+    "needsId": null,
+    "companions": 1,
+    "validUntil": null
+  },
+  {
+    "slug": "la-herencia-merida",
+    "brand": "La Herencia Restaurante Buffet",
+    "category": "restaurantes",
+    "benefit": "Buffet de desayuno gratis para el cumpleañero",
+    "benefitType": "gratis",
+    "details": "El festejado come gratis al ir acompañado de 4 personas más. El buffet cuesta $190 por adulto y $140 por niño de 3 a 8 años; se sirve de miércoles a lunes de 8:00 a 12:00.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "La publicación no precisa la ventana; desayuno de miércoles a lunes, 8:00 a 12:00",
+    "minPurchase": null,
+    "howToClaim": "Ve con 4 acompañantes; reservaciones al 999 367 0680",
+    "sources": [
+      "https://www.tiktok.com/@buffet.la.herencia/video/7717324405134675207"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "YUC"
+    ],
+    "cities": [
+      "merida"
+    ],
+    "locationNote": "Calle 99 entre 50 y 52, Col. Dolores Otero, Mérida",
+    "needsId": null,
+    "companions": 4,
+    "validUntil": null
+  },
+  {
+    "slug": "el-espacio-tuxtla",
+    "brand": "El Espacio Centro Gastronómico",
+    "category": "restaurantes",
+    "benefit": "Desayuno gratis para el cumpleañero",
+    "benefitType": "gratis",
+    "details": "El cumpleañero desayuna gratis al ir acompañado de 4 personas o más. Aplica con el precio regular del día, no es acumulable y vale todos los días excepto miércoles (los lunes cierran).",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "Desayuno; todos los días excepto miércoles, lunes cerrado",
+    "minPurchase": null,
+    "howToClaim": "Ve a desayunar con 4 personas o más",
+    "sources": [
+      "https://www.tiktok.com/@elespacio_buffet/video/7689227971483290881"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "CHP"
+    ],
+    "cities": [
+      "tuxtla-gutierrez"
+    ],
+    "locationNote": "Tuxtla Gutiérrez",
+    "needsId": null,
+    "companions": 4,
+    "validUntil": null
+  },
+  {
+    "slug": "el-eden-villahermosa",
+    "brand": "El Edén Restaurante",
+    "category": "restaurantes",
+    "benefit": "Buffet gratis con 8 acompañantes, o descuento igual a tu edad",
+    "benefitType": "gratis",
+    "details": "Todo el mes de tu cumpleaños eliges: descuento en tu buffet igual a los años que cumples, o buffet gratis si vas con 8 adultos. No aplica con otras promociones.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Identificación oficial"
+    ],
+    "registerDaysBefore": null,
+    "window": "mes",
+    "windowNote": "Todo el mes de tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Presenta tu identificación; reservaciones al 993 153 7861",
+    "sources": [
+      "https://www.tiktok.com/@el_eden_restaurantevhsa/video/7692189674953035016"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "TAB"
+    ],
+    "cities": [
+      "villahermosa"
+    ],
+    "locationNote": "Av. Paseo de la Choca 126, Tabasco 2000",
+    "needsId": true,
+    "companions": 8,
+    "validUntil": null
+  },
+  {
+    "slug": "maica-villahermosa",
+    "brand": "MAICA Gastronomía Tradicional",
+    "category": "restaurantes",
+    "benefit": "Tu edad es tu porcentaje de descuento",
+    "benefitType": "descuento",
+    "details": "Durante el mes de tu cumpleaños, tu edad se convierte en tu porcentaje de descuento. La publicación no detalla más condiciones.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "mes",
+    "windowNote": "Durante el mes de tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Reserva y pregunta por la promo al 993 375 9255",
+    "sources": [
+      "https://www.tiktok.com/@maicarestaurante/video/7711401231264075029"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "TAB"
+    ],
+    "cities": [
+      "villahermosa"
+    ],
+    "locationNote": "Plaza Hahras, Villahermosa",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "brasileiros-mar-y-tierra-cancun",
+    "brand": "Brasileiros Mar & Tierra",
+    "category": "restaurantes",
+    "benefit": "El cumpleañero come gratis con 3 acompañantes",
+    "benefitType": "gratis",
+    "details": "El cumpleañero come gratis acompañado de 3 o más personas. No aplica con otras promociones; el buffet de lunes a jueves cuesta $350.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "No especificado en la publicación",
+    "minPurchase": null,
+    "howToClaim": "Ve con 3 personas o más",
+    "sources": [
+      "https://www.tiktok.com/@brasileirosmarytierra/video/7693669658049678593"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "ROO"
+    ],
+    "cities": [
+      "cancun"
+    ],
+    "locationNote": "Cancún",
+    "needsId": null,
+    "companions": 3,
+    "validUntil": null
+  },
+  {
+    "slug": "cielo-y-tierra-cancun",
+    "brand": "Cielo y Tierra",
+    "category": "restaurantes",
+    "benefit": "Plato, bebida y pastel gratis en tu mes",
+    "benefitType": "gratis",
+    "details": "Todo el mes de tu cumpleaños recibes 1 plato fuerte, bebida y rebanada de pastel yendo con 3 o más personas. Válido de lunes a viernes desde las 13:00; la marca la anuncia como promoción por tiempo limitado.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Identificación oficial física"
+    ],
+    "registerDaysBefore": null,
+    "window": "mes",
+    "windowNote": "Todo el mes; lunes a viernes desde las 13:00",
+    "minPurchase": null,
+    "howToClaim": "Presenta tu identificación",
+    "sources": [
+      "https://www.tiktok.com/@cieloytierra.mx/video/7607499940369304850",
+      "https://www.tiktok.com/@cieloytierra.mx/video/7693595901117451538"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "ROO"
+    ],
+    "cities": [
+      "cancun"
+    ],
+    "locationNote": "Sucursal Palapa, Av. Las Torres, Cancún",
+    "needsId": true,
+    "companions": 3,
+    "validUntil": null
+  },
+  {
+    "slug": "chang-long-buffet-cancun",
+    "brand": "Chang Long Buffet",
+    "category": "restaurantes",
+    "benefit": "Buffet gratis y frappé en tu cumpleaños",
+    "benefitType": "gratis",
+    "details": "La entrada al buffet es gratis para el cumpleañero y además elige un frappé. Piden identificación oficial; no publican más condiciones.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Identificación oficial"
+    ],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "No especificado en la publicación",
+    "minPurchase": null,
+    "howToClaim": "Presenta tu identificación oficial al llegar.",
+    "sources": [
+      "https://www.tiktok.com/@chanlong1211/video/7639058320623521044",
+      "https://www.tiktok.com/@chanlong1211/video/7680012954040929557"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "ROO"
+    ],
+    "cities": [
+      "cancun"
+    ],
+    "locationNote": "Paseo del Ébano 54, SM 248, Cancún",
+    "needsId": true,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "buenas-alitas-villahermosa",
+    "brand": "Buenas Alitas",
+    "category": "restaurantes",
+    "benefit": "Alitas o boneless gratis los lunes de tu mes",
+    "benefitType": "gratis",
+    "details": "Los lunes de tu mes de cumpleaños te regalan alitas o boneless en la sucursal Zona Luz (publicación de agosto de 2025).",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "mes",
+    "windowNote": "Los lunes de tu mes de cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Ve un lunes de tu mes",
+    "sources": [
+      "https://www.tiktok.com/@buenas.alitas/video/7534809363656051975"
+    ],
+    "confidence": "media",
+    "coverage": "ciudades",
+    "states": [
+      "TAB"
+    ],
+    "cities": [
+      "villahermosa"
+    ],
+    "locationNote": "Sucursal Zona Luz, Villahermosa",
+    "needsId": null,
+    "companions": null,
+    "validUntil": null
+  },
+  {
+    "slug": "la-o-cancun",
+    "brand": "La O Cancún",
+    "category": "restaurantes",
+    "benefit": "Comes gratis en tu cumpleaños con 3 personas",
+    "benefitType": "gratis",
+    "details": "Según una reseña en TikTok de abril de 2026, el cumpleañero come gratis si va con 3 personas. El negocio está en Calle Catoche, entre Av. Tulum y Av. Bonampak.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [],
+    "registerDaysBefore": null,
+    "window": "otro",
+    "windowNote": "No especificado en la publicación",
+    "minPurchase": null,
+    "howToClaim": "Confirma antes de ir",
+    "sources": [
+      "https://www.tiktok.com/@charitystackk/video/7632684843284942088"
+    ],
+    "confidence": "baja",
+    "coverage": "ciudades",
+    "states": [
+      "ROO"
+    ],
+    "cities": [
+      "cancun"
+    ],
+    "locationNote": "Calle Catoche entre Av. Tulum y Av. Bonampak",
+    "needsId": null,
+    "companions": 3,
+    "validUntil": null
+  },
+  {
+    "slug": "las-alitas-veracruz",
+    "brand": "Las Alitas Veracruz",
+    "category": "restaurantes",
+    "benefit": "El cumpleañero come gratis",
+    "benefitType": "gratis",
+    "details": "Según una reseña de marzo de 2025, el cumpleañero del mes come gratis si va con 3 personas o más. La marca no lo tiene publicado para Veracruz.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Ir con 3 personas o más"
+    ],
+    "registerDaysBefore": null,
+    "window": "mes",
+    "windowNote": "Tu mes de cumpleaños, según la reseña",
+    "minPurchase": null,
+    "howToClaim": "Confirma condiciones antes de ir",
+    "sources": [
+      "https://www.tiktok.com/@laruta.delprofe/video/7477980923758251265"
+    ],
+    "confidence": "baja",
+    "coverage": "ciudades",
+    "states": [
+      "VER"
+    ],
+    "cities": [
+      "veracruz"
+    ],
+    "locationNote": "Plaza Las Américas y Costa de Oro (Veracruz y Boca del Río)",
+    "needsId": null,
+    "companions": 3,
+    "validUntil": null
+  },
+  {
+    "slug": "al-son-de-chapala-papantla",
+    "brand": "Al Son de Chapala",
+    "category": "restaurantes",
+    "benefit": "Platillo y postre gratis en tu mes de cumpleaños",
+    "benefitType": "gratis",
+    "details": "Todo el mes de tu cumpleaños te invitan un platillo (de los participantes) y el postre si vas con 3 adultos que pidan plato fuerte cada uno. Un cumpleañero por mesa. Los domingos a las 11:00 y 12:00 hay mañanitas con mariachi. Aplica todos los meses del año.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "INE, o documento con fecha de nacimiento si eres menor",
+      "Ir con 3 adultos o más que pidan plato fuerte",
+      "Avisar al mesero antes de ordenar"
+    ],
+    "registerDaysBefore": null,
+    "window": "mes",
+    "windowNote": "Cualquier día de tu mes de cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Antes de ordenar, dile al mesero que vas por la promoción de cumpleaños y muestra tu INE. Tel. 784 888 8500.",
+    "sources": [
+      "https://www.tiktok.com/@al.son.de.chapala/video/7704753468573109511"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "VER"
+    ],
+    "cities": [
+      "papantla"
+    ],
+    "locationNote": "Calle Reforma 100, segundo piso, junto al ayuntamiento, Papantla",
+    "needsId": true,
+    "companions": 3,
+    "validUntil": null
+  },
+  {
+    "slug": "italimo-atizapan",
+    "brand": "Italimo",
+    "category": "restaurantes",
+    "benefit": "Rebanada de pastel gratis en tu semana de cumpleaños",
+    "benefitType": "regalo-con-compra",
+    "details": "En la semana de tu cumpleaños te dan una rebanada de pastel si vas con 2 acompañantes o más y cada persona pide un plato fuerte (pastas, cortes, pollo o del mar). No se acumula con otras promociones.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Identificación oficial",
+      "Ir con 2 acompañantes o más",
+      "Un plato fuerte por persona"
+    ],
+    "registerDaysBefore": null,
+    "window": "semana",
+    "windowNote": "La semana de tu cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Presenta tu identificación oficial en el restaurante.",
+    "sources": [
+      "https://italimorestaurante.mx/experiencias"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "MEX"
+    ],
+    "cities": [
+      "tlalnepantla"
+    ],
+    "locationNote": "Atizapán de Zaragoza, Estado de México",
+    "needsId": true,
+    "companions": 2,
+    "validUntil": null
+  },
+  {
+    "slug": "recorcholis-interlomas",
+    "brand": "Recórcholis Interlomas (boliche)",
+    "category": "experiencias",
+    "benefit": "2 líneas de boliche gratis en tu mes de cumpleaños",
+    "benefitType": "regalo-con-compra",
+    "details": "Cualquier día de tu mes de cumpleaños juegas 2 líneas de boliche gratis si vas con al menos 2 amigos que compren las suyas. Vigente hasta el 15 de enero de 2027.",
+    "program": null,
+    "signupUrl": null,
+    "requirements": [
+      "Copia de identificación oficial",
+      "Ir con 2 amigos que compren sus líneas"
+    ],
+    "registerDaysBefore": null,
+    "window": "mes",
+    "windowNote": "Cualquier día de tu mes de cumpleaños",
+    "minPurchase": null,
+    "howToClaim": "Entrega la copia de tu identificación en la sucursal Interlomas.",
+    "sources": [
+      "https://recorcholis.com.mx/terminos-y-condiciones"
+    ],
+    "confidence": "alta",
+    "coverage": "ciudades",
+    "states": [
+      "MEX"
+    ],
+    "cities": [
+      "naucalpan"
+    ],
+    "locationNote": "Sucursal Interlomas, Huixquilucan",
+    "needsId": true,
+    "companions": 2,
+    "validUntil": "2027-01-15"
+  },
+  {
     "slug": "mendocinos-tampico",
     "brand": "Mendocinos",
     "category": "restaurantes",
@@ -7765,7 +10913,7 @@
     "category": "restaurantes",
     "benefit": "Cumpleañero come gratis con 2 acompañantes",
     "benefitType": "gratis",
-    "details": "Restaurante, cafetería y panadería tampiqueña (Grupo Govela) que, según sus publicaciones, regala la comida del cumpleañero si va con 2 o más personas; aplican restricciones que no pude ver. Su sitio oficial no menciona la promo.",
+    "details": "Restaurante, cafetería y panadería tampiqueña: el cumpleañero come gratis si va con 2 personas o más (publicación oficial de marzo de 2026). Aplican restricciones que no detalla.",
     "program": null,
     "signupUrl": null,
     "requirements": [
@@ -7778,11 +10926,12 @@
     "minPurchase": null,
     "howToClaim": "Avisa en el restaurante que es tu cumpleaños al llegar con tu grupo.",
     "sources": [
+      "https://www.tiktok.com/@starscreamrestaurante/video/7614223505101475090",
       "https://www.facebook.com/starscreamrestaurante/",
       "https://www.instagram.com/starscream.restaurant/",
       "https://starscream.mx/"
     ],
-    "confidence": "baja",
+    "confidence": "alta",
     "coverage": "ciudades",
     "states": [
       "TAM"
@@ -12312,32 +15461,30 @@
     "category": "restaurantes",
     "benefit": "Cumpleañero come gratis con 3 o más personas",
     "benefitType": "gratis",
-    "details": "Publicaciones en redes indican que el cumpleañero come gratis si va acompañado de 3 o más personas y 'aplican condiciones'. No se encontró aviso oficial con días, identificación ni vigencia.",
+    "details": "El cumpleañero come gratis si va acompañado de 3 o más personas. Aplican condiciones que la publicación oficial (octubre de 2026) no detalla.",
     "program": null,
     "signupUrl": null,
     "requirements": [
       "Ir con 3 personas o más",
-      "Aplican condiciones no detalladas",
-      "Confirma identificación y vigencia"
+      "Aplican condiciones: confírmalas antes de ir"
     ],
     "registerDaysBefore": null,
     "window": "otro",
     "windowNote": "No se precisa vigencia ni día",
     "minPurchase": null,
-    "howToClaim": "Avisa al llegar o pregunta por redes de Santa Cuchara; confirma condiciones antes de ir.",
+    "howToClaim": "Avisa al llegar que es tu cumpleaños; confirma condiciones por sus redes.",
     "sources": [
-      "https://www.tiktok.com/discover/lugares-para-festejar-tu-cumplea%C3%B1os-en-chihuahua",
-      "https://www.tiktok.com/discover/buffet-alitas-chihuahua"
+      "https://www.tiktok.com/@santa.cuchara.del/video/7692159835428687122"
     ],
-    "confidence": "baja",
+    "confidence": "alta",
     "coverage": "ciudades",
     "states": [
       "CHH"
     ],
     "cities": [
-      "chihuahua"
+      "delicias"
     ],
-    "locationNote": "Restaurante en Chihuahua capital; dirección y sucursales sin confirmar.",
+    "locationNote": "Av. Plutarco Elías Calles 234, Fracc. Vencedores del Desierto, Delicias, Chihuahua",
     "needsId": null,
     "companions": 3,
     "validUntil": null
@@ -19458,7 +22605,7 @@
       "https://porfirios.com.mx/promociones/",
       "https://porfirios.com.mx/blog/porfirios-cumpleanos/"
     ],
-    "confidence": "alta",
+    "confidence": "baja",
     "coverage": "ciudades",
     "states": [
       "YUC"
@@ -19466,7 +22613,7 @@
     "cities": [
       "merida"
     ],
-    "locationNote": "Solo Porfirio's Mérida: la página de promociones vigente (actualizada jul-2026) solo lista Mérida y Guadalajara; Puebla, Cancún, Playa del Carmen y Tulum no aparecen",
+    "locationNote": "Solo Porfirio's Mérida. Su página de promociones ya no la muestra: confirma por teléfono antes de ir.",
     "needsId": true,
     "companions": 3,
     "validUntil": null
@@ -20328,7 +23475,7 @@
     ],
     "registerDaysBefore": null,
     "window": "mes",
-    "windowNote": "Una sola vez durante tu mes de cumpleaños (vigente 1 ene - 31 dic 2026)",
+    "windowNote": "Una sola vez durante tu mes de cumpleaños, hasta el 31 de diciembre de 2026",
     "minPurchase": null,
     "howToClaim": "Consume en Restaurante Liverpool y muestra tu credencial vigente al pedir la cuenta.",
     "sources": [
@@ -20445,7 +23592,7 @@
       ],
       "online": false
     },
-    "validUntil": null
+    "validUntil": "2026-12-31"
   },
   {
     "slug": "tous",
