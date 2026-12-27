@@ -18,9 +18,9 @@ import { MONTHS } from "@/lib/site";
 
 // Posiciones (en % del hero) y giro de cada sticker en escritorio.
 const SPOTS = [
-  { left: "71%", top: "11%", rotate: -7 },
-  { left: "75%", top: "25%", rotate: 6 },
-  { left: "58%", top: "33%", rotate: -4 },
+  { left: "62%", top: "10%", rotate: -7 },
+  { left: "75%", top: "21%", rotate: 6 },
+  { left: "60%", top: "33%", rotate: -4 },
 ];
 const STICKER_COLORS = ["var(--color-lilac)", "var(--color-hot)", "var(--color-sky)", "var(--color-sun)", "var(--color-pink)", "var(--color-paper)"];
 
@@ -39,7 +39,7 @@ export function Hero({ featured, total, row }: { featured: Promo[]; total: numbe
   }, [location]);
 
   return (
-    <section ref={area} className="relative min-h-[100svh] overflow-hidden px-5 pt-32 pb-16 sm:px-8 md:pt-36">
+    <section ref={area} className="relative min-h-[100svh] overflow-hidden px-5 pt-26 pb-8 sm:px-8 sm:pt-32 sm:pb-16 md:pt-36">
       <Floaters />
       <div className="relative z-10 mx-auto max-w-7xl">
         <motion.button

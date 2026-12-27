@@ -54,7 +54,7 @@ export function SuggestForm() {
               Términos
             </Link>{" "}
             y el{" "}
-            <Link href="/privacidad" className="underline underline-offset-2">
+            <Link prefetch={false} href="/privacidad" className="underline underline-offset-2">
               Aviso de privacidad
             </Link>
             .

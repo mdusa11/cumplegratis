@@ -92,7 +92,7 @@ export function Footer() {
         <Link href="/terminos" className="inline-block py-3 text-paper/70 underline-offset-4 hover:text-acid hover:underline">
           Términos y condiciones
         </Link>
-        <Link href="/privacidad" className="inline-block py-3 text-paper/70 underline-offset-4 hover:text-acid hover:underline">
+        <Link prefetch={false} href="/privacidad" className="inline-block py-3 text-paper/70 underline-offset-4 hover:text-acid hover:underline">
           Aviso de privacidad
         </Link>
         {ADS.client && (

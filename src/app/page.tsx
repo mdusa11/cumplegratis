@@ -96,7 +96,30 @@ export default function Home() {
         ))}
       </Marquee>
 
-      <section className="mx-auto max-w-6xl px-5 py-32 sm:px-8 sm:py-44">
+      <section className="border-y-[2.5px] border-ink bg-paper-2 mt-10 py-12 sm:mt-16 sm:py-24">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8">
+          <Reveal className="flex flex-wrap items-end justify-between gap-6">
+            <div>
+              <p className="mono-tag">100% gratis</p>
+              <TitleReveal text="Lo más regalado" className="mt-3 text-[clamp(2.7rem,9vw,8rem)]" />
+            </div>
+            <Magnetic>
+              <Link href="/promos" className="btn btn-paper">
+                Ver las {stats.total} →
+              </Link>
+            </Magnetic>
+          </Reveal>
+          <div className="mt-6 grid grid-cols-1 gap-3 sm:mt-12 sm:gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {featured.slice(0, 6).map((p, i) => (
+              <Reveal key={p.slug} delay={(i % 3) * 0.08}>
+                <PromoCard promo={p} />
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-5 py-16 sm:px-8 sm:py-36">
         <ScrollWords
           className="display text-[clamp(2.6rem,6.5vw,6rem)] leading-[0.95]"
           text="Cada año las marcas regalan miles de cafés, pasteles, boletos y descuentos a quien cumple. La mayoría se *pierden porque nadie sabe que existen. *Ya *no."
@@ -105,29 +128,29 @@ export default function Home() {
 
       <HowItWorks />
 
-      <section className="mx-auto max-w-7xl px-5 py-28 sm:px-8">
+      <section className="mx-auto max-w-7xl px-5 py-12 sm:px-8 sm:py-28">
         <p className="mono-tag">Explora</p>
-        <TitleReveal text="¿Qué se te *antoja?" className="mt-3 text-[clamp(3.5rem,9vw,8rem)]" />
-        <div className="mt-12 grid gap-5 sm:grid-cols-2">
+        <TitleReveal text="¿Qué se te *antoja?" className="mt-3 text-[clamp(2.7rem,9vw,8rem)]" />
+        <div className="mt-5 grid grid-cols-2 gap-3 sm:mt-12 sm:gap-5">
           {(Object.keys(GROUPS) as GroupId[]).map((id, i) => (
             <Reveal key={id} delay={i * 0.08}>
               <Link
                 href={`/promos?g=${id}`}
                 data-cursor="Ver"
-                className="card group relative flex min-h-64 flex-col justify-between overflow-hidden p-7 transition-[translate,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-hard-lg"
+                className="card group relative flex h-full min-h-40 flex-col justify-between overflow-hidden p-4 transition-[translate,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-hard-lg sm:min-h-64 sm:p-7"
                 style={{ background: GROUPS[id].color }}
               >
                 <div className="flex items-start justify-between">
-                  <span className="mono-tag rounded-full border-2 border-ink bg-paper px-3 py-1">
+                  <span className="mono-tag rounded-full border-2 border-ink bg-paper px-2 py-0.5 sm:px-3 sm:py-1">
                     <CountUp value={counts[id]} /> promos
                   </span>
-                  <Icon name={GROUPS[id].icon} tone="var(--color-paper)" shadow className="!size-20 transition-transform duration-500 ease-[var(--ease-out-expo)] group-hover:scale-125 group-hover:-rotate-12" />
+                  <Icon name={GROUPS[id].icon} tone="var(--color-paper)" shadow className="!size-11 transition-transform duration-500 ease-[var(--ease-out-expo)] group-hover:scale-125 group-hover:-rotate-12 sm:!size-20" />
                 </div>
                 <div>
-                  <h3 className="display text-[clamp(3.2rem,9vw,6rem)] break-words">{GROUPS[id].label}</h3>
-                  <p className="mt-2 text-lg font-medium">{GROUPS[id].blurb}</p>
+                  <h3 className="display text-[clamp(1.9rem,9vw,6rem)] break-words">{GROUPS[id].label}</h3>
+                  <p className="mt-2 text-lg font-medium max-sm:hidden">{GROUPS[id].blurb}</p>
                 </div>
-                <span className="absolute right-6 bottom-6 flex size-14 items-center justify-center rounded-full border-[2.5px] border-ink bg-paper text-2xl transition-transform duration-300 group-hover:rotate-[-45deg]">
+                <span className="absolute right-6 bottom-6 hidden size-14 items-center justify-center rounded-full border-[2.5px] border-ink bg-paper text-2xl transition-transform duration-300 group-hover:rotate-[-45deg] sm:flex">
                   →
                 </span>
               </Link>
@@ -136,11 +159,11 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="overflow-hidden py-24">
+      <section className="overflow-hidden py-10 sm:py-24">
         <div className="mx-auto flex max-w-7xl flex-wrap items-end justify-between gap-6 px-5 sm:px-8">
           <div>
             <p className="mono-tag">De Tijuana a Mérida</p>
-            <TitleReveal text="Explora por *ciudad" className="mt-3 text-[clamp(3.5rem,9vw,8rem)]" />
+            <TitleReveal text="Explora por *ciudad" className="mt-3 text-[clamp(2.7rem,9vw,8rem)]" />
             <p className="mt-3 max-w-lg text-lg font-medium">No todo está en todos lados. Cada ciudad tiene sus propios regalos.</p>
           </div>
           <Magnetic>
@@ -164,34 +187,11 @@ export default function Home() {
         </Marquee>
       </section>
 
-      <section className="border-y-[2.5px] border-ink bg-paper-2 py-28">
-        <div className="mx-auto max-w-7xl px-5 sm:px-8">
-          <Reveal className="flex flex-wrap items-end justify-between gap-6">
-            <div>
-              <p className="mono-tag">100% gratis</p>
-              <TitleReveal text="Lo más regalado" className="mt-3 text-[clamp(3.5rem,9vw,8rem)]" />
-            </div>
-            <Magnetic>
-              <Link href="/promos" className="btn btn-paper">
-                Ver las {stats.total} →
-              </Link>
-            </Magnetic>
-          </Reveal>
-          <div className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {featured.slice(0, 6).map((p, i) => (
-              <Reveal key={p.slug} delay={(i % 3) * 0.08}>
-                <PromoCard promo={p} />
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="overflow-hidden px-5 py-24 sm:px-8 sm:py-32">
+      <section className="overflow-hidden px-5 py-12 sm:px-8 sm:py-32">
         <div className="mx-auto grid max-w-6xl items-center gap-14 lg:grid-cols-2">
           <div>
             <p className="mono-tag">Modo descubrir</p>
-            <TitleReveal text="¿No sabes por dónde *empezar?" className="mt-3 text-[clamp(3.2rem,8vw,7rem)]" />
+            <TitleReveal text="¿No sabes por dónde *empezar?" className="mt-3 text-[clamp(2.7rem,8vw,7rem)]" />
             <Reveal>
               <p className="mt-5 max-w-md text-xl font-medium">
                 Desliza a la derecha lo que se te antoje y a la izquierda lo que no. Te mostramos solo lo que hay en tu zona.
@@ -208,7 +208,7 @@ export default function Home() {
         </div>
       </section>
 
-      <ClipReveal className="relative overflow-hidden bg-acid px-5 py-32 sm:px-8" noFab>
+      <ClipReveal className="relative overflow-hidden bg-acid px-5 py-16 sm:px-8 sm:py-32" noFab>
         <div className="mx-auto max-w-5xl text-center">
           <TitleReveal text="¿Cuándo cumples?" className="text-[clamp(4rem,13vw,12rem)]" />
           <Reveal>
@@ -220,9 +220,9 @@ export default function Home() {
         </div>
       </ClipReveal>
 
-      <section className="mx-auto max-w-6xl px-5 pt-24 sm:px-8">
+      <section className="mx-auto max-w-6xl px-5 pt-14 sm:px-8 sm:pt-24">
         <p className="mono-tag">Guías</p>
-        <TitleReveal text="Saca *todo tu cumple" className="mt-3 text-[clamp(3rem,8vw,6.5rem)]" />
+        <TitleReveal text="Saca *todo tu cumple" className="mt-3 text-[clamp(2.7rem,8vw,6.5rem)]" />
         <div className="mt-8 grid gap-3 sm:grid-cols-2">
           {GUIDES.map((g, i) => (
             <Reveal key={g.slug} delay={(i % 2) * 0.06} y={20}>
@@ -236,9 +236,9 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-5 pt-24 sm:px-8">
+      <section className="mx-auto max-w-6xl px-5 pt-14 sm:px-8 sm:pt-24">
         <p className="mono-tag">Por mes</p>
-        <TitleReveal text="¿En qué mes *cumples?" className="mt-3 text-[clamp(3rem,8vw,6.5rem)]" />
+        <TitleReveal text="¿En qué mes *cumples?" className="mt-3 text-[clamp(2.7rem,8vw,6.5rem)]" />
         <ul className="mt-8 grid grid-cols-3 gap-2 sm:grid-cols-4 lg:grid-cols-6">
           {MONTHS.map((m) => (
             <li key={m}>
@@ -250,13 +250,13 @@ export default function Home() {
         </ul>
       </section>
 
-      <div className="mx-auto max-w-6xl px-5 pt-24 sm:px-8">
+      <div className="mx-auto max-w-6xl px-5 pt-14 sm:px-8 sm:pt-24">
         <BusinessCta />
       </div>
 
-      <section id="faq" className="mx-auto max-w-5xl scroll-mt-28 px-5 py-28 sm:px-8">
+      <section id="faq" className="mx-auto max-w-5xl scroll-mt-28 px-5 py-14 sm:px-8 sm:py-28">
         <p className="mono-tag">Preguntas</p>
-        <TitleReveal text="Lo que todos preguntan" className="mt-3 mb-12 text-[clamp(3.5rem,9vw,8rem)]" />
+        <TitleReveal text="Lo que todos preguntan" className="mt-3 mb-12 text-[clamp(2.7rem,9vw,8rem)]" />
         <Faq items={FAQ} />
         <p className="mt-8 text-lg font-medium">
           ¿Más dudas?{" "}

@@ -14,7 +14,7 @@ export default function CategoriesPage() {
   const count = (c: CategoryId) => promos.filter((p) => p.category === c).length;
   const groups = Object.keys(GROUPS) as GroupId[];
   return (
-    <div className="mx-auto max-w-7xl px-5 pt-32 pb-24 sm:px-8 md:pt-40">
+    <div className="mx-auto max-w-7xl px-5 pt-26 pb-24 sm:px-8 md:pt-40">
       <p className="mono-tag">{Object.keys(CATEGORIES).length} categorías · {promos.length} promos</p>
       <h1 className="display mt-3 text-[clamp(4rem,13vw,11rem)]">
         <SplitText text="¿Qué se te" className="block" />

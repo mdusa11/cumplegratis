@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { ShareButton } from "./ShareButton";
 import { Icon, type IconName } from "./Icon";
-import { useEffect, useMemo, useState, type FormEvent } from "react";
+import { Fragment, useEffect, useMemo, useState, type FormEvent } from "react";
 import { useSearchParams } from "next/navigation";
 import { AnimatePresence, motion } from "motion/react";
 import { burst } from "./BirthdayPicker";
@@ -126,7 +126,73 @@ export function Plan({ birthday, onEdit }: { birthday: Birthday; onEdit: () => v
     if (isToday) burst({ x: 0.5, y: 0.3 });
   }, [isToday]);
 
+  // Después del primer grupo: antes de él, la lista empezaba hasta la tercera pantalla del celular; al final casi nadie llegaba.
+  const tools = (
+    <div className="space-y-5 py-4">
+      {/* Apagados no se muestran: AdSense rechaza secciones "muy pronto". */}
+      {REMINDERS_ON && <ReminderSignup birthday={birthday} city={location?.city} className="" />}
+      <div className="plan-actions grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:gap-3">
+      <ShareButton
+        path={`/mi-cumple/?m=${birthday.m}&d=${birthday.d}`}
+        text={`En mi cumple me regalan ${plan.total} cosas: café, pastel, cine y más. Arma tu plan gratis en Cumplegratis:`}
+        label="Compartir"
+      />
+      <button type="button" onClick={downloadIcs} aria-label="Agregar a mi calendario" className="btn btn-paper gap-2">
+        <Icon name="calendar" /> Calendario
+      </button>
+      <button type="button" onClick={shareImage} disabled={busy} className="btn btn-paper gap-2 disabled:opacity-50">
+        <Icon name="share" /> {busy ? "Generando…" : "Como imagen"}
+      </button>
+      <GiftPlan total={promos.length} />
+      </div>
+      {notice && (
+        <p role="status" className="mt-3 font-semibold">
+          {notice}
+        </p>
+      )}
+
+    </div>
+  );
+
   const walkInGroup = <Group id="sin-registro" icon="id" title="Sin registro" hint="Solo llega en tu fecha con identificación oficial." items={walkIn} birthday={plan.birthday} done={done} />;
+
+  const showWalkIn = walkIn.length > 0 && <Fragment key="sin-registro">{walkInGroup}</Fragment>;
+  const groups = [
+    stillNow.length + stillMember.length > 0 && (
+      <Group
+        key="este-mes"
+        id="este-mes"
+        icon="gift"
+        title="Todavía este mes"
+        hint={`Ya cumpliste, pero estas valen todo tu mes y no piden registro. Cóbralas a más tardar el ${monthEnd}.`}
+        items={stillNow}
+        birthday={new Date()}
+        done={done}
+        extra={{ title: "Si ya estabas registrado", hint: "También valen todo tu mes. Revisa tu app o tu correo.", items: stillMember }}
+      />
+    ),
+    walkInFirst && showWalkIn,
+    urgent.length + late.length > 0 && (
+      <Group
+        key="ya"
+        id="ya"
+        icon="fire"
+        title="Regístrate ya"
+        hint={`Hazlo hoy: su plazo está cerca o la marca no lo publica. El regalo lo cobras en tu cumple, el ${birthday.d} de ${MONTHS[birthday.m - 1]}.`}
+        items={urgent}
+        birthday={plan.birthday}
+        done={done}
+        extra={{ title: "Quizá ya no alcanzas (intenta igual)", hint: "Su plazo ya pasó o falta muy poco. Algunas marcas igual lo aceptan, o te sirve para el próximo año.", items: late }}
+      />
+    ),
+    later.length > 0 && (
+      <Fragment key="despues">
+        <Group id="despues" icon="calendar" title="Más adelante" hint="Tienes tiempo. La fecha es hasta cuándo registrarte, no cuándo cobrar." items={later} birthday={plan.birthday} done={done} />
+        {walkIn.length > 0 && <AdSlot className="my-6" />}
+      </Fragment>
+    ),
+    !walkInFirst && showWalkIn,
+  ].filter(Boolean);
 
   return (
     <>
@@ -137,16 +203,21 @@ export function Plan({ birthday, onEdit }: { birthday: Birthday; onEdit: () => v
           {reminder === "ok" ? `Listo: tus recordatorios están activos. ${plan.daysLeft > 30 ? "Te escribimos 30 días antes de tu cumple." : plan.daysLeft > 1 ? "Te escribimos antes de tu cumple; mientras, empieza por la lista de abajo." : "Te escribimos para tu próximo cumple."}` : "Ese enlace ya no es válido. Suscríbete otra vez desde aquí abajo."}
         </p>
       )}
-      <section className="pb-12">
+      <section className="pb-5 sm:pb-10">
         <p className="mono-tag">
           Tu cumple: {birthday.d} de {MONTHS[birthday.m - 1]} ·{" "}
           <button type="button" onClick={onEdit} className="-my-3.5 inline-block py-3.5 underline underline-offset-4 hover:text-hot">
             cambiar
           </button>{" "}
-          · <Icon name="pin" /> {location ? locationName(location) : "Todo México"} ·{" "}
-          <button type="button" onClick={openPicker} className="-my-3.5 inline-block py-3.5 underline underline-offset-4 hover:text-hot">
-            {location ? "cambiar zona" : "elegir mi ciudad"}
-          </button>
+          {/* Sin zona elegida, la franja amarilla de arriba ya la pide. */}
+          {location && (
+            <>
+              · <Icon name="pin" /> {locationName(location)} ·{" "}
+              <button type="button" onClick={openPicker} className="-my-3.5 inline-block py-3.5 underline underline-offset-4 hover:text-hot">
+                cambiar zona
+              </button>
+            </>
+          )}
         </p>
         {isToday ? (
           <h1 className="display mt-4 text-[clamp(5rem,20vw,18rem)]">
@@ -154,7 +225,7 @@ export function Plan({ birthday, onEdit }: { birthday: Birthday; onEdit: () => v
             <SplitText text="tu cumple!" delay={0.2} className="block text-hot" />
           </h1>
         ) : (
-          <h1 className="display mt-4 flex flex-wrap items-end gap-x-6 text-[clamp(5rem,22vw,20rem)]">
+          <h1 className="display mt-3 flex flex-wrap items-end gap-x-4 text-[clamp(4.5rem,18vw,14rem)] sm:gap-x-6">
             <Countdown value={plan.daysLeft} />
             <span className="pb-[0.12em] text-[0.32em] leading-[0.9]">
               {plan.daysLeft === 1 ? "día" : "días"}
@@ -164,7 +235,7 @@ export function Plan({ birthday, onEdit }: { birthday: Birthday; onEdit: () => v
           </h1>
         )}
 
-        <div className="mt-8">
+        <div className="mt-5 sm:mt-8">
           <ChannelFilter id="plan-channel" value={pick} onChange={setPick} counts={counts} />
         </div>
         <div className="mt-4 grid grid-cols-3 gap-2 sm:gap-4">
@@ -172,35 +243,12 @@ export function Plan({ birthday, onEdit }: { birthday: Birthday; onEdit: () => v
           <Stat value={needSignup.length} label="por registrar" color="var(--color-hot)" />
           <Stat value={plan.walkIn.length} label="solo con tu INE" color="var(--color-sky)" />
         </div>
-        <div className="plan-actions mt-4 grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:gap-3">
-        <ShareButton
-          path={`/mi-cumple/?m=${birthday.m}&d=${birthday.d}`}
-          text={`En mi cumple me regalan ${plan.total} cosas: café, pastel, cine y más. Arma tu plan gratis en Cumplegratis:`}
-          label="Compartir"
-        />
-        <button type="button" onClick={downloadIcs} aria-label="Agregar a mi calendario" className="btn btn-paper gap-2">
-          <Icon name="calendar" /> Calendario
-        </button>
-        <button type="button" onClick={shareImage} disabled={busy} className="btn btn-paper gap-2 disabled:opacity-50">
-          <Icon name="share" /> {busy ? "Generando…" : "Como imagen"}
-        </button>
-        <GiftPlan total={promos.length} />
-        </div>
-        {notice && (
-          <p role="status" className="mt-3 font-semibold">
-            {notice}
-          </p>
-        )}
-
         {needSignup.length > 0 && (
-          <div className="card mt-6 bg-paper p-5">
-            <div className="flex items-baseline justify-between gap-4">
-              <p className="display text-3xl">Tu avance</p>
-              <p className="mono-tag">
-                {doneCount}/{needSignup.length} registros
-              </p>
-            </div>
-            <div className="mt-3 h-5 overflow-hidden rounded-full border-2 border-ink bg-paper-2">
+          <div className="mt-4 flex items-center gap-3">
+            <p className="mono-tag shrink-0">
+              Tu avance {doneCount}/{needSignup.length}
+            </p>
+            <div className="h-4 flex-1 overflow-hidden rounded-full border-2 border-ink bg-paper-2">
               <motion.div
                 className="h-full rounded-full bg-acid"
                 initial={{ width: 0 }}
@@ -212,11 +260,6 @@ export function Plan({ birthday, onEdit }: { birthday: Birthday; onEdit: () => v
         )}
       </section>
 
-      {/* Arriba: al final del plan (cientos de promos) casi nadie llegaba. Apagados no se muestran: AdSense rechaza secciones "muy pronto". */}
-      {REMINDERS_ON && <ReminderSignup birthday={birthday} city={location?.city} className="mb-8" />}
-      <p className="card mb-4 bg-paper-2 p-4 text-base font-medium">
-        <Icon name="bulb" className="mr-1" /> Las fechas son <b>hasta cuándo registrarte</b> en cada programa (no cuándo cobrar). El regalo lo cobras en tu cumpleaños: el {birthday.d} de {MONTHS[birthday.m - 1]}.
-      </p>
       <nav aria-label="Secciones del plan" className="sticky top-[5.25rem] z-30 -mx-5 flex gap-2 overflow-x-auto border-y-2 border-ink bg-paper px-5 py-2 transition-[top] duration-[450ms] ease-[var(--ease-out-expo)] in-data-[nav=hidden]:top-0 sm:-mx-8 sm:px-8">
         {[
           { id: "este-mes", label: "Todavía este mes", n: stillNow.length + stillMember.length },
@@ -232,30 +275,9 @@ export function Plan({ birthday, onEdit }: { birthday: Birthday; onEdit: () => v
             </a>
           ))}
       </nav>
-      <Group
-        id="este-mes"
-        icon="gift"
-        title="Todavía este mes"
-        hint={`Ya cumpliste, pero estas valen todo tu mes y no piden registro. Cóbralas a más tardar el ${monthEnd}.`}
-        items={stillNow}
-        birthday={new Date()}
-        done={done}
-        extra={{ title: "Si ya estabas registrado", hint: "También valen todo tu mes. Revisa tu app o tu correo.", items: stillMember }}
-      />
-      {walkInFirst && walkInGroup}
-      <Group
-        id="ya"
-        icon="fire"
-        title="Regístrate ya"
-        hint="Empieza por aquí: su fecha límite está cerca o la marca no la publica."
-        items={urgent}
-        birthday={plan.birthday}
-        done={done}
-        extra={{ title: "Quizá ya no alcanzas (intenta igual)", hint: "Su plazo ya pasó o falta muy poco. Algunas marcas igual lo aceptan, o te sirve para el próximo año.", items: late }}
-      />
-      <Group id="despues" icon="calendar" title="Más adelante" hint="Tienes tiempo, pero no lo dejes para el final." items={later} birthday={plan.birthday} done={done} />
-      {later.length > 0 && walkIn.length > 0 && <AdSlot className="my-6" />}
-      {!walkInFirst && walkInGroup}
+      {groups.slice(0, 1)}
+      {tools}
+      {groups.slice(1)}
 
       <InstallCard />
       {!REMINDERS_ON && API_ENABLED && <ReminderForm birthday={birthday} />}
@@ -290,10 +312,10 @@ function Stat({ value, label, color }: { value: number; label: string; color: st
       initial={{ opacity: 0, y: 30, rotate: -3 }}
       animate={{ opacity: 1, y: 0, rotate: 0 }}
       transition={{ type: "spring", stiffness: 200, damping: 18, delay: 0.4 }}
-      className="card !rounded-2xl p-3 sm:!rounded-3xl sm:p-5"
+      className="card !rounded-2xl px-3 py-2 sm:!rounded-3xl sm:p-5"
       style={{ background: color }}
     >
-      <p className="display text-5xl sm:text-7xl">
+      <p className="display text-4xl sm:text-7xl">
         <CountUp value={value} />
       </p>
       <p className="text-sm leading-tight font-semibold sm:text-lg">{label}</p>
@@ -306,12 +328,12 @@ type Extra = { title: string; hint: string; items: PlanItem[] };
 function Group({ id, icon, title, hint, items, birthday, done, extra }: { id: string; icon: IconName; title: string; hint: string; items: PlanItem[]; birthday: Date; done: string[]; extra?: Extra }) {
   if (items.length === 0 && !extra?.items.length) return null;
   return (
-    <section id={id} className="scroll-mt-36 py-10">
-      <h2 className="display flex items-center gap-3 text-5xl sm:text-7xl">
+    <section id={id} className="scroll-mt-36 py-6 sm:py-10">
+      <h2 className="display flex items-center gap-3 text-4xl sm:text-7xl">
         <Icon name={icon} shadow className="!size-[0.8em]" />
         {title}
       </h2>
-      {items.length > 0 && <p className="mt-2 text-lg font-medium">{hint}</p>}
+      {items.length > 0 && <p className="mt-1 font-medium sm:mt-2 sm:text-lg">{hint}</p>}
       <Rows items={items} birthday={birthday} done={done} />
       {extra && extra.items.length > 0 && (
         <div className={items.length ? "mt-10" : "mt-6"}>
@@ -334,7 +356,7 @@ function Rows({ items, birthday, done }: { items: PlanItem[]; birthday: Date; do
   const list = all ? sorted : sorted.slice(0, GROUP_LIMIT);
   return (
     <>
-    <ul className="mt-6 space-y-3">
+    <ul className="mt-4 space-y-3 sm:mt-6">
       {list.map((item, i) => (
         <motion.li
           key={item.promo.slug}
@@ -374,7 +396,7 @@ function Row({ item, birthday, checked }: { item: PlanItem; birthday: Date; chec
     <div
       onClick={(e) => !(e.target as Element).closest("a, button") && openPromo(promo)}
       className={cn(
-        "card flex cursor-pointer flex-wrap items-center gap-4 p-4 transition-[colors,translate,box-shadow] hover:-translate-y-0.5 hover:shadow-hard-lg sm:flex-nowrap sm:p-5",
+        "card flex cursor-pointer flex-wrap items-center gap-x-3 gap-y-2.5 p-3.5 transition-[colors,translate,box-shadow] hover:-translate-y-0.5 hover:shadow-hard-lg sm:flex-nowrap sm:gap-4 sm:p-5",
         checked ? "bg-paper-2 opacity-60" : "bg-paper",
       )}
     >
@@ -404,32 +426,31 @@ function Row({ item, birthday, checked }: { item: PlanItem; birthday: Date; chec
               e.preventDefault();
               openPromo(promo);
             }}
-            className={cn("display text-3xl hover:text-hot sm:text-4xl", checked && "line-through decoration-4")}
+            className={cn("display text-[1.7rem] leading-none hover:text-hot sm:text-4xl", checked && "line-through decoration-4")}
           >
             {promo.brand}
           </Link>
           <BenefitBadge type={promo.benefitType} className="!text-sm" />
         </div>
-        <p className="mt-1 font-medium">{promo.benefit}</p>
+        <p className="mt-0.5 leading-snug font-medium sm:mt-1">{promo.benefit}</p>
         {endsBefore && <p className="mt-1 text-sm font-bold">{validityText(promo)}, antes de tu cumple. Confirma que siga.</p>}
         {promo.requirements.length > 0 && (
-          <p className="mt-1 text-sm opacity-80">
+          <p className="mt-0.5 text-sm opacity-80 max-sm:line-clamp-1 sm:mt-1">
             {promo.requirements.slice(0, 2).join(" · ")}
             {promo.requirements.length > 2 && " · …"}
           </p>
         )}
       </div>
-      <div className="flex w-full flex-wrap items-center gap-2 empty:hidden sm:w-auto sm:shrink-0">
+      <div className={cn("flex w-full flex-wrap items-center gap-2 empty:hidden sm:w-auto sm:shrink-0", needsSignup && "max-sm:pl-14")}>
         {registerBy && (
-          <span className="flex flex-col gap-1">
+          // En celular, «Regístrate hoy mismo» repite el título del grupo y el botón: solo se ve si no hay botón.
+          <span className={cn("flex flex-col gap-1", item.asap && promo.signupUrl && !checked && "max-sm:hidden")}>
             <span className={cn("chip self-start", status === "tarde" ? "bg-paper-2" : status === "urgente" ? "bg-sun" : "bg-paper")}>
               <Icon name="register" /> {status === "tarde" ? "Quizá ya no alcanzas" : item.asap ? "Regístrate hoy mismo" : `Regístrate antes del ${formatDate(registerBy)}`}
             </span>
-            {status !== "tarde" && (
+            {status !== "tarde" && !item.asap && (
               <span className="pl-1 text-xs font-medium opacity-70">
-                {item.asap
-                  ? "La marca no dice con cuánta anticipación."
-                  : estimated
+                {estimated
                   ? `Sugerido: ${SAFE_DAYS} días antes. La marca no dice cuántos.`
                   : `La marca pide ${days(promo.registerDaysBefore ?? 0)} de anticipación.`}
               </span>
@@ -489,7 +510,7 @@ function ReminderForm({ birthday }: { birthday: Birthday }) {
       {API_ENABLED && state !== "ok" && (
         <p className="mt-4 text-sm font-medium">
           Solo guardamos tu correo y tu día y mes de cumpleaños para mandarte los recordatorios. Al suscribirte aceptas el{" "}
-          <Link href="/privacidad" className="underline underline-offset-2">
+          <Link prefetch={false} href="/privacidad" className="underline underline-offset-2">
             Aviso de privacidad
           </Link>
           . Te puedes dar de baja cuando quieras.

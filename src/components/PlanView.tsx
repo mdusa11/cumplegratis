@@ -17,10 +17,10 @@ type Stage = "html" | "pick" | "loading";
  * Las tres etapas comparten los mismos elementos: si React los cambiara por copias, Google contaría la copia como la carga.
  */
 const PlanIntro = ({ stage, onDone }: { stage: Stage; onDone?: () => void }) => (
-  <section className="min-h-[80svh]">
+  <section className="min-h-[90svh] sm:min-h-[80svh]">
     <h1 className="sr-only">Tu plan de cumpleaños: qué promos registrar y hasta cuándo</h1>
     {stage !== "loading" && (
-      <div className={`flex min-h-[80svh] flex-col sm:justify-center ${stage === "html" ? "when-no-bday" : ""}`}>
+      <div className={`flex min-h-[90svh] sm:min-h-[80svh] flex-col sm:justify-center ${stage === "html" ? "when-no-bday" : ""}`}>
         {stage === "pick" && <BlokkuWelcome />}
         <p className="mono-tag">Tu plan de cumpleaños</p>
         <p className={TITLE}>
@@ -57,6 +57,8 @@ function SharedDate({ onChange }: { onChange: (b: Birthday | null) => void }) {
   return null;
 }
 
+const RELOADED = "cg:plan-reload";
+
 function usePlan() {
   const [mod, setMod] = useState<PlanModule | null>(null);
   useEffect(() => {
@@ -66,7 +68,16 @@ function usePlan() {
       loadPlan().then(
         (m) => !off && setMod(m),
         () => {
-          if (!off) timer = setTimeout(go, 3000);
+          if (off) return;
+          // Con internet, el archivo ya no existe porque se publicó otra versión: se recarga la página, una sola vez.
+          try {
+            if (navigator.onLine && !sessionStorage.getItem(RELOADED)) {
+              sessionStorage.setItem(RELOADED, "1");
+              window.location.reload();
+              return;
+            }
+          } catch {}
+          timer = setTimeout(go, 3000);
         },
       );
     go();

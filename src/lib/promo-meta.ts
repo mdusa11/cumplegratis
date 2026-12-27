@@ -150,6 +150,21 @@ export function coverageLabel(p: Promo) {
   return "Ubicación por confirmar";
 }
 
+/** Cobertura vista desde una ciudad o estado: en la página de CDMX, «Campeche, Chihuahua y 16 estados más» confundía. */
+export function coverageIn(p: Promo, { state, city }: { state: StateCode; city?: CitySlug }) {
+  const more = (n: number, one: string, other: string) => (n > 0 ? ` y ${n} ${n === 1 ? one : other} más` : "");
+  if (p.coverage === "ciudades") {
+    const here = city ? (p.cities.includes(city) ? city : null) : (p.cities.find((c) => CITIES[c].state === state) ?? null);
+    if (here) return p.cities.length === 1 ? `Solo en ${CITIES[here].name}` : `${CITIES[here].name}${more(p.cities.length - 1, "ciudad", "ciudades")}`;
+  }
+  if (p.coverage === "estados" && p.states.includes(state)) return `${STATES[state].name}${more(p.states.length - 1, "estado", "estados")}`;
+  if (p.coverage === "nacional" && !isEverywhere(p)) {
+    if (city && p.presence?.cities?.includes(city)) return `Sucursal en ${CITIES[city].name}`;
+    if (p.presence?.states.includes(state)) return `Sucursal en ${STATES[state].name}`;
+  }
+  return coverageLabel(p);
+}
+
 const DAY_MS = 86_400_000;
 
 /** "Vence el 31 oct" si a la promo le quedan menos de `soonDays` días; null si no tiene fecha o falta mucho. */

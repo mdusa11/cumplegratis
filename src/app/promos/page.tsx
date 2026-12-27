@@ -23,7 +23,7 @@ const first = [...promos].sort(byProminence).slice(0, PAGE_SIZE);
 
 function FirstCards() {
   return (
-    <ul className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+    <ul className="grid grid-cols-1 gap-3 sm:gap-5 sm:grid-cols-2 lg:grid-cols-3">
       {first.flatMap((p, i) => [
         <li key={p.slug} className="lazy-paint">
           <PromoCard promo={p} />

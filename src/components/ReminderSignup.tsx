@@ -51,7 +51,7 @@ export function ReminderSignup({ birthday, city, className = "my-16" }: { birthd
               <input type="checkbox" required checked={consent} onChange={(e) => setConsent(e.target.checked)} className="mt-1 size-5 shrink-0" />
               <span>
                 Acepto recibir recordatorios de mi cumpleaños por correo y el{" "}
-                <Link href="/privacidad#recordatorios" className="underline underline-offset-2">
+                <Link prefetch={false} href="/privacidad#recordatorios" className="underline underline-offset-2">
                   Aviso de privacidad
                 </Link>
                 .

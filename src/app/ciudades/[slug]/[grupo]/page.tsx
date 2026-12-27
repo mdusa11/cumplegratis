@@ -77,9 +77,9 @@ export default async function CityGroupPage({ params }: PageProps<"/ciudades/[sl
   ];
 
   return (
-    <div className="mx-auto max-w-7xl px-5 pt-32 pb-24 sm:px-8 md:pt-40">
+    <div className="mx-auto max-w-7xl px-5 pt-26 pb-24 sm:px-8 md:pt-40">
       <nav className="mono-tag flex flex-wrap gap-2" aria-label="Migas">
-        <Link href={`/estados/${STATE_SLUG[state]}`} className="-my-3.5 inline-block py-3.5 underline-offset-4 hover:underline">
+        <Link prefetch={false} href={`/estados/${STATE_SLUG[state]}`} className="-my-3.5 inline-block py-3.5 underline-offset-4 hover:underline">
           {STATES[state].name}
         </Link>
         <span>/</span>
@@ -87,27 +87,27 @@ export default async function CityGroupPage({ params }: PageProps<"/ciudades/[sl
           {name}
         </Link>
       </nav>
-      <h1 className="display mt-4 text-[clamp(3.2rem,10vw,9rem)]">
+      <h1 className="display mt-2 text-[clamp(3rem,10vw,9rem)] sm:mt-4">
         <SplitText text={page.h1} className="block text-[0.45em]" />
         <SplitText text={name} delay={0.25} className="block text-hot" />
       </h1>
-      <p className="mt-8 max-w-3xl text-xl font-medium">
-        <b className="display text-4xl">
+      <p className="mt-4 max-w-3xl font-medium sm:mt-8 sm:text-xl">
+        <b className="display text-2xl sm:text-4xl">
           <CountUp value={all.length} />
         </b>{" "}
         {page.lead} en {name}
         {free.length > 0 && <>; {free.length} totalmente gratis</>}. Hay {cats.join(", ")}.
       </p>
       {others.length > 0 && (
-        <ul className="mt-6 flex flex-wrap gap-2">
+        <ul className="-mx-5 mt-4 flex gap-2 overflow-x-auto px-5 pb-1 sm:mx-0 sm:mt-6 sm:flex-wrap sm:px-0">
           {others.map((g) => (
-            <li key={g}>
-              <Link href={`/ciudades/${city}/${GROUP_PAGE[g].slug}`} className="chip max-w-full !whitespace-normal bg-paper leading-tight transition-colors hover:bg-acid">
+            <li key={g} className="shrink-0">
+              <Link prefetch={false} href={`/ciudades/${city}/${GROUP_PAGE[g].slug}`} className="chip max-w-full !whitespace-normal bg-paper leading-tight transition-colors hover:bg-acid">
                 {GROUP_PAGE[g].title(city === "cdmx" ? "CDMX" : name)}
               </Link>
             </li>
           ))}
-          <li>
+          <li className="shrink-0">
             <Link href={`/ciudades/${city}`} className="chip bg-paper transition-colors hover:bg-acid">
               Todas las promos de {name}
             </Link>
@@ -115,10 +115,10 @@ export default async function CityGroupPage({ params }: PageProps<"/ciudades/[sl
         </ul>
       )}
 
-      <ul className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <ul className="mt-5 grid grid-cols-1 gap-3 sm:mt-12 sm:gap-5 sm:grid-cols-2 lg:grid-cols-3">
         {all.flatMap((p, i) => [
           <li key={p.slug} className={i > 8 ? "lazy-paint" : undefined}>
-            <PromoCard promo={p} />
+            <PromoCard promo={p} place={{ state, city }} />
           </li>,
           ...(i === 5 && all.length > 9 ? [<li key="plan" className="col-span-full"><PlanCta /></li>] : []),
         ])}

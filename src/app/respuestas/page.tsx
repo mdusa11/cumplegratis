@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 
 export default function Respuestas() {
   return (
-    <div className="mx-auto max-w-4xl px-5 pt-32 pb-24 sm:px-8 md:pt-40">
+    <div className="mx-auto max-w-4xl px-5 pt-26 pb-24 sm:px-8 md:pt-40">
       <p className="mono-tag">Respuestas</p>
       <h1 className="display mt-3 text-[clamp(2.6rem,7vw,5.5rem)]">
         <SplitText text="Preguntas sobre regalos de cumpleaños en México," className="block" />

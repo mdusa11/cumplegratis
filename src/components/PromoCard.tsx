@@ -2,23 +2,22 @@
 
 import Link from "next/link";
 import { Icon } from "./Icon";
-import { motion, useMotionValue, useSpring } from "motion/react";
-import type { MouseEvent, PointerEvent } from "react";
+import { useRef, type MouseEvent, type PointerEvent } from "react";
 import { BenefitBadge } from "./BenefitBadge";
 import { useLocation } from "./LocationProvider";
 import { useOpenPromo } from "./PromoSheet";
 import { availability } from "@/lib/availability";
-import { CATEGORIES, GROUPS, WINDOW_LABEL, coverageLabel, expiryLabel, isEverywhere, groupOf, quickRules, ruleIcon, type Promo } from "@/lib/promo-meta";
+import { CATEGORIES, GROUPS, WINDOW_LABEL, coverageIn, coverageLabel, expiryLabel, isEverywhere, groupOf, quickRules, ruleIcon, type Promo } from "@/lib/promo-meta";
+import type { CitySlug, StateCode } from "@/lib/places";
 import { cn } from "@/lib/site";
 
 const MAX_BULLETS = 3;
+// En celular la tarjeta va compacta: caben dos o tres por pantalla en vez de una y media.
+const MAX_BULLETS_MOBILE = 2;
 
 /** Tarjeta con inclinación 3D; al tocarla abre el panel de detalles (Cmd/Ctrl+clic abre la página). */
-export function PromoCard({ promo }: { promo: Promo }) {
-  const rx = useMotionValue(0);
-  const ry = useMotionValue(0);
-  const rotateX = useSpring(rx, { stiffness: 260, damping: 20 });
-  const rotateY = useSpring(ry, { stiffness: 260, damping: 20 });
+export function PromoCard({ promo, place }: { promo: Promo; /** En páginas de ciudad o estado: la cobertura se cuenta desde ahí. */ place?: { state: StateCode; city?: CitySlug } }) {
+  const box = useRef<HTMLDivElement>(null);
   const openPromo = useOpenPromo();
   const { location } = useLocation();
   const cat = CATEGORIES[promo.category];
@@ -31,14 +30,14 @@ export function PromoCard({ promo }: { promo: Promo }) {
   const dim = avail === "fuera" && "opacity-70 transition-opacity group-hover:opacity-100";
 
   const tilt = (e: PointerEvent<HTMLElement>) => {
-    if (e.pointerType !== "mouse") return;
+    if (e.pointerType !== "mouse" || !box.current) return;
     const r = e.currentTarget.getBoundingClientRect();
-    ry.set(((e.clientX - r.left) / r.width - 0.5) * 10);
-    rx.set(-((e.clientY - r.top) / r.height - 0.5) * 10);
+    const x = -((e.clientY - r.top) / r.height - 0.5) * 10;
+    const y = ((e.clientX - r.left) / r.width - 0.5) * 10;
+    box.current.style.transform = `perspective(900px) rotateX(${x}deg) rotateY(${y}deg)`;
   };
   const reset = () => {
-    rx.set(0);
-    ry.set(0);
+    if (box.current) box.current.style.transform = "";
   };
   const open = (e: MouseEvent) => {
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
@@ -47,20 +46,22 @@ export function PromoCard({ promo }: { promo: Promo }) {
   };
 
   return (
-    <motion.div style={{ rotateX, rotateY, transformPerspective: 900 }} whileTap={{ scale: 0.97 }} className="h-full min-w-0">
+    <div ref={box} className="h-full min-w-0 transition-[transform,scale] duration-200 ease-out active:scale-[0.97]">
       <Link
         href={`/promos/${promo.slug}`}
+        // Al tocarla se abre el panel, no la página: precargar la ficha de cada tarjeta visible era descarga perdida.
+        prefetch={false}
         data-cursor="Ver"
         onClick={open}
         onPointerMove={tilt}
         onPointerLeave={reset}
         className={cn(
-          "card group relative flex h-full flex-col overflow-hidden bg-paper p-5 transition-[box-shadow,opacity] duration-200 hover:shadow-hard-lg",
+          "card group relative flex h-full flex-col overflow-hidden bg-paper p-4 transition-[box-shadow,opacity] duration-200 hover:shadow-hard-lg sm:p-5",
         )}
       >
         <span
           aria-hidden
-          className="absolute -top-16 -right-16 size-40 rounded-full border-[2.5px] border-ink transition-transform duration-500 ease-[var(--ease-out-expo)] group-hover:scale-[2.6]"
+          className="absolute -top-14 -right-14 size-32 rounded-full border-[2.5px] border-ink transition-transform duration-500 ease-[var(--ease-out-expo)] group-hover:scale-[2.6] sm:-top-16 sm:-right-16 sm:size-40"
           style={{ background: group.color }}
         />
         <div className={cn("relative flex items-start justify-between gap-3", dim)}>
@@ -69,34 +70,35 @@ export function PromoCard({ promo }: { promo: Promo }) {
           </span>
           <BenefitBadge type={promo.benefitType} />
         </div>
-        <h3 className={cn("display relative mt-7 line-clamp-2 text-5xl break-words sm:text-[3.4rem]", dim)}>{promo.brand.replace(/\s*\([^)]*\)/g, "")}</h3>
-        <p className={cn("relative mt-2 text-lg leading-snug font-bold", dim)}>{promo.benefit}</p>
+        <h3 className={cn("display relative mt-2 line-clamp-2 pt-[0.06em] pr-14 text-[2.1rem] leading-none break-words sm:mt-7 sm:pr-0 sm:text-[3.4rem]", dim)}>{promo.brand.replace(/\s*\([^)]*\)/g, "")}</h3>
+        <p className={cn("relative mt-1 leading-snug font-bold sm:mt-2 sm:text-lg", dim)}>{promo.benefit}</p>
 
         {bullets.length > 0 && (
-          <div className={cn("relative mt-4 rounded-2xl border-2 border-dashed border-ink/40 bg-paper/70 p-3", dim)}>
-            <p className="mono-tag mb-1.5 !text-[0.65rem]">Necesitas</p>
+          <div className={cn("relative mt-2.5 sm:mt-4 sm:rounded-2xl sm:border-2 sm:border-dashed sm:border-ink/40 sm:bg-paper/70 sm:p-3", dim)}>
+            <p className="mono-tag mb-1.5 !text-[0.65rem] max-sm:sr-only">Necesitas</p>
             <ul className="space-y-1">
               {bullets.slice(0, MAX_BULLETS).map((b, i) => (
                 <li
                   key={b}
-                  className="flex gap-2 text-sm leading-snug transition-transform duration-300 group-hover:translate-x-1"
+                  className={cn("flex gap-2 text-sm leading-snug transition-transform duration-300 group-hover:translate-x-1", i >= MAX_BULLETS_MOBILE && "max-sm:hidden")}
                   style={{ transitionDelay: `${i * 40}ms` }}
                 >
                   <Icon name={ruleIcon(b)} className="!size-5" />
-                  <span>{b}</span>
+                  <span className="max-sm:line-clamp-1">{b}</span>
                 </li>
               ))}
             </ul>
-            {bullets.length > MAX_BULLETS && <p className="mt-1 pl-7 text-xs font-bold">+{bullets.length - MAX_BULLETS} más · toca para ver todo</p>}
+            {bullets.length > MAX_BULLETS_MOBILE && <p className="mt-1 pl-7 text-xs font-bold sm:hidden">+{bullets.length - MAX_BULLETS_MOBILE} más · toca para ver todo</p>}
+            {bullets.length > MAX_BULLETS && <p className="mt-1 pl-7 text-xs font-bold max-sm:hidden">+{bullets.length - MAX_BULLETS} más · toca para ver todo</p>}
           </div>
         )}
 
-        <div className="relative mt-auto flex flex-wrap gap-2 pt-5">
+        <div className="relative mt-auto flex flex-wrap gap-1.5 pt-3 sm:gap-2 sm:pt-5">
           <span className="chip bg-paper">
             <Icon name="calendar" /> {WINDOW_LABEL[promo.window]}
           </span>
           <span className={cn("chip max-w-full !whitespace-normal leading-tight", local ? "bg-sun" : "bg-paper")}>
-            <Icon name={isEverywhere(promo) ? "mexico" : "pin"} /> {coverageLabel(promo)}
+            <Icon name={isEverywhere(promo) ? "mexico" : "pin"} /> {place ? coverageIn(promo, place) : coverageLabel(promo)}
           </span>
           {avail === "fuera" && <span className="chip bg-hot">Fuera de tu zona</span>}
           {(avail === "tu-ciudad" || avail === "cerca") && <span className="chip bg-acid">✓ Cerca de ti</span>}
@@ -109,6 +111,6 @@ export function PromoCard({ promo }: { promo: Promo }) {
           {promo.confidence === "baja" && <span className="chip border-dashed bg-paper">Sin confirmar</span>}
         </div>
       </Link>
-    </motion.div>
+    </div>
   );
 }

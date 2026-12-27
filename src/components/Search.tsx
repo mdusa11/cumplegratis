@@ -20,7 +20,8 @@ const MAX = 40;
 const SUGGESTIONS = ["Starbucks", "Cine", "Pastel", "Spa", "Hamburguesa", "Tepic", "Sin registro"];
 
 // Sin apóstrofes, puntos ni guiones: «dominos» encuentra Domino's y «mcdonalds» McDonald's.
-const norm = (s: string) => normalize(s).replace(/['’‘`.\-]/g, "");
+// Sin emojis ni signos: «🚨 carolina» no encontraba nada.
+const norm = (s: string) => normalize(s).replace(/['’‘`.\-]/g, "").replace(/[^\p{L}\p{N}\s&+/$%]/gu, " ").replace(/\s+/g, " ").trim();
 
 function editDistance(a: string, b: string) {
   let prev = Array.from({ length: b.length + 1 }, (_, i) => i);

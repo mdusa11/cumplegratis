@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 export default function Guias() {
   return (
-    <div className="mx-auto max-w-6xl px-5 pt-32 pb-24 sm:px-8 md:pt-40">
+    <div className="mx-auto max-w-6xl px-5 pt-26 pb-24 sm:px-8 md:pt-40">
       <p className="mono-tag">Guías</p>
       <h1 className="display mt-3 text-[clamp(4rem,12vw,10rem)]">
         <SplitText text="Saca todo" className="block" />

@@ -24,7 +24,7 @@ export function Reveal({ children, delay = 0, className, y = 40 }: { children: R
 /** Texto cuyas palabras se "encienden" conforme haces scroll. */
 export function ScrollWords({ text, className }: { text: string; className?: string }) {
   const ref = useRef<HTMLParagraphElement>(null);
-  const { scrollYProgress } = useScroll({ target: ref, offset: ["start 0.85", "end 0.45"] });
+  const { scrollYProgress } = useScroll({ target: ref, offset: ["start 0.9", "end 0.6"] });
   const words = text.split(" ");
   return (
     <p ref={ref} className={cn("flex flex-wrap", className)}>
@@ -38,7 +38,7 @@ export function ScrollWords({ text, className }: { text: string; className?: str
 }
 
 function Word({ children, progress, range }: { children: string; progress: MotionValue<number>; range: [number, number] }) {
-  const opacity = useTransform(progress, range, [0.12, 1]);
+  const opacity = useTransform(progress, range, [0.25, 1]);
   const highlight = children.startsWith("*");
   const word = highlight ? children.slice(1) : children;
   return (

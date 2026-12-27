@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 export default function MonthsPage() {
   return (
-    <div className="mx-auto max-w-7xl px-5 pt-32 pb-24 sm:px-8 md:pt-40">
+    <div className="mx-auto max-w-7xl px-5 pt-26 pb-24 sm:px-8 md:pt-40">
       <NextMonthBanner {...nextMonthReach()} className="mb-8" />
       <p className="mono-tag">12 meses</p>
       <h1 className="display mt-3 text-[clamp(4rem,13vw,11rem)]">

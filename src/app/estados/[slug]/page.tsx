@@ -73,7 +73,7 @@ export default async function StatePage({ params }: PageProps<"/estados/[slug]">
   ];
 
   return (
-    <div className="mx-auto max-w-7xl px-5 pt-32 pb-24 sm:px-8 md:pt-40">
+    <div className="mx-auto max-w-7xl px-5 pt-26 pb-24 sm:px-8 md:pt-40">
       <nav className="mono-tag flex gap-2" aria-label="Migas">
         <Link href="/ciudades" className="-my-3.5 inline-block py-3.5 underline-offset-4 hover:underline">
           Ciudades
@@ -81,12 +81,12 @@ export default async function StatePage({ params }: PageProps<"/estados/[slug]">
         <span>/</span>
         <span>{name}</span>
       </nav>
-      <h1 className="display mt-4 text-[clamp(3.6rem,11vw,10rem)]">
+      <h1 className="display mt-2 text-[clamp(3rem,11vw,10rem)] sm:mt-4">
         <SplitText text="Promos de cumple en" className="block text-[0.45em]" />
         <SplitText text={name} delay={0.25} className="block text-hot" />
       </h1>
-      <p className="mt-8 max-w-2xl text-xl font-medium">
-        <b className="display text-4xl">
+      <p className="mt-4 max-w-2xl text-base font-medium sm:mt-8 sm:text-xl">
+        <b className="display text-2xl sm:text-4xl">
           <CountUp value={local.length + national.length} />
         </b>{" "}
         promociones de cumpleaños en {name}: {national.length} cadenas y {local.length} {local.length === 1 ? "negocio local" : "negocios locales"}
@@ -94,12 +94,12 @@ export default async function StatePage({ params }: PageProps<"/estados/[slug]">
       </p>
 
       {cities.length > 0 && (
-        <nav className="mt-8" aria-label={`Ciudades de ${name}`}>
-          <p className="mono-tag">Por ciudad</p>
-          <ul className="mt-3 flex flex-wrap gap-2">
+        <nav className="mt-4 sm:mt-8" aria-label={`Ciudades de ${name}`}>
+          <p className="mono-tag max-sm:sr-only">Por ciudad</p>
+          <ul className="-mx-5 flex gap-2 overflow-x-auto px-5 pb-1 sm:mx-0 sm:mt-3 sm:flex-wrap sm:px-0">
             {cities.map((c) => (
-              <li key={c}>
-                <Link href={`/ciudades/${c}`} className="chip bg-paper transition-colors hover:bg-acid">
+              <li key={c} className="shrink-0">
+                <Link prefetch={false} href={`/ciudades/${c}`} className="chip bg-paper transition-colors hover:bg-acid">
                   {CITIES[c].name} <span className="rounded-full bg-ink px-1.5 text-xs text-paper">{promosInCity(c).local.length}</span>
                 </Link>
               </li>
@@ -109,13 +109,13 @@ export default async function StatePage({ params }: PageProps<"/estados/[slug]">
       )}
 
       {local.length > 0 && (
-        <section className="mt-16">
-          <TitleReveal text={`Solo en *${name}`} className="text-5xl sm:text-7xl" />
-          <p className="mt-3 text-lg font-medium">Negocios locales y cadenas regionales del estado.</p>
-          <ul className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <section className="mt-8 sm:mt-16">
+          <TitleReveal text={`*Regalos en ${name}`} className="text-4xl sm:text-7xl" />
+          <p className="mt-1 font-medium sm:mt-3 sm:text-lg">Negocios locales y cadenas con sucursal en el estado.</p>
+          <ul className="mt-4 grid grid-cols-1 gap-3 sm:mt-8 sm:gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {local.flatMap((p, i) => [
               <li key={p.slug} className="lazy-paint">
-                <PromoCard promo={p} />
+                <PromoCard promo={p} place={{ state: code }} />
               </li>,
               ...(i === 5 && local.length > 6 ? [<li key="plan" className="col-span-full"><PlanCta /></li>] : []),
             ])}
@@ -126,13 +126,13 @@ export default async function StatePage({ params }: PageProps<"/estados/[slug]">
       {local.length <= 6 && <PlanCta className="mt-16" />}
       <AdSlot className="mt-16" />
 
-      <section className="mt-16">
-        <TitleReveal text="Las *cadenas de siempre" className="text-5xl sm:text-7xl" />
-        <p className="mt-3 text-lg font-medium">Primero las que tienen sucursal en {name}; luego las que se cobran en línea o en todo el país.</p>
-        <ul className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <section className="mt-12 sm:mt-16">
+        <TitleReveal text="Las *cadenas de siempre" className="text-4xl sm:text-7xl" />
+        <p className="mt-1 font-medium sm:mt-3 sm:text-lg">Primero las que tienen sucursal en {name}; luego las que se cobran en línea o en todo el país.</p>
+        <ul className="mt-4 grid grid-cols-1 gap-3 sm:gap-5 sm:mt-8 sm:grid-cols-2 lg:grid-cols-3">
           {national.slice(0, NATIONAL_CARDS).map((p) => (
             <li key={p.slug} className="lazy-paint">
-              <PromoCard promo={p} />
+              <PromoCard promo={p} place={{ state: code }} />
             </li>
           ))}
         </ul>
@@ -140,7 +140,7 @@ export default async function StatePage({ params }: PageProps<"/estados/[slug]">
           <ul className="card mt-8 grid grid-cols-1 gap-x-8 bg-paper px-5 py-2 sm:grid-cols-2 lg:grid-cols-3">
             {national.slice(NATIONAL_CARDS).map((p) => (
               <li key={p.slug} className="border-b-2 border-ink/10">
-                <Link href={`/promos/${p.slug}`} className="block py-3 hover:text-hot">
+                <Link prefetch={false} href={`/promos/${p.slug}`} className="block py-3 hover:text-hot">
                   <b className="display block text-2xl">{p.brand}</b>
                   <span className="text-base font-medium">{p.benefit}</span>
                 </Link>

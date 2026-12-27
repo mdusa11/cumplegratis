@@ -35,7 +35,7 @@ export default async function GuidePage({ params }: PageProps<"/guias/[slug]">) 
   const others = GUIDES.filter((o) => o.slug !== g.slug);
 
   return (
-    <article className="mx-auto max-w-4xl px-5 pt-32 pb-24 sm:px-8 md:pt-40">
+    <article className="mx-auto max-w-4xl px-5 pt-26 pb-24 sm:px-8 md:pt-40">
       <nav className="mono-tag flex gap-2" aria-label="Migas">
         <Link href="/guias" className="-my-3.5 inline-block py-3.5 underline-offset-4 hover:underline">
           Guías

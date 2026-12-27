@@ -202,7 +202,10 @@ html[data-bday] .when-no-bday, html:not([data-bday]) .when-bday { display: none;
 
 .lazy-paint {
   content-visibility: auto;
-  contain-intrinsic-size: auto 440px;
+  contain-intrinsic-size: auto 240px;
+}
+@media (min-width: 640px) {
+  .lazy-paint { contain-intrinsic-size: auto 440px; }
 }
 /* content-visibility recorta lo que sale de la caja: sin este margen interno se cortaba la sombra de las tarjetas. */
 .lazy-paint:not(.card) {

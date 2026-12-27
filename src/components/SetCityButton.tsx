@@ -19,7 +19,7 @@ export function SetCityButton({ city }: { city: CitySlug }) {
         saveLocation({ state: CITIES[city].state, city });
         burst({ x: e.clientX / window.innerWidth, y: e.clientY / window.innerHeight });
       }}
-      className="btn btn-ink disabled:bg-acid disabled:text-ink"
+      className="btn btn-ink max-sm:!px-4 max-sm:!py-2 max-sm:!text-base disabled:bg-acid disabled:text-ink"
     >
       {mine ? (
         "✓ Es tu ciudad"

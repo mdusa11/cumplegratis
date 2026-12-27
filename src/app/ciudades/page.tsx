@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 export default function CitiesPage() {
   const states = (Object.keys(STATES) as StateCode[]).sort((a, b) => STATES[a].name.localeCompare(STATES[b].name, "es"));
   return (
-    <div className="mx-auto max-w-7xl px-5 pt-32 pb-24 sm:px-8 md:pt-40">
+    <div className="mx-auto max-w-7xl px-5 pt-26 pb-24 sm:px-8 md:pt-40">
       <p className="mono-tag">{Object.keys(CITIES).length} ciudades · 32 estados</p>
       <h1 className="display mt-3 text-[clamp(4rem,13vw,11rem)]">
         <SplitText text="Tu ciudad," className="block" />

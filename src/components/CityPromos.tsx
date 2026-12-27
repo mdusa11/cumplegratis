@@ -1,11 +1,11 @@
 "use client";
 
-import Link from "next/link";
 import { useMemo, useState, type ReactNode } from "react";
 import { AdSlot } from "./Ads";
 import { ChannelFilter } from "./ChannelFilter";
 import { countChannels, type ChannelPick } from "@/lib/channels";
 import { Icon } from "./Icon";
+import { PlanCta } from "./PlanCta";
 import { PromoCard } from "./PromoCard";
 import { TitleReveal } from "./fx";
 import { channel } from "@/lib/availability";
@@ -50,13 +50,20 @@ export function CityPromos({ city, state, name, initial }: Props) {
     .sort((a, b) => groupOrder.indexOf(CATEGORIES[a].group) - groupOrder.indexOf(CATEGORIES[b].group));
 
   const sectionOf = (list: Promo[] | undefined, init: CityInitial["local"]) =>
-    data ? { total: list!.filter((p) => shown.has(p.slug)).length, cards: list!.filter((p) => shown.has(p.slug)).map((p) => ({ key: p.slug, node: <PromoCard promo={p} /> })) } : { total: init.total, cards: init.first };
+    data ? { total: list!.filter((p) => shown.has(p.slug)).length, cards: list!.filter((p) => shown.has(p.slug)).map((p) => ({ key: p.slug, node: <PromoCard promo={p} place={loc} /> })) } : { total: init.total, cards: init.first };
   const local = sectionOf(data?.local, initial.local);
   const national = sectionOf(data?.national, initial.national);
 
+  // Quien pone su fecha aquí ve su plan ya con esta ciudad.
+  const plan = (
+    <div onSubmitCapture={() => saveLocation({ state, city })}>
+      <PlanCta />
+    </div>
+  );
+
   return (
     <div onPointerDownCapture={go} onFocusCapture={go}>
-      <div className="mt-10 border-y-[2.5px] border-ink py-4">
+      <div className="mt-4 border-y-[2.5px] border-ink py-3 sm:mt-10 sm:py-4">
         <div className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1" role="group" aria-label="Tipo de lugar">
           <Pill active={!cat} onClick={() => setCat(null)}>
             Todo<Count active={!cat}>{total}</Count>
@@ -72,23 +79,21 @@ export function CityPromos({ city, state, name, initial }: Props) {
             );
           })}
         </div>
-        <div className="mt-3">
+        <div className="mt-2 sm:mt-3">
           <ChannelFilter id="city-channel" value={chan} onChange={setChan} counts={chanCounts} />
         </div>
-        <Link href="/mi-cumple" onClick={() => saveLocation({ state, city })} className="max-w-full whitespace-normal text-center btn btn-acid mt-4">
-          Armar mi plan en {name} <Icon name="party" />
-        </Link>
       </div>
 
       {local.total > 0 && (
-        <Section title={`Solo en ${name} y *alrededores`} hint="Negocios locales y cadenas regionales: las que casi nadie conoce." section={local} go={go} />
+        <Section title={`*Regalos en ${name}`} hint="Negocios locales y cadenas con sucursal aquí o muy cerca." section={local} go={go} plan={plan} />
       )}
-      {local.total > 0 && <AdSlot className="mt-24" />}
+      {local.total > 0 && <AdSlot className="mt-12 sm:mt-24" />}
       <Section
         title="Las *favoritas de siempre"
         hint={`Cadenas que todos conocen: primero las que tienen sucursal en ${name}, luego las que se cobran en línea o en todo el país.`}
         section={national}
         go={go}
+        plan={local.total === 0 ? plan : null}
       />
       {local.total === 0 && <AdSlot className="mt-16" />}
       {data && shown.size === 0 && (
@@ -111,21 +116,22 @@ export function CityPromos({ city, state, name, initial }: Props) {
 }
 
 // El HTML trae las primeras 24 de cada sección (con enlaces a sus fichas); «Ver las restantes» baja el resto.
-function Section({ title, hint, section, go }: { title: string; hint: string; section: { total: number; cards: Card[] }; go: () => void }) {
+function Section({ title, hint, section, go, plan }: { title: string; hint: string; section: { total: number; cards: Card[] }; go: () => void; plan: ReactNode }) {
   const [open, setOpen] = useState(false);
   if (section.total === 0) return null;
   const extra = section.total - PAGE;
   const cards = open ? section.cards : section.cards.slice(0, PAGE);
   return (
-    <section className="mt-20">
-      <TitleReveal text={title} className="text-5xl sm:text-7xl" />
-      <p className="mt-3 text-lg font-medium">{hint}</p>
-      <ul className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-        {cards.map((c) => (
+    <section className="mt-7 sm:mt-20">
+      <TitleReveal text={title} className="text-4xl sm:text-7xl" />
+      <p className="mt-1 font-medium sm:mt-3 sm:text-lg">{hint}</p>
+      <ul className="mt-4 grid grid-cols-1 gap-3 sm:mt-8 sm:gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        {cards.flatMap((c, i) => [
           <li key={c.key} className="lazy-paint">
             {c.node}
-          </li>
-        ))}
+          </li>,
+          ...(plan && i === Math.min(5, cards.length - 1) ? [<li key="plan" className="col-span-full">{plan}</li>] : []),
+        ])}
       </ul>
       {extra > 0 && (
         <button

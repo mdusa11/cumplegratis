@@ -43,7 +43,7 @@ export default async function CityPage({ params }: PageProps<"/ciudades/[slug]">
   const { name, state } = CITIES[slug];
   const { local, national } = promosInCity(slug);
   const loc = { state, city: slug };
-  const cards = (list: typeof local) => list.slice(0, PAGE_SIZE).map((p) => ({ key: p.slug, node: <PromoCard promo={p} /> }));
+  const cards = (list: typeof local) => list.slice(0, PAGE_SIZE).map((p) => ({ key: p.slug, node: <PromoCard promo={p} place={loc} /> }));
   // Texto propio de cada ciudad (marcas y categorías locales) para que ninguna página sea copia de otra.
   // Los ejemplos, de negocios de la ciudad antes que de cadenas regionales: son los que no conoces.
   const own = (p: (typeof local)[number]) => p.coverage === "ciudades" && p.cities.length <= 2;
@@ -76,23 +76,23 @@ export default async function CityPage({ params }: PageProps<"/ciudades/[slug]">
   const stateName = STATES[state].name;
 
   return (
-    <div className="mx-auto max-w-7xl px-5 pt-32 pb-24 sm:px-8 md:pt-40">
+    <div className="mx-auto max-w-7xl px-5 pt-26 pb-24 sm:px-8 md:pt-40">
       <nav className="mono-tag flex gap-2" aria-label="Migas">
         <Link href="/ciudades" className="-my-3.5 inline-block py-3.5 underline-offset-4 hover:underline">
           Ciudades
         </Link>
         <span>/</span>
-        <Link href={`/estados/${STATE_SLUG[state]}`} className="-my-3.5 inline-block py-3.5 underline-offset-4 hover:underline">
+        <Link prefetch={false} href={`/estados/${STATE_SLUG[state]}`} className="-my-3.5 inline-block py-3.5 underline-offset-4 hover:underline">
           {STATES[state].name}
         </Link>
       </nav>
-      <h1 className="display mt-4 text-[clamp(3.6rem,11vw,10rem)]">
+      <h1 className="display mt-2 text-[clamp(3rem,11vw,10rem)] sm:mt-4">
         <SplitText text="Promos de cumple en" className="block text-[0.45em]" />
         <SplitText text={name} delay={0.25} className="block text-hot" />
       </h1>
-      <div className="mt-8 flex flex-wrap items-center gap-6">
-        <p className="max-w-2xl text-xl font-medium">
-          <b className="display text-4xl">
+      <div className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-3 sm:mt-8">
+        <p className="max-w-2xl text-base font-medium sm:text-xl">
+          <b className="display text-2xl sm:text-4xl">
             <CountUp value={local.length + national.length} />
           </b>{" "}
           lugares te regalan algo en tu cumpleaños en {name}: {national.length} cadenas que ya conoces y {local.length}{" "}
@@ -103,10 +103,10 @@ export default async function CityPage({ params }: PageProps<"/ciudades/[slug]">
         <SetCityButton city={slug} />
       </div>
       {cityGroups(slug).length > 0 && (
-        <ul className="mt-6 flex flex-wrap gap-2">
+        <ul className="-mx-5 mt-4 flex gap-2 overflow-x-auto px-5 pb-1 sm:mx-0 sm:mt-6 sm:flex-wrap sm:px-0">
           {cityGroups(slug).map((g) => (
-            <li key={g}>
-              <Link href={`/ciudades/${slug}/${GROUP_PAGE[g].slug}`} className="chip max-w-full !whitespace-normal bg-paper leading-tight transition-colors hover:bg-acid">
+            <li key={g} className="shrink-0">
+              <Link prefetch={false} href={`/ciudades/${slug}/${GROUP_PAGE[g].slug}`} className="chip max-w-full !whitespace-normal bg-paper leading-tight transition-colors hover:bg-acid">
                 {GROUP_PAGE[g].short} en {slug === "cdmx" ? "CDMX" : name}
               </Link>
             </li>

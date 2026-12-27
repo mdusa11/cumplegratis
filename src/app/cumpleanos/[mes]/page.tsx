@@ -60,7 +60,7 @@ export default async function MonthPage({ params }: PageProps<"/cumpleanos/[mes]
   ];
 
   return (
-    <div className="mx-auto max-w-7xl px-5 pt-32 pb-24 sm:px-8 md:pt-40">
+    <div className="mx-auto max-w-7xl px-5 pt-26 pb-24 sm:px-8 md:pt-40">
       <nav className="mono-tag flex gap-2" aria-label="Migas">
         <Link href="/cumpleanos" className="-my-3.5 inline-block py-3.5 underline-offset-4 hover:underline">
           Por mes
@@ -68,23 +68,23 @@ export default async function MonthPage({ params }: PageProps<"/cumpleanos/[mes]
         <span>/</span>
         <span>{capital(name)}</span>
       </nav>
-      <h1 className="display mt-4 text-[clamp(3.6rem,11vw,10rem)]">
+      <h1 className="display mt-2 text-[clamp(3rem,11vw,10rem)] sm:mt-4">
         <SplitText text="¿Cumples en" className="block text-[0.45em]" />
         <SplitText text={`${name}?`} delay={0.25} className="block text-hot" />
       </h1>
-      <p className="mt-8 max-w-3xl text-xl font-medium">
+      <p className="mt-4 max-w-3xl font-medium sm:mt-8 sm:text-xl">
         Esto te regalan en tu cumpleaños en {name} {year}: {total} promociones en México, {free.length} totalmente gratis. {MONTH_NOTE[m]}
       </p>
-      <Link href="/mi-cumple" className="btn btn-ink mt-8">
+      <Link href="/mi-cumple" className="btn btn-ink mt-5 sm:mt-8">
         Armar mi plan de {name}
       </Link>
 
-      <section className="mt-20">
-        <TitleReveal text="Hasta cuándo *registrarte" className="text-5xl sm:text-7xl" />
-        <p className="mt-3 max-w-3xl text-lg font-medium">
+      <section className="mt-10 sm:mt-20">
+        <TitleReveal text="Hasta cuándo *registrarte" className="text-4xl sm:text-7xl" />
+        <p className="mt-1 max-w-3xl font-medium sm:mt-3 sm:text-lg">
           Las marcas que piden registro y la fecha límite si cumples el 1 o el último día de {name} {year}. Cuando la marca no publica la anticipación usamos 30 días para ir a la segura.
         </p>
-        <div className="card mt-8 bg-paper p-2 sm:p-4">
+        <div className="card mt-4 bg-paper p-2 sm:mt-8 sm:p-4">
           <ul className="divide-y divide-ink/15 sm:hidden">
             {deadlines.map((d) => (
               <li key={d.promo.slug} className="p-2 py-3">
@@ -141,10 +141,10 @@ export default async function MonthPage({ params }: PageProps<"/cumpleanos/[mes]
 
       <AdSlot className="mt-16" />
 
-      <section className="mt-16">
-        <TitleReveal text={`Para cobrar *todo ${name}`} className="text-5xl sm:text-7xl" />
-        <p className="mt-3 text-lg font-medium">Promos verificadas que valen durante todo tu mes de cumpleaños.</p>
-        <ul className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <section className="mt-10 sm:mt-16">
+        <TitleReveal text={`Para cobrar *todo ${name}`} className="text-4xl sm:text-7xl" />
+        <p className="mt-1 font-medium sm:mt-3 sm:text-lg">Promos verificadas que valen durante todo tu mes de cumpleaños.</p>
+        <ul className="mt-4 grid grid-cols-1 gap-3 sm:mt-8 sm:gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {wholeMonth.slice(0, 18).map((p) => (
             <li key={p.slug} className="lazy-paint">
               <PromoCard promo={p} />
@@ -153,10 +153,10 @@ export default async function MonthPage({ params }: PageProps<"/cumpleanos/[mes]
         </ul>
       </section>
 
-      <section className="mt-16">
-        <TitleReveal text="Sin *registro previo" className="text-5xl sm:text-7xl" />
-        <p className="mt-3 text-lg font-medium">Llegas en tu cumpleaños con tu identificación y listo.</p>
-        <ul className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      <section className="mt-10 sm:mt-16">
+        <TitleReveal text="Sin *registro previo" className="text-4xl sm:text-7xl" />
+        <p className="mt-1 font-medium sm:mt-3 sm:text-lg">Llegas en tu cumpleaños con tu identificación y listo.</p>
+        <ul className="mt-4 grid grid-cols-1 gap-3 sm:mt-8 sm:gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {noSignup.slice(0, 12).map((p) => (
             <li key={p.slug} className="lazy-paint">
               <PromoCard promo={p} />

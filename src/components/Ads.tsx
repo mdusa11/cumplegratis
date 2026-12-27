@@ -42,7 +42,7 @@ export function CookieBanner() {
         >
           <p className="min-w-0 flex-1 basis-52 text-sm leading-snug font-medium">
             <b>Gratis gracias a anuncios.</b> Google usa cookies; si no aceptas, verás anuncios genéricos.{" "}
-            <Link href="/privacidad#publicidad" className="underline underline-offset-2">
+            <Link prefetch={false} href="/privacidad#publicidad" className="underline underline-offset-2">
               Más info
             </Link>
           </p>

@@ -259,14 +259,14 @@ export function Catalog({ total, channels, children }: { total: number; channels
         <ChannelFilter id="catalog-channel" value={chan} onChange={setChan} counts={all ? chanCounts : channels} />
       </div>
 
-      <div className="mt-6 flex flex-wrap items-end justify-between gap-x-4 gap-y-3">
-        <p className="display text-4xl sm:text-5xl">
+      <div className="mt-4 flex flex-wrap items-end justify-between gap-x-2 gap-y-3 max-sm:items-center sm:mt-6 sm:gap-x-4">
+        <p className="display text-[1.7rem] leading-none sm:text-5xl">
           <AnimatedCount value={count} /> {count === 1 ? "promo" : "promos"}
           {location && !everywhere && <span className="text-hot"> cerca de {locationName(location).split(",")[0]}</span>}
         </p>
         <div className="flex flex-wrap items-center gap-3">
           <label className="flex items-center gap-2 font-semibold">
-            <span className="mono-tag">Ordenar</span>
+            <span className="mono-tag max-sm:sr-only">Ordenar</span>
             <span className="relative block">
               <select value={sort} onChange={(e) => setSort(e.target.value as Sort)} className="field cursor-pointer !w-auto !py-2 !pr-9 !text-base !shadow-hard-sm">
                 {SORTS.map((o) => (
@@ -375,7 +375,7 @@ export function Catalog({ total, channels, children }: { total: number; channels
 // Memo: un toque en un filtro no vuelve a pintar las tarjetas hasta que cambia la lista (diferida). Sin reacomodo animado ni salida: medir y animar decenas de tarjetas trababa cada toque en celular.
 const Results = memo(function Results({ visible }: { visible: Promo[] }) {
   return (
-    <ul className="mt-4 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+    <ul className="mt-4 grid grid-cols-1 gap-3 sm:gap-5 sm:grid-cols-2 lg:grid-cols-3">
       {visible.flatMap((p, i) => [
         <motion.li
           key={p.slug}

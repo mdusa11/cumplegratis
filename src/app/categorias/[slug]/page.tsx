@@ -60,7 +60,7 @@ export default async function CategoryPage({ params }: PageProps<"/categorias/[s
   const siblings = (Object.keys(CATEGORIES) as CategoryId[]).filter((k) => k !== c && CATEGORIES[k].group === group);
 
   return (
-    <div className="mx-auto max-w-7xl px-5 pt-32 pb-24 sm:px-8 md:pt-40">
+    <div className="mx-auto max-w-7xl px-5 pt-26 pb-24 sm:px-8 md:pt-40">
       <nav className="mono-tag flex gap-2" aria-label="Migas">
         <Link href="/promos" className="-my-3.5 inline-block py-3.5 underline-offset-4 hover:underline">
           Promos

@@ -11,7 +11,7 @@ import { WhereCard } from "@/components/WhereCard";
 import { ParallaxIcon } from "@/components/ParallaxIcon";
 import { Reveal, SplitText } from "@/components/Reveal";
 import { TitleReveal } from "@/components/fx";
-import { CATEGORIES, CONFIDENCE, GROUPS, WINDOW_LABEL, coverageLabel, getPromo, groupOf, money, promos, recentlyExpired, relatedPromos, signupLabel, days, quickRules, validityText, readableSources, type Promo } from "@/lib/promos";
+import { byProminence, CATEGORIES, CONFIDENCE, GROUPS, WINDOW_LABEL, coverageLabel, getPromo, groupOf, money, promos, recentlyExpired, relatedPromos, signupLabel, days, quickRules, validityText, readableSources, type Promo } from "@/lib/promos";
 import { ReportChange } from "@/components/ReportChange";
 import { breadcrumbs, clip, jsonLd } from "@/lib/site";
 import { DoneToggle, PersonalCard } from "@/components/PromoActions";
@@ -25,6 +25,7 @@ export function generateStaticParams() {
   return [...promos, ...recentlyExpired].map((p) => ({ slug: p.slug }));
 }
 
+const famous = promos.filter((p) => p.benefitType === "gratis" && p.confidence === "alta" && p.coverage === "nacional").sort(byProminence);
 const year = new Date().getFullYear();
 const expiredPromo = (slug: string) => recentlyExpired.find((p) => p.slug === slug);
 const longDate = (iso: string) => new Date(`${iso}T12:00:00`).toLocaleDateString("es-MX", { day: "numeric", month: "long", year: "numeric" });
@@ -102,6 +103,8 @@ export default async function PromoPage({ params }: PageProps<"/promos/[slug]">)
   const group = GROUPS[groupOf(promo)];
   const confidence = CONFIDENCE[promo.confidence];
   const related = relatedPromos(promo);
+  // Lo más conocido y gratis en todo México: quien llega de un buscador lee una ficha y se va sin saber que hay más.
+  const also = famous.filter((p) => p.slug !== promo.slug && !related.includes(p)).slice(0, 4);
   const extras = [
     promo.needsId && "llevar una identificación oficial (INE)",
     promo.companions && `ir con ${promo.companions} ${promo.companions === 1 ? "acompañante" : "acompañantes"}`,
@@ -138,18 +141,18 @@ export default async function PromoPage({ params }: PageProps<"/promos/[slug]">)
 
   return (
     <article>
-      <header className="relative overflow-hidden border-b-[2.5px] border-ink px-5 pt-32 pb-16 sm:px-8 md:pt-40" style={{ background: group.color }}>
+      <header className="relative overflow-hidden border-b-[2.5px] border-ink px-5 pt-26 pb-10 sm:px-8 sm:pb-16 md:pt-40" style={{ background: group.color }}>
         <div className="relative z-10 mx-auto max-w-7xl">
           <nav className="mono-tag flex gap-2" aria-label="Migas">
             <Link href="/promos" className="-my-3.5 inline-block py-3.5 underline-offset-4 hover:underline">
               Promos
             </Link>
             <span>/</span>
-            <Link href={`/categorias/${promo.category}`} className="-my-3.5 inline-block py-3.5 underline-offset-4 hover:underline">
+            <Link prefetch={false} href={`/categorias/${promo.category}`} className="-my-3.5 inline-block py-3.5 underline-offset-4 hover:underline">
               <Icon name={cat.icon} /> {cat.label}
             </Link>
           </nav>
-          <h1 className="mt-6">
+          <h1 className="mt-4 sm:mt-6">
             {/* Se achica si la palabra más larga no cabe en el ancho: así no se parte ni se sale. */}
             <span
               className="display block text-[clamp(4rem,15vw,13rem)]"
@@ -157,7 +160,7 @@ export default async function PromoPage({ params }: PageProps<"/promos/[slug]">)
             >
               <SplitText text={promo.brand} stagger={0.04} />
             </span>
-            <span className="mt-4 block max-w-3xl text-3xl leading-tight font-bold sm:text-4xl">{promo.benefit}
+            <span className="mt-3 block max-w-3xl text-2xl leading-tight font-bold sm:text-4xl">{promo.benefit}
               {/cumple/i.test(promo.benefit) ? "" : " en tu cumpleaños"}
             </span>
           </h1>
@@ -166,23 +169,24 @@ export default async function PromoPage({ params }: PageProps<"/promos/[slug]">)
               <b>Venció el {longDate(promo.validUntil!)}.</b> Todavía no confirmamos si {promo.brand} la renovó. Pregunta en la marca antes de ir; abajo está lo que ofrecía.
             </p>
           )}
-          <div className="mt-8 flex flex-wrap gap-2">
+          <div className="mt-5 flex flex-wrap gap-2 sm:mt-8">
             <BenefitBadge type={promo.benefitType} />
             <span className="chip bg-paper">{WINDOW_LABEL[promo.window]}</span>
             <span className="chip bg-paper">{signupLabel(promo)}</span>
             <span className="chip bg-paper"><Icon name="pin" /> {coverageLabel(promo)}</span>
             {promo.minPurchase && <span className="chip bg-paper">Compra mínima ${promo.minPurchase.toLocaleString("es-MX")}</span>}
           </div>
-          <div className="mt-10 flex flex-wrap gap-3">
+          <div className="mt-6 flex flex-wrap gap-3 sm:mt-10">
             {promo.signupUrl && (
               <a href={promo.signupUrl} target="_blank" rel="noopener noreferrer nofollow" data-promo={promo.slug} {...(promo.program && { "data-register": promo.slug, "data-program": promo.program })} className="btn btn-ink max-w-full !whitespace-normal" data-cursor="Ir">
                 {promo.program ? `Registrarme en ${promo.program}` : "Sitio oficial"} ↗︎
               </a>
             )}
-            <Link href="/mi-cumple" className="btn btn-paper">
-              Armar mi plan de cumpleaños
+            <Link href="/mi-cumple" className="btn btn-paper max-sm:!px-4">
+              <span className="sm:hidden">Armar mi plan</span>
+              <span className="max-sm:hidden">Armar mi plan de cumpleaños</span>
             </Link>
-            <ShareButton path={`/promos/${promo.slug}/`} text={`${promo.brand}: ${promo.benefit} en tu cumpleaños. Así se cobra:`} />
+            <ShareButton path={`/promos/${promo.slug}/`} text={`${promo.brand}: ${promo.benefit} en tu cumpleaños. Así se cobra:`} className="max-sm:!px-4" />
           </div>
           {promo.program && !expired && (
             <div className="mt-6 flex max-w-2xl flex-col items-start gap-3">
@@ -191,7 +195,7 @@ export default async function PromoPage({ params }: PageProps<"/promos/[slug]">)
             </div>
           )}
           <p className="mt-6 text-lg font-bold">
-            <Link href={`/categorias/${promo.category}/`} className="underline underline-offset-4 hover:text-hot">
+            <Link prefetch={false} href={`/categorias/${promo.category}/`} className="underline underline-offset-4 hover:text-hot">
               Más de {cat.label} →
             </Link>
           </p>
@@ -199,10 +203,10 @@ export default async function PromoPage({ params }: PageProps<"/promos/[slug]">)
         <ParallaxIcon name={cat.icon} />
       </header>
 
-      <div className="mx-auto grid max-w-7xl gap-16 px-5 py-20 sm:px-8 lg:grid-cols-[1.5fr_1fr]">
+      <div className="mx-auto grid max-w-7xl gap-10 px-5 py-12 sm:px-8 sm:py-20 lg:gap-16 lg:grid-cols-[1.5fr_1fr]">
         <section>
-          <TitleReveal text="Lo que necesitas" className="text-6xl sm:text-7xl" />
-          <div className="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4">
+          <TitleReveal text="Lo que necesitas" className="text-4xl sm:text-7xl" />
+          <div className="mt-4 grid grid-cols-2 gap-3 sm:mt-8 sm:grid-cols-4">
             {quickRules(promo).map((r, i) => (
               <Reveal key={r.label} delay={i * 0.06} y={24}>
                 <div className="card flex h-full flex-col gap-2 bg-paper p-4">
@@ -213,17 +217,17 @@ export default async function PromoPage({ params }: PageProps<"/promos/[slug]">)
             ))}
           </div>
 
-          <TitleReveal text="Cómo cobrarlo" className="mt-16 text-6xl sm:text-7xl" />
-          <ol className="mt-8 space-y-5">
+          <TitleReveal text="Cómo cobrarlo" className="mt-10 text-4xl sm:mt-16 sm:text-7xl" />
+          <ol className="mt-4 space-y-3 sm:mt-8 sm:space-y-5">
             {stepList.map((s, i) => (
               <li key={s.title}>
-                <Reveal delay={i * 0.08} className="card flex gap-5 bg-paper p-6">
-                  <span className="display flex size-14 shrink-0 items-center justify-center rounded-full border-[2.5px] border-ink bg-acid text-3xl">
+                <Reveal delay={i * 0.08} className="card flex gap-4 bg-paper p-4 sm:gap-5 sm:p-6">
+                  <span className="display flex size-11 shrink-0 items-center justify-center rounded-full border-[2.5px] border-ink bg-acid text-2xl sm:size-14 sm:text-3xl">
                     {i + 1}
                   </span>
                   <div>
-                    <h3 className="display text-3xl">{s.title}</h3>
-                    <p className="mt-1 text-lg">{s.body}</p>
+                    <h3 className="display text-2xl sm:text-3xl">{s.title}</h3>
+                    <p className="mt-1 sm:text-lg">{s.body}</p>
                   </div>
                 </Reveal>
               </li>
@@ -232,13 +236,36 @@ export default async function PromoPage({ params }: PageProps<"/promos/[slug]">)
 
           <AdSlot className="mt-14" />
 
-          <Reveal className="mt-14">
-            <h2 className="display text-5xl">La letra chiquita</h2>
-            <p className="mt-4 text-lg leading-relaxed">{promo.details}</p>
+          {also.length > 0 && (
+            <nav className="mt-10 sm:mt-14" aria-label="Otros regalos de cumpleaños">
+              <h2 className="display text-4xl sm:text-5xl">También te regalan</h2>
+              <ul className="card mt-4 divide-y-2 divide-ink/10 bg-paper px-4">
+                {also.map((p) => (
+                  <li key={p.slug}>
+                    <Link href={`/promos/${p.slug}`} prefetch={false} className="group flex items-center gap-3 py-3">
+                      <Icon name={CATEGORIES[p.category].icon} className="!size-7 shrink-0" />
+                      <span className="min-w-0 flex-1">
+                        <b className="display block text-2xl group-hover:text-hot">{plainBrand(p.brand)}</b>
+                        <span className="block leading-snug font-medium">{p.benefit}</span>
+                      </span>
+                      <span aria-hidden className="text-xl transition-transform group-hover:translate-x-1">→</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+              <Link href="/promos?tipo=gratis" className="mt-3 inline-block py-2 font-bold underline underline-offset-4 hover:text-hot">
+                Ver todo lo gratis →
+              </Link>
+            </nav>
+          )}
+
+          <Reveal className="mt-10 sm:mt-14">
+            <h2 className="display text-4xl sm:text-5xl">La letra chiquita</h2>
+            <p className="mt-3 leading-relaxed sm:mt-4 sm:text-lg">{promo.details}</p>
             {promo.requirements.length > 0 && (
               <ul className="mt-5 space-y-2">
                 {promo.requirements.map((r) => (
-                  <li key={r} className="flex gap-3 text-lg">
+                  <li key={r} className="flex gap-3 sm:text-lg">
                     <span aria-hidden className="mt-1.5 size-3 shrink-0 rotate-45 border-2 border-ink bg-hot" />
                     {r}
                   </li>
@@ -247,7 +274,7 @@ export default async function PromoPage({ params }: PageProps<"/promos/[slug]">)
             )}
           </Reveal>
 
-          <FaqList items={visibleFaq} jsonLdItems={faq} className="mt-16" />
+          <FaqList items={visibleFaq} jsonLdItems={faq} className="mt-10 sm:mt-16" />
 
           {where.length > 0 && (
             <nav className="mt-14" aria-label={`Dónde aplica ${promo.brand}`}>
@@ -255,7 +282,7 @@ export default async function PromoPage({ params }: PageProps<"/promos/[slug]">)
               <ul className="mt-5 flex flex-wrap gap-2">
                 {where.slice(0, 8).map((w) => (
                   <li key={w.href}>
-                    <Link href={w.href} className="chip bg-paper transition-colors hover:bg-acid">
+                    <Link prefetch={false} href={w.href} className="chip bg-paper transition-colors hover:bg-acid">
                       {w.name}
                     </Link>
                   </li>
@@ -301,10 +328,10 @@ export default async function PromoPage({ params }: PageProps<"/promos/[slug]">)
       </div>
 
       {related.length > 0 && (
-        <section className="border-t-[2.5px] border-ink bg-paper-2 px-5 py-20 sm:px-8">
+        <section className="border-t-[2.5px] border-ink bg-paper-2 px-5 py-12 sm:px-8 sm:py-20">
           <div className="mx-auto max-w-7xl">
-            <h2 className="display text-6xl sm:text-7xl">Más promos de {cat.label.toLowerCase()}</h2>
-            <div className="mt-10 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            <h2 className="display text-4xl sm:text-7xl">Más promos de {cat.label.toLowerCase()}</h2>
+            <div className="mt-5 grid grid-cols-1 gap-3 sm:mt-10 sm:gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {related.map((p) => (
                 <PromoCard key={p.slug} promo={p} />
               ))}
