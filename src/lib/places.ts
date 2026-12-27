@@ -90,6 +90,7 @@ export const CITIES = {
   oaxaca: { name: "Oaxaca", state: "OAX", lat: 17.073, lng: -96.727 },
   huatulco: { name: "Huatulco", state: "OAX", lat: 15.768, lng: -96.135 },
   puebla: { name: "Puebla", state: "PUE", lat: 19.041, lng: -98.206 },
+  teziutlan: { name: "Teziutlán", state: "PUE", lat: 19.817, lng: -97.36 },
   tehuacan: { name: "Tehuacán", state: "PUE", lat: 18.462, lng: -97.393 },
   queretaro: { name: "Querétaro", state: "QUE", lat: 20.589, lng: -100.39 },
   "san-juan-del-rio": { name: "San Juan del Río", state: "QUE", lat: 20.389, lng: -99.996 },

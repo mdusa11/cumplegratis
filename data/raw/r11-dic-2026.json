@@ -1397,7 +1397,7 @@
   "category": "postres",
   "benefit": "Crepa gratis de cumpleaños con Club Parisienne",
   "benefitType": "gratis",
-  "details": "Los miembros del Club Parisienne reciben una crepa gratis por su cumpleaños: de la línea Les Classiques en nivel Bronce, Les Favorites en Plata, y crepa dulce con bebida de 16 oz en Oro. Ojo: se canjea durante el mes siguiente a tu cumpleaños.",
+  "details": "Los miembros del Club Parisienne reciben una crepa gratis por su cumpleaños: de la línea Les Classiques en nivel Bronce, Les Favorites en Plata, y crepa dulce con bebida de 16 oz en Oro. Los términos dicen que se canjea en el mes siguiente a tu cumpleaños, pero varias clientas la cobraron en 2026 en su propio mes: revisa tu cuenta.",
   "program": "Club Parisienne",
   "signupUrl": "https://www.lacrepeparisienne.com/club-parisienne",
   "requirements": [
@@ -1406,12 +1406,13 @@
   ],
   "registerDaysBefore": null,
   "window": "mes",
-  "windowNote": "Durante el mes siguiente a tu cumpleaños",
+  "windowNote": "Mes siguiente a tu cumpleaños según los términos; en la práctica también en tu mes",
   "minPurchase": null,
-  "howToClaim": "Canjea en la plataforma Club Parisienne y presenta identificación",
+  "howToClaim": "Regístrate un mes antes con tu fecha de nacimiento y da tu nombre, correo y teléfono en la tienda.",
   "sources": [
    "https://www.lacrepeparisienne.com/terminosycondiciones",
-   "https://www.lacrepeparisienne.com/ubicaciones"
+   "https://www.lacrepeparisienne.com/ubicaciones",
+   "https://www.tiktok.com/@lanenisse/video/7691753641392311572"
   ],
   "confidence": "alta",
   "coverage": "ciudades",

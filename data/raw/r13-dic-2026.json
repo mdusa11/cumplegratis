@@ -1,0 +1,196 @@
+[
+ {
+  "program": null,
+  "signupUrl": null,
+  "registerDaysBefore": null,
+  "minPurchase": null,
+  "coverage": "ciudades",
+  "benefitType": "gratis",
+  "category": "cafe",
+  "confidence": "alta",
+  "needsId": true,
+  "companions": 3,
+  "requirements": [
+   "INE",
+   "Ir con 3 personas o más"
+  ],
+  "slug": "corazon-contento-campeche",
+  "brand": "Corazón Contento Café Brunch",
+  "benefit": "Latte de cumpleaños gratis con 3 amigas",
+  "details": "En la semana de tu cumpleaños te regalan el birthday latte, con un kit de gemas para decorarlo, si vas mínimo con 3 amigas.",
+  "window": "semana",
+  "windowNote": "La semana de tu cumpleaños",
+  "howToClaim": "Presenta tu INE y pide el birthday latte.",
+  "sources": [
+   "https://www.tiktok.com/@corazoncontentobrunch/video/7683597331534662932"
+  ],
+  "states": [
+   "CAM"
+  ],
+  "cities": [
+   "campeche"
+  ],
+  "locationNote": "Calle 67 31B, entre 14 y 16, Centro, Campeche"
+ },
+ {
+  "program": null,
+  "signupUrl": null,
+  "registerDaysBefore": null,
+  "minPurchase": null,
+  "coverage": "ciudades",
+  "benefitType": "gratis",
+  "category": "postres",
+  "confidence": "alta",
+  "needsId": null,
+  "companions": 3,
+  "requirements": [
+   "Ir con 3 acompañantes que consuman"
+  ],
+  "slug": "dubaii-crepes-acapulco",
+  "brand": "Dubaii Crepes & Pizza",
+  "benefit": "Malteada o crepa gratis con 3 acompañantes",
+  "details": "Si festejas tu cumpleaños ahí con 3 acompañantes o más que consuman, te regalan una malteada o una crepa. Abren de 15:15 a 22:30. Aplican restricciones.",
+  "window": "otro",
+  "windowNote": "La publicación no precisa si es el día o la semana",
+  "howToClaim": "Avisa al llegar que festejas tu cumpleaños.",
+  "sources": [
+   "https://www.tiktok.com/@dubaicrepes/video/7700710234158910741"
+  ],
+  "states": [
+   "GRO"
+  ],
+  "cities": [
+   "acapulco"
+  ],
+  "locationNote": "Dentro de Mi Vereda Tropical, Playa Hornos, frente al Parque Papagayo, Acapulco"
+ },
+ {
+  "program": null,
+  "signupUrl": null,
+  "registerDaysBefore": null,
+  "minPurchase": null,
+  "coverage": "ciudades",
+  "benefitType": "gratis",
+  "category": "restaurantes",
+  "confidence": "alta",
+  "needsId": null,
+  "companions": 4,
+  "requirements": [
+   "Ir con 4 personas"
+  ],
+  "slug": "yong-li-pachuca",
+  "brand": "Yong Li Buffet",
+  "benefit": "Buffet chino gratis con 4 acompañantes",
+  "details": "Si vas con 4 personas, el quinto buffet es gratis. Vale toda la semana de tu cumpleaños, todos los días de 10:30 a 20:00.",
+  "window": "semana",
+  "windowNote": "Toda la semana de tu cumpleaños",
+  "howToClaim": "Avisa que vas por la promo de cumpleaños y lleva identificación por si la piden.",
+  "sources": [
+   "https://www.tiktok.com/@buffet_yong_li/video/7717839954142842119"
+  ],
+  "states": [
+   "HID"
+  ],
+  "cities": [
+   "pachuca"
+  ],
+  "locationNote": "Blvd. Colosio 216, junto a Intermédica, Pachuca"
+ },
+ {
+  "program": null,
+  "signupUrl": null,
+  "registerDaysBefore": null,
+  "minPurchase": null,
+  "coverage": "ciudades",
+  "benefitType": "2x1",
+  "category": "restaurantes",
+  "confidence": "alta",
+  "needsId": true,
+  "companions": null,
+  "requirements": [
+   "INE"
+  ],
+  "slug": "sushi-tanoshii-tecamac",
+  "brand": "Sushi Tanoshii",
+  "benefit": "Tempura gratis y 2x1 en sushi, yakimeshi y bebidas",
+  "details": "Por tu cumpleaños tienes sushi, yakimeshi y bebidas al 2x1, y además un tempura gratis si lo pides.",
+  "window": "otro",
+  "windowNote": "La publicación no precisa si es el día, la semana o el mes",
+  "howToClaim": "Presenta tu INE y pide tus promociones de cumpleaños.",
+  "sources": [
+   "https://www.tiktok.com/@sushi.tanoshii/video/7701124114248912136"
+  ],
+  "states": [
+   "MEX"
+  ],
+  "cities": [
+   "ecatepec"
+  ],
+  "locationNote": "Tecámac Centro y Ojo de Agua, Tecámac, Estado de México"
+ },
+ {
+  "program": null,
+  "signupUrl": null,
+  "registerDaysBefore": null,
+  "minPurchase": null,
+  "coverage": "ciudades",
+  "benefitType": "gratis",
+  "category": "restaurantes",
+  "confidence": "alta",
+  "needsId": null,
+  "companions": 4,
+  "requirements": [
+   "Ir con 4 adultos"
+  ],
+  "slug": "el-muchacho-alegre-tijuana",
+  "brand": "El Muchacho Alegre Tijuana",
+  "benefit": "Cumpleañero come gratis con 4 adultos",
+  "details": "El cumpleañero come gratis si va con 4 adultos, y lo festejan con música y la «silla voladora».",
+  "window": "otro",
+  "windowNote": "La publicación no precisa si es el día o la semana",
+  "howToClaim": "Reserva y avisa que es tu cumpleaños: Otay 664 280 8872, Zona Río 664 310 8379.",
+  "sources": [
+   "https://www.tiktok.com/@el.muchacho.alegre.otay/video/7637037309178744081"
+  ],
+  "states": [
+   "BCN"
+  ],
+  "cities": [
+   "tijuana"
+  ],
+  "locationNote": "Plaza Alameda Otay (Lázaro Cárdenas) y Zona Río (Antonio Caso 1981), Tijuana"
+ },
+ {
+  "slug": "club-del-bosque-teziutlan",
+  "brand": "Club del Bosque Teziutlán",
+  "category": "restaurantes",
+  "benefit": "Tu consumo gratis con 4 amigos o más",
+  "benefitType": "gratis",
+  "details": "Si festejas tu cumpleaños con 4 amigos o más, tu consumo es gratis. Preparan el lugar y puedes llevar tu pastel.",
+  "program": null,
+  "signupUrl": null,
+  "requirements": [
+   "Reservar",
+   "Ir con 4 amigos o más"
+  ],
+  "registerDaysBefore": null,
+  "window": "otro",
+  "windowNote": "La publicación no precisa si es el día o la semana",
+  "minPurchase": null,
+  "howToClaim": "Reserva y avisa que festejas tu cumpleaños.",
+  "sources": [
+   "https://www.tiktok.com/@clubdelbosque.tez/video/7695449869636341000"
+  ],
+  "confidence": "alta",
+  "coverage": "ciudades",
+  "states": [
+   "PUE"
+  ],
+  "cities": [
+   "teziutlan"
+  ],
+  "locationNote": "Calle Del Manzano 5, Cipreses, Teziutlán, Puebla",
+  "needsId": null,
+  "companions": 4
+ }
+]

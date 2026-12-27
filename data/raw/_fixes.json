@@ -1431,5 +1431,88 @@
         "https://dennysmexico.com/sucursales"
       ]
     }
+  },
+  {
+    "slug": "nagatta-tepic",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "confidence": "alta",
+      "benefit": "Pastel de cortesía al festejar tu cumpleaños",
+      "details": "Si festejas ahí te regalan el pastel y acomodan la mesa según tus invitados (publicación oficial de septiembre de 2026). No detalla más condiciones.",
+      "sources": [
+        "https://www.tiktok.com/@nagattatepic/video/7690999346157964552",
+        "https://www.facebook.com/Nagatta.restaurante/",
+        "https://www.instagram.com/nagattarestaurante/"
+      ]
+    }
+  },
+  {
+    "slug": "escape-rooms-aguascalientes",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "confidence": "alta",
+      "needsId": true,
+      "details": "En la semana de tu cumpleaños entras gratis si vas con 3 amigos o más. Las salas son de 2 a 7 personas.",
+      "requirements": [
+        "Identificación oficial, o copia del acta si eres menor",
+        "Ir con 3 amigos o más",
+        "Reservar tu sala"
+      ],
+      "locationNote": "Aguascalientes; reserva en escaperoomsaguascalientes.com",
+      "sources": [
+        "https://www.tiktok.com/@escaperooms.ags/video/7668829230343474452",
+        "https://escaperoomsaguascalientes.com/"
+      ]
+    }
+  },
+  {
+    "slug": "bom-dia-costelao-playa-del-carmen",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "confidence": "alta",
+      "window": "mes",
+      "windowNote": "Los sábados de tu mes de cumpleaños",
+      "details": "En tu mes de cumpleaños, los sábados no pagas el buffet de desayuno brasileño si vas con 3 adultos o más.",
+      "sources": [
+        "https://www.tiktok.com/@costelaochurrascariamx/video/7665410101485915413",
+        "https://www.instagram.com/costelaochurrascariapdc/"
+      ]
+    }
+  },
+  {
+    "slug": "la-cipolla-saltillo",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "confidence": "media",
+      "benefit": "Platillo gratis el martes de tu semana de cumpleaños",
+      "window": "semana",
+      "windowNote": "El martes de la semana de tu cumpleaños",
+      "details": "El martes de la semana en que cumples años te regalan tu platillo en este restaurante italiano; no hace falta que tu cumpleaños caiga en martes. Lo explica una guía local en marzo de 2026. Confirma al reservar.",
+      "requirements": [
+        "Ir en martes",
+        "Solo en restaurante; no aplica con otras promociones"
+      ],
+      "sources": [
+        "https://www.tiktok.com/@dondeirsaltillo/video/7620955543041101077",
+        "https://lacipolla.com/page10.html",
+        "https://www.tiktok.com/@dondeirsaltillo/video/7361583715471969537"
+      ]
+    }
+  },
+  {
+    "slug": "amor-de-mis-sabores-aguascalientes",
+    "reason": "26-dic-2026: verificada con el video de TikTok",
+    "patch": {
+      "confidence": "media",
+      "window": "dia",
+      "windowNote": "El día de tu cumpleaños",
+      "benefit": "Cumpleañero come gratis con 4 acompañantes",
+      "details": "El día de tu cumpleaños comes gratis si vas con 4 personas o más (publicación oficial de enero de 2025).",
+      "sources": [
+        "https://www.tiktok.com/@amor.de.mis.sabor/video/7465453500596489478",
+        "https://www.facebook.com/amordemissabores/",
+        "https://www.instagram.com/amor.de_mis_sabores/"
+      ]
+    }
   }
 ]
