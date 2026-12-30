@@ -593,7 +593,7 @@
     "category": "bares",
     "benefit": "Shot SKYY de cumpleaños sin costo",
     "benefitType": "gratis",
-    "details": "En el mes de tu cumpleaños recibes sin costo un SKYY dog shot, válido en todas las sucursales con consumo de alimentos, de 11:00 am a 1:30 am y solo para mayores de 18 años. Productos sujetos a disponibilidad por temporada o ley seca; vigencia al 31 de diciembre de 2026.",
+    "details": "En el mes de tu cumpleaños recibes sin costo un SKYY dog shot, válido en todas las sucursales con consumo de alimentos, de 11:00 am a 1:30 am y solo para mayores de 18 años. Productos sujetos a disponibilidad por temporada o ley seca. Vigente hasta el 31 de enero de 2027.",
     "program": null,
     "signupUrl": null,
     "requirements": [
@@ -604,7 +604,7 @@
     ],
     "registerDaysBefore": null,
     "window": "mes",
-    "windowNote": "Todo el mes de tu cumpleaños; vigencia al 31-dic-2026",
+    "windowNote": "Todo el mes de tu cumpleaños, hasta el 31 de enero de 2027",
     "minPurchase": null,
     "howToClaim": "Pide tu shot de cumpleaños al mesero y muestra tu identificación oficial.",
     "sources": [
@@ -628,7 +628,7 @@
     "locationNote": "Todas sus sucursales de CDMX y Edomex (Plaza Central, Tepeyac, Antenas, Fashion Mall, Las Américas, Metepec, etc.)",
     "needsId": true,
     "companions": null,
-    "validUntil": "2026-12-31"
+    "validUntil": "2027-01-31"
   },
   {
     "slug": "brasa-do-brasilia",

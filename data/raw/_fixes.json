@@ -1514,5 +1514,13 @@
         "https://www.instagram.com/amor.de_mis_sabores/"
       ]
     }
+  },
+  {
+    "slug": "perros-y-burros",
+    "reason": "30-dic-2026: el sitio oficial ya dice vigencia al 31 de enero de 2027",
+    "patch": {
+      "details": "En el mes de tu cumpleaños recibes sin costo un SKYY dog shot, válido en todas las sucursales con consumo de alimentos, de 11:00 am a 1:30 am y solo para mayores de 18 años. Productos sujetos a disponibilidad por temporada o ley seca. Vigente hasta el 31 de enero de 2027.",
+      "windowNote": "Todo el mes de tu cumpleaños, hasta el 31 de enero de 2027"
+    }
   }
 ]
