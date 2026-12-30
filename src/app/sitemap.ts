@@ -1,7 +1,8 @@
 import type { MetadataRoute } from "next";
 
 export const dynamic = "force-static";
-import { CATEGORIES, promos } from "@/lib/promos";
+import { isThinCategory } from "@/lib/category-guide";
+import { CATEGORIES, promos, type CategoryId } from "@/lib/promos";
 import { GUIDES } from "@/lib/guides";
 import { CITIES, STATES, type CitySlug, type StateCode } from "@/lib/places";
 import { MONTHS, pageUrl } from "@/lib/site";
@@ -31,7 +32,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("/cumpleanos", 0.8, "monthly"),
     ...MONTHS.map((m) => page(`/cumpleanos/${m}`, 0.8, "monthly")),
     page("/categorias", 0.7, "monthly"),
-    ...Object.keys(CATEGORIES).map((c) => page(`/categorias/${c}`, 0.8)),
+    ...(Object.keys(CATEGORIES) as CategoryId[]).filter((c) => !isThinCategory(c)).map((c) => page(`/categorias/${c}`, 0.8)),
     ...promos.filter((p) => p.confidence !== "baja").map((p) => page(`/promos/${p.slug}`, 0.7)),
     page("/como-verificamos", 0.5, "monthly"),
     page("/acerca", 0.4, "monthly"),

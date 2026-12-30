@@ -109,8 +109,8 @@ export const capital = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 export const MONTH_NOTE: Record<number, string> = {
   1: "Enero arranca con la cuesta de enero, así que un café o un postre gratis se agradece el doble. Ojo: varias marcas renuevan sus programas de lealtad a inicio de año.",
   2: "En febrero tu cumple compite con el 14: reserva con tiempo, porque los restaurantes que regalan comida se llenan en esas fechas.",
-  3: "Marzo trae puentes y vacaciones de primavera en puerta: buen momento para promos de parques, cine y salidas en grupo.",
-  4: "En abril cae Semana Santa: si viajas, revisa qué promos valen en todo el país y cuáles solo en tu ciudad.",
+  3: "Marzo trae puente y primavera: buen momento para promos de parques, cine y salidas en grupo.",
+  4: "Abril cierra con el Día del Niño: hay parques y museos que dejan entrar gratis a los más chicos en su cumpleaños.",
   5: "Mayo está lleno de festejos (Día de las Madres, Día del Maestro) y los restaurantes se saturan: confirma antes de ir si tu cumple cae cerca del 10.",
   6: "Junio es temporada de lluvias y de fin de cursos: los planes bajo techo, como cine, boliche o postres, lucen más.",
   7: "Julio es vacaciones de verano: parques, balnearios y experiencias suelen tener promo de cumpleañero, y conviene llegar temprano.",
